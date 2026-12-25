@@ -38,6 +38,8 @@ out/
 *.aac
 *.zip
 *.psd
+# the reel engine's own sound effects and music bed are needed to render
+!/active/ravion-15/edit/public/sfx/*.wav
 /active/ravion-15/renders*/
 /active/ravion-15/audio*/
 /active/ravion-15/pickups_in/

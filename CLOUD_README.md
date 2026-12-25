@@ -24,6 +24,23 @@ House style, voice and claim rules: `active/cloud-handoff/STYLE.md`.
   - Then switch the `image()` and Veo calls to the Gemini API, which serves both Gemini 3 Pro Image and Veo 3.1, and read the key from the environment.
   - Without that key, the cloud can write and revise scripts, captions and shot lists, but it can't generate media.
 
+## Main job in the cloud: build the batch 2 reels
+Dhruvin wants the batch 2 videos made here. The scripts are in `active/ravion-15/batch2/` (`SCRIPTS_NEWS_v1.md`,
+`SCRIPTS_B2_A/B/C_*.md`). `active/cloud-handoff/README.md` says which reels are READY. Start with the READY ones, in posting order.
+
+The pipeline is the batch 1 "video factory": `active/ravion-15/README.md` ("Make a batch"), `SPEC.md` and the
+engine in `active/ravion-15/edit/`. Steps per reel:
+1. **Voice:** generate the `>` voiceover block with ElevenLabs voice "Alex" (see `STYLE.md`), once per script, then save it to `audio/vNN.mp3` and `edit/public/audio/`.
+   - Use the ElevenLabs connector if this session has it. Otherwise Dhruvin adds `ELEVENLABS_API_KEY` to this environment's settings.
+   - Each generation spends credits: never retry by calling twice.
+2. **Word times:** run `tools/transcribe.py` (faster-whisper). Windows paths in the README are laptop paths, so adapt them.
+3. **Spec:** write `edit/src/specs/vNN.json` per `SPEC.md`, using the script's on-screen/proof table. Proof images need real screenshots of each named source.
+4. **Build and render:** `node tools/gen_registry.mjs`, then `node edit/stills.mjs` to look first, then `node edit/render_all.mjs`.
+   - On the laptop, `edit/node_modules` was a link to another folder, so run `npm install remotion@4.0.542 @remotion/cli@4.0.542 ...` (match the imports) in `edit/` first.
+5. **Props and b-roll:** images with Gemini 3 Pro Image and video with Veo 3.1 need `GEMINI_API_KEY` in this environment.
+
+Batch 1's sound effects and music bed are in `edit/public/sfx/`. Batch 1 voices and media are not in the repo, and batch 2 doesn't need them.
+
 ## Known small fixes
 - `santa2.py` `NAMES`: Nauru shows as "Naoero" (a World Bank label). Add `"NRU": "Nauru"`, regenerate `countries195.json`, and copy it to `active/ravion-15/edit/src/film/`.
 
