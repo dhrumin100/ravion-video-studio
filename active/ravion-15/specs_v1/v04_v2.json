@@ -1,0 +1,297 @@
+{
+ "id": "v04",
+ "title": "Just tell your computer",
+ "beats": [
+  {
+   "at": "Every business has",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "That one piece\nof software",
+   "red": "one piece",
+   "sub": "Every business has it",
+   "subAt": "software",
+   "media": "media/v04/old-computers.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Jonathan Schilling / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "old office computer under the hook"
+  },
+  {
+   "at": "10 years old",
+   "type": "cards",
+   "title": "You know the one",
+   "items": [
+    {
+     "label": "AGE",
+     "text": "10 years old",
+     "at": "10 years"
+    },
+    {
+     "label": "DATA",
+     "text": "No export button",
+     "at": "export button",
+     "hot": true
+    },
+    {
+     "label": "DAILY",
+     "text": "Clicked every morning",
+     "at": "clicks through"
+    }
+   ],
+   "media": "media/v04/office-clicking.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Shixart1985 / CC BY 2.0 via Wikimedia Commons",
+   "note": "someone clicking through software while the three cards land",
+   "caption": "Every single morning"
+  },
+  {
+   "at": "but you don't",
+   "type": "headline",
+   "title": "You don't have\nto replace it",
+   "red": "replace it",
+   "mark": {
+    "type": "strike",
+    "text": "replace it",
+    "at": "replace it"
+   },
+   "note": "clean turn, red strike on \"replace it\""
+  },
+  {
+   "at": "You can just",
+   "type": "headline",
+   "title": "Just tell your\ncomputer what to do",
+   "red": "tell",
+   "sub": "In plain words",
+   "subAt": "what to do",
+   "note": "clean headline before the proof"
+  },
+  {
+   "at": "OpenAI's new skydive",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "avatar": "media/v04/openai.jpg",
+   "date": "14 Dec 2026",
+   "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.",
+   "views": "39.5M",
+   "likes": "126K",
+   "url": "https://x.com/OpenAI/status/2132557293476823050",
+   "media": "media/v04/skydive-calendar.mp4",
+   "mediaKind": "video",
+   "credit": "video: @OpenAI on X (14 Dec 2026)",
+   "note": "the real launch post, official demo playing",
+   "caption": "Official demo"
+  },
+  {
+   "at": "then clicks",
+   "type": "media",
+   "title": "It clicks and types\nwhile you talk",
+   "media": "media/v04/skydive-inbox.mp4",
+   "mediaKind": "video",
+   "credit": "video: @OpenAI on X (14 Dec 2026)",
+   "note": "full-size official demo: the cursor working by itself",
+   "caption": "OpenAI demo"
+  },
+  {
+   "at": "It's on Mac",
+   "type": "post",
+   "network": "X",
+   "name": "ChatGPT",
+   "handle": "@ChatGPT",
+   "avatar": "media/v04/chatgpt.jpg",
+   "date": "18 Dec 2026",
+   "text": "Skydive into the ChatGPT desktop app for Windows.",
+   "views": "2.6M",
+   "likes": "12K",
+   "url": "https://x.com/ChatGPT/status/2134029835479499198",
+   "media": "media/v04/windows.mp4",
+   "mediaKind": "video",
+   "credit": "video: @ChatGPT on X (18 Dec 2026)",
+   "note": "correction on screen: the Windows post, newer than the voice line",
+   "caption": "Update: now on Windows too"
+  },
+  {
+   "at": "and OpenAI says",
+   "type": "news",
+   "title": "Over 10x faster,\nOpenAI says",
+   "items": [
+    {
+     "outlet": "TestingCatalog",
+     "date": "14 Dec 2026",
+     "headline": "OpenAI launches Skydive for real-time computer use on Mac",
+     "image": "media/v04/testingcatalog.png",
+     "at": "OpenAI says"
+    },
+    {
+     "outlet": "Tech Startups",
+     "date": "14 Dec 2026",
+     "headline": "OpenAI launches Skydive, letting users control their computers with voice commands via ChatGPT",
+     "image": "media/v04/techstartups.png",
+     "at": "faster than"
+    }
+   ],
+   "credit": "screenshots: testingcatalog.com, techstartups.com",
+   "note": "real coverage stacks; TestingCatalog subhead shows the 10x claim"
+  },
+  {
+   "at": "so picture this",
+   "type": "headline",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "Picture this\nmorning",
+   "red": "morning",
+   "media": "media/v04/office-morning.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Shixart1985 / CC BY 2.0 via Wikimedia Commons",
+   "note": "coffee and laptop: an ordinary morning"
+  },
+  {
+   "at": "Open the supplier",
+   "type": "prompt",
+   "title": "You say it",
+   "lines": [
+    {
+     "text": "Open the supplier portal",
+     "at": "Open the supplier"
+    },
+    {
+     "text": "Download today's orders",
+     "at": "download today's"
+    },
+    {
+     "text": "Put them in the sheet",
+     "at": "put them"
+    }
+   ],
+   "media": "media/v04/typing.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Negative Space / CC0 via Wikimedia Commons",
+   "note": "each sentence types out as it is said",
+   "caption": "Example request"
+  },
+  {
+   "at": "Take every invoice",
+   "type": "prompt",
+   "title": "Then the invoices",
+   "lines": [
+    {
+     "text": "Take every invoice in this inbox",
+     "at": "every invoice"
+    },
+    {
+     "text": "Enter it into the billing software",
+     "at": "enter it"
+    }
+   ],
+   "media": "media/v04/office-desk.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Bookmark Content / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "an office desk behind the typed request",
+   "caption": "Example request"
+  },
+  {
+   "at": "Update the stock",
+   "type": "prompt",
+   "title": "Then the stock",
+   "lines": [
+    {
+     "text": "Update the stock count",
+     "at": "stock count"
+    },
+    {
+     "text": "...in the old system",
+     "at": "old system"
+    }
+   ],
+   "media": "media/v04/old-computers.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Jonathan Schilling / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "the old system on screen as it is named",
+   "caption": "Example request"
+  },
+  {
+   "at": "Each of those",
+   "type": "compare",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "The same jobs",
+   "left": {
+    "label": "BEFORE",
+    "items": [
+     "Someone's morning"
+    ]
+   },
+   "right": {
+    "label": "NOW",
+    "items": [
+     "One sentence"
+    ]
+   },
+   "leftAt": "someone's morning",
+   "rightAt": "one sentence",
+   "media": "media/v04/office-clicking.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Shixart1985 / CC BY 2.0 via Wikimedia Commons",
+   "note": "before and now flip over the same desk"
+  },
+  {
+   "at": "And your new",
+   "type": "chat",
+   "title": "Your new hire",
+   "items": [
+    {
+     "from": "New hire",
+     "text": "Where do I find things?",
+     "at": "new hire"
+    },
+    {
+     "from": "Computer",
+     "text": "Here. Let me show you.",
+     "at": "ask where"
+    }
+   ],
+   "note": "example chat bubbles land on \"new hire\" and \"ask where\"; no photo"
+  },
+  {
+   "at": "and the computer",
+   "type": "media",
+   "title": "And it shows them",
+   "media": "media/v04/skydive-calendar.mp4",
+   "mediaKind": "video",
+   "credit": "video: @OpenAI on X (14 Dec 2026)",
+   "note": "official demo: the computer doing it on screen",
+   "caption": "OpenAI demo (not a tested onboarding)"
+  },
+  {
+   "at": "Nobody had to",
+   "type": "headline",
+   "title": "Nobody rebuilt\nthe old software",
+   "red": "old software",
+   "mark": {
+    "type": "underline",
+    "text": "old software",
+    "at": "old software"
+   },
+   "media": "media/v04/old-computers.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Jonathan Schilling / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "the same old computer, unchanged"
+  },
+  {
+   "at": "Something new just",
+   "type": "headline",
+   "title": "Something new\nlearned to use it",
+   "red": "learned",
+   "mark": {
+    "type": "circle",
+    "text": "learned",
+    "at": "learned"
+   },
+   "note": "clean punchline, red circle on \"learned\""
+  },
+  {
+   "at": "use it",
+   "type": "brand",
+   "note": "Ravion Lab end card"
+  }
+ ]
+}

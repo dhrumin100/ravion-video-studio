@@ -1,0 +1,312 @@
+{
+ "id": "v01",
+ "title": "Your phone can count stock",
+ "beats": [
+  {
+   "at": "Someone in your shop",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Still counting\nstock by hand?",
+   "red": "by hand?",
+   "mark": {
+    "type": "underline",
+    "text": "by hand?",
+    "at": "by hand"
+   },
+   "note": "Hook headline over a clipboard count; hand underline on \"by hand?\".",
+   "media": "media/v01/counting.jpg",
+   "mediaKind": "image",
+   "credit": "photo: TruckRun / Unsplash License",
+   "caption": "Counting by hand"
+  },
+  {
+   "at": "but the phone",
+   "type": "headline",
+   "title": "The phone in their\npocket can do it",
+   "red": "can do it",
+   "sub": "While they walk.",
+   "subAt": "while they walk",
+   "media": "media/v01/phone_shot.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Nguyễn Lê Hoài Châu / Unsplash License",
+   "caption": "The phone camera",
+   "note": "Photo rises under the headline, slow push-in."
+  },
+  {
+   "at": "Here's what that",
+   "type": "headline",
+   "title": "Here's what that\nlooks like",
+   "media": "media/v01/shelfscout_app.png",
+   "mediaKind": "image",
+   "credit": "source: apps.apple.com (ShelfScout listing)",
+   "caption": "ShelfScout app, App Store screens",
+   "note": "Real product screens show what it looks like; slow push-in."
+  },
+  {
+   "at": "You point the camera",
+   "type": "headline",
+   "tag": "02 HOW IT WORKS",
+   "title": "Point the camera\nat a shelf",
+   "red": "a shelf",
+   "mark": {
+    "type": "circle",
+    "text": "a shelf",
+    "at": "shelf"
+   },
+   "media": "media/v01/shelf_labels.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Franki Chamaki / Unsplash License",
+   "caption": "A real shop shelf",
+   "note": "Push into the shelf as the circle draws on \"a shelf\"."
+  },
+  {
+   "at": "and AI tells",
+   "type": "cards",
+   "title": "AI tells you",
+   "items": [
+    {
+     "label": "IN STOCK",
+     "text": "What's there",
+     "at": "what's there"
+    },
+    {
+     "label": "LOW",
+     "text": "What's running low",
+     "at": "what's running"
+    },
+    {
+     "label": "MISPLACED",
+     "text": "What's in wrong place",
+     "at": "what's in the wrong",
+     "hot": true
+    }
+   ],
+   "media": "media/v01/aisle.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Fikri Rasyid / Unsplash License",
+   "caption": "",
+   "note": "Cards land one per spoken item over a shop aisle."
+  },
+  {
+   "at": "One man pointed",
+   "type": "post",
+   "tag": "03 THE PROOF",
+   "network": "X",
+   "name": "Gavin Purcell",
+   "handle": "@gavinpurcell",
+   "avatar": "media/v01/avatar.jpg",
+   "date": "14 Dec 2026",
+   "text": "got bored in the taxi from the airport so i asked gpt-6.3 astra to give me the make, model and kelly blue book value of the cars i was passing\n\nyep, they cooked on this",
+   "views": "2.0M",
+   "likes": "18K",
+   "url": "x.com/gavinpurcell/status/2132273031494197470",
+   "media": "media/v01/taxi.mp4",
+   "mediaKind": "video",
+   "credit": "source: x.com/gavinpurcell",
+   "caption": "",
+   "note": "The original post rebuilt, clip playing muted."
+  },
+  {
+   "at": "named every passing",
+   "type": "media",
+   "title": "Make, model,\nestimated price",
+   "media": "media/v01/taxi.mp4",
+   "mediaKind": "video",
+   "mediaFrom": 3,
+   "credit": "source: x.com/gavinpurcell",
+   "caption": "Gavin Purcell's taxi clip",
+   "note": "Clip goes big so the price labels are readable."
+  },
+  {
+   "at": "A million and",
+   "type": "news",
+   "title": "1.5 million views,\nand climbing",
+   "items": [
+    {
+     "outlet": "Mcgoo Magazine",
+     "date": "16 Dec 2026",
+     "headline": "A Bored Taxi Passenger Let GPT-6.3 Astra Value Every Passing Car — The Demo Has Been Viewed 1.5 Million Times",
+     "image": "media/v01/news_mcgoo.png",
+     "at": "million"
+    }
+   ],
+   "note": "Press headline card drops in on \"million\"."
+  },
+  {
+   "at": "Now put that",
+   "type": "proof",
+   "tag": "04 IN YOUR STORE",
+   "title": "Now, a shelf",
+   "kind": "doc",
+   "source": "ShelfScout on the App Store",
+   "date": "18 Apr 2026",
+   "headline": "ShelfScout - AI Shelf Scanner",
+   "quote": "Simply take a photo of a store shelf and ShelfScout's AI automatically identifies every product and adds it to that store's inventory.",
+   "url": "apps.apple.com/us/app/shelfscout-ai-shelf-scanner/id6761638855",
+   "media": "media/v01/shelfscout_app.png",
+   "mediaKind": "image",
+   "credit": "source: apps.apple.com (ShelfScout listing)",
+   "caption": "",
+   "note": "App screens inside the evidence card: \"53 products added\"."
+  },
+  {
+   "at": "your stock sheet",
+   "type": "rows",
+   "title": "Walk one aisle",
+   "items": [
+    {
+     "text": "Camera sees the shelf",
+     "at": "your stock"
+    },
+    {
+     "text": "AI counts each product",
+     "tag": "AI",
+     "at": "sheet"
+    },
+    {
+     "text": "Stock sheet updates",
+     "tag": "AUTOMATE",
+     "at": "updates"
+    }
+   ],
+   "media": "media/v01/stockroom.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Centre for Ageing Better / Unsplash License",
+   "caption": "",
+   "note": "Rows stamp in on \"stock\", \"sheet\", \"updates\" over a walk down the aisle."
+  },
+  {
+   "at": "and it doesn't",
+   "type": "headline",
+   "tag": "05 WHAT IT UNLOCKS",
+   "title": "And it doesn't\nstop at counting",
+   "red": "counting",
+   "mark": {
+    "type": "underline",
+    "text": "counting",
+    "at": "counting"
+   },
+   "note": "Turn: clean headline, underline on \"counting\"."
+  },
+  {
+   "at": "It could read",
+   "type": "cards",
+   "title": "It could read\nexpiry dates",
+   "items": [
+    {
+     "label": "BACK ROW",
+     "text": "Expiry dates",
+     "at": "expiry",
+     "hot": true
+    },
+    {
+     "label": "CATCH",
+     "text": "Old stock early",
+     "at": "back row"
+    }
+   ],
+   "media": "media/v01/expiry.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Paul Einerhand / Unsplash License",
+   "caption": "A use-by date on a label",
+   "note": "Red box lands on the printed date.",
+   "focus": {
+    "x": 0.02,
+    "y": 0.55,
+    "w": 0.4,
+    "h": 0.16,
+    "at": "dates"
+   }
+  },
+  {
+   "at": "It could check",
+   "type": "compare",
+   "title": "It could check\ndeliveries",
+   "left": {
+    "label": "ON THE SHELF",
+    "items": [
+     "What the camera sees",
+     "Counted by AI"
+    ]
+   },
+   "right": {
+    "label": "THE INVOICE",
+    "items": [
+     "What the supplier billed",
+     "What should be there"
+    ]
+   },
+   "leftAt": "on the shelf",
+   "rightAt": "invoice",
+   "media": "media/v01/shelfscout_invoice.png",
+   "mediaKind": "image",
+   "credit": "source: apps.apple.com (ShelfScout listing)",
+   "caption": "ShelfScout's update note",
+   "note": "Highlight the delivery-invoice line on \"invoice\".",
+   "focus": {
+    "x": 0.01,
+    "y": 0.8,
+    "w": 0.58,
+    "h": 0.17,
+    "at": "invoice"
+   }
+  },
+  {
+   "at": "It could spot",
+   "type": "headline",
+   "title": "Spot the gap before\na customer does",
+   "red": "the gap",
+   "mark": {
+    "type": "circle",
+    "text": "the gap",
+    "at": "gap"
+   },
+   "media": "media/v01/empty.jpg",
+   "mediaKind": "image",
+   "credit": "photo: John Cameron / Unsplash License",
+   "caption": "An empty shelf run",
+   "note": "Push-in on the bare shelves as the circle draws on \"the gap\"."
+  },
+  {
+   "at": "No scanner",
+   "type": "cards",
+   "title": "Nothing new to buy",
+   "items": [
+    {
+     "label": "NO",
+     "text": "Scanner",
+     "at": "scanner"
+    },
+    {
+     "label": "NO",
+     "text": "Barcodes",
+     "at": "barcodes"
+    },
+    {
+     "label": "NO",
+     "text": "New system",
+     "at": "new system"
+    }
+   ],
+   "media": "media/v01/phone_shot.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Nguyễn Lê Hoài Châu / Unsplash License",
+   "caption": "An ordinary phone camera",
+   "note": "Three NO cards stack in over the same phone camera (callback to beat 2)."
+  },
+  {
+   "at": "just the phone",
+   "type": "headline",
+   "tag": "06 YOUR MOVE",
+   "title": "Just the phone\nyou already have",
+   "red": "you already have",
+   "note": "Punchline: clean headline."
+  },
+  {
+   "at": "an AI that",
+   "type": "brand",
+   "sub": "An AI that can finally see.",
+   "note": "Ravion Lab end card."
+  }
+ ]
+}

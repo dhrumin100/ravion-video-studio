@@ -1,0 +1,487 @@
+{
+ "id": "v10",
+ "title": "One brief before breakfast",
+ "beats": [
+  {
+   "at": "Most owners",
+   "type": "prop",
+   "prop": "inbox",
+   "tag": "01 THE PROBLEM",
+   "title": "Your morning starts\nin the inbox.",
+   "red": "inbox",
+   "chat": "Inbox",
+   "totalSub": "emails",
+   "items": [
+    {
+     "name": "Suppliers",
+     "last": "Re: delivery date?",
+     "unread": 14,
+     "time": "6:58",
+     "pre": true
+    },
+    {
+     "name": "Customers",
+     "last": "Can you send the quote?",
+     "unread": 21,
+     "time": "7:01",
+     "at": "owners"
+    },
+    {
+     "name": "Accounts",
+     "last": "Invoice overdue",
+     "unread": 8,
+     "time": "7:03",
+     "at": "day"
+    },
+    {
+     "name": "Team",
+     "last": "Who is covering today?",
+     "unread": 11,
+     "time": "7:04",
+     "at": "digging"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Email folders pile up with unread counts while the total climbs"
+  },
+  {
+   "at": "trying to find",
+   "type": "media",
+   "fill": true,
+   "title": "What's on fire?",
+   "red": "on fire?",
+   "media": "media/v10/mk_1787.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "items": [
+    {
+     "text": "Unread thread",
+     "at": "find"
+    },
+    {
+     "text": "Late payment",
+     "at": "on fire",
+     "hot": true
+    }
+   ],
+   "note": "HD clip of email on a phone; two problem chips land"
+  },
+  {
+   "at": "But AI can",
+   "type": "media",
+   "title": "AI digs before\nyou wake up.",
+   "media": "media/v10/duet_brief.mp4",
+   "mediaKind": "video",
+   "caption": "Official Claude Duet demo",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo: morning notification opens into the brief"
+  },
+  {
+   "at": "New assistants",
+   "type": "news",
+   "tag": "02 THE PROOF",
+   "title": "Meet Claude Duet",
+   "items": [
+    {
+     "outlet": "TechCrunch",
+     "date": "22 Oct 2026",
+     "headline": "Claude Duet app is Anthropic’s bet on agents",
+     "image": "media/v10/news_techcrunch.png",
+     "at": "New assistants"
+    },
+    {
+     "outlet": "Engadget",
+     "date": "21 Oct 2026",
+     "headline": "Claude Duet is Anthropic's answer to Meta Muse and OpenAI Dots",
+     "image": "media/v10/news_engadget.png",
+     "at": "Claude Douay"
+    }
+   ],
+   "credit": "techcrunch.com, engadget.com",
+   "note": "Two real headlines fan in on the name"
+  },
+  {
+   "at": "your email",
+   "type": "prop",
+   "prop": "flow",
+   "title": "It watches",
+   "items": [
+    {
+     "label": "CONNECTED",
+     "text": "Email",
+     "at": "email"
+    },
+    {
+     "label": "CONNECTED",
+     "text": "Calendar",
+     "at": "calendar"
+    },
+    {
+     "label": "CONNECTED",
+     "text": "Invoices",
+     "at": "and invoices"
+    },
+    {
+     "label": "AI",
+     "text": "Reads all three",
+     "at": "invoices"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Three sources connect into the AI step"
+  },
+  {
+   "at": "Every morning",
+   "type": "proof",
+   "title": "One short brief",
+   "kind": "article",
+   "source": "Anthropic (claude.com)",
+   "date": "21 Oct 2026",
+   "headline": "Introducing Claude Duet",
+   "quote": "Each morning, it sends you a short brief on the most important items",
+   "url": "claude.com/resources/articles/claude-duet",
+   "media": "media/v10/duet_article.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Every morning, one brief",
+     "at": "brief"
+    }
+   ],
+   "credit": "claude.com/resources/articles/claude-duet",
+   "note": "Anthropic article with the exact morning-brief quote"
+  },
+  {
+   "at": "which invoices",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Your brief\n(example)",
+   "time": "7:02",
+   "date": "Tuesday morning",
+   "items": [
+    {
+     "app": "Morning brief",
+     "title": "2 invoices overdue",
+     "text": "$1,240 waiting to be paid",
+     "hot": true,
+     "at": "invoices are overdue"
+    },
+    {
+     "app": "Morning brief",
+     "title": "Supplier waiting",
+     "text": "Northside Supply needs your reply",
+     "at": "supplier"
+    },
+    {
+     "app": "Morning brief",
+     "title": "2 meetings clash",
+     "text": "Both booked for 11:00 today",
+     "at": "meetings"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Lock screen at 7:02; the three brief items land on cue"
+  },
+  {
+   "at": "Now you're",
+   "type": "prop",
+   "prop": "phone",
+   "tag": "03 YOUR CONTROL",
+   "title": "The worry:\nAI sending things?",
+   "red": "sending things?",
+   "chat": "Assistant",
+   "chatSub": "Morning brief",
+   "items": [
+    {
+     "kind": "text",
+     "from": "Assistant",
+     "text": "Draft to Northside Supply is ready.",
+     "pre": true
+    },
+    {
+     "kind": "text",
+     "out": true,
+     "text": "I don't want AI sending things for me.",
+     "at": "I don't want"
+    }
+   ],
+   "side": [
+    {
+     "label": "DRAFT",
+     "text": "Not sent",
+     "hot": true,
+     "at": "sending"
+    },
+    {
+     "label": "YOUR CALL",
+     "text": "Waiting",
+     "at": "for me"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Brief as a chat; the draft stays unsent"
+  },
+  {
+   "at": "Good",
+   "type": "post",
+   "network": "X",
+   "name": "Claude",
+   "handle": "@claudeai",
+   "avatar": "media/v10/avatar_claude.jpg",
+   "date": "21 Oct 2026",
+   "text": "We’re opening a research preview of Claude Duet, a new app where Claude works as a proactive agent. … keeps working when you step away, and checks with you before it acts on your behalf.",
+   "views": "12.0M",
+   "likes": "56K",
+   "media": "media/v10/duet_send.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "url": "https://x.com/claudeai/status/2112984664256241837",
+   "note": "Anthropic's own post: \"checks with you before it acts\""
+  },
+  {
+   "at": "It asks before",
+   "type": "proof",
+   "title": "It asks first",
+   "kind": "doc",
+   "source": "Claude Help Center",
+   "date": "Seen 22 Dec 2026",
+   "headline": "Get started with Claude Duet",
+   "quote": "it's designed to ask before important actions, like sending an email or making a payment.",
+   "url": "support.claude.com/en/articles/17631495",
+   "media": "media/v10/help_ask.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Before it sends or pays",
+     "at": "sends"
+    },
+    {
+     "text": "Before it deletes",
+     "at": "deletes"
+    },
+    {
+     "text": "Scheduled tasks may not ask",
+     "at": "anything"
+    }
+   ],
+   "credit": "support.claude.com",
+   "focus": {
+    "x": 0.01,
+    "y": 0.455,
+    "w": 0.98,
+    "h": 0.12,
+    "at": "sends"
+   },
+   "note": "Help page; red box on \"ask before important actions\""
+  },
+  {
+   "at": "and your morning",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "And the brief\ngrows with you.",
+   "red": "grows",
+   "media": "media/v10/duet_sources.mp4",
+   "mediaKind": "video",
+   "caption": "Official demo: connected business data",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo: it offers a sales dashboard from connected data",
+   "mediaFrom": 3
+  },
+  {
+   "at": "A weekly snapshot",
+   "type": "prop",
+   "prop": "table",
+   "title": "Weekly snapshot:\ncash in, cash out",
+   "red": "cash in, cash out",
+   "sheet": "This week",
+   "sheetSub": "Example",
+   "cols": [
+    {
+     "name": "Item",
+     "w": 2.1
+    },
+    {
+     "name": "Amount",
+     "w": 1.2
+    },
+    {
+     "name": "Flow",
+     "w": 0.8,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Payments received",
+      "$8,400",
+      "In"
+     ],
+     "at": "cash in"
+    },
+    {
+     "cells": [
+      "Invoices due",
+      "$1,240",
+      "In"
+     ],
+     "at": "in and"
+    },
+    {
+     "cells": [
+      "Supplier bills",
+      "$3,150",
+      "Out"
+     ],
+     "at": "cash out"
+    },
+    {
+     "cells": [
+      "Payroll",
+      "$4,200",
+      "Out"
+     ],
+     "at": "out"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Cash sheet fills: money in, then money out"
+  },
+  {
+   "at": "a list of",
+   "type": "prop",
+   "prop": "table",
+   "title": "Regulars who\nwent quiet",
+   "red": "quiet",
+   "sheet": "Customers",
+   "sheetSub": "No order in 60+ days",
+   "cols": [
+    {
+     "name": "Customer",
+     "w": 1.9
+    },
+    {
+     "name": "Last order",
+     "w": 1.1
+    },
+    {
+     "name": "Next",
+     "w": 1.1,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Harbor Café",
+      "64 days",
+      "Follow up"
+     ],
+     "at": "regular customers",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Lakeview Studio",
+      "71 days",
+      "Follow up"
+     ],
+     "at": "haven't",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Greenfield & Co",
+      "88 days",
+      "Follow up"
+     ],
+     "at": "60 days",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Quiet regulars list with follow-up chips"
+  },
+  {
+   "at": "a reminder",
+   "type": "prop",
+   "prop": "screen",
+   "title": "A contract renews\nnext week",
+   "red": "next week",
+   "app": "Reminder",
+   "badge": "From your brief",
+   "items": [
+    {
+     "label": "Team member",
+     "text": "Sam R.",
+     "at": "staff"
+    },
+    {
+     "label": "Contract",
+     "text": "Renews next week",
+     "at": "contract"
+    },
+    {
+     "label": "To do",
+     "text": "Review the terms",
+     "at": "renews"
+    }
+   ],
+   "button": "Open contract",
+   "buttonAt": "week",
+   "done": "Opened",
+   "credit": "Illustration",
+   "note": "Reminder card types itself in"
+  },
+  {
+   "at": "You stay",
+   "type": "headline",
+   "tag": "05 YOUR MOVE",
+   "title": "You stay\nin charge.",
+   "red": "in charge",
+   "mark": {
+    "type": "underline",
+    "text": "in charge",
+    "at": "charge"
+   },
+   "media": "media/v10/duet_send.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo \"You keep the final say\" under the headline"
+  },
+  {
+   "at": "You just stop",
+   "type": "headline",
+   "title": "Stop being the\nsearch engine.",
+   "red": "search engine",
+   "mark": {
+    "type": "strike",
+    "text": "search engine",
+    "at": "search engine"
+   },
+   "note": "Demo: it raises a task before you go looking; \"search engine\" struck out",
+   "media": "media/v10/duet_permit.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)"
+  },
+  {
+   "at": "What's the first",
+   "type": "media",
+   "fill": true,
+   "title": "What do you check\nfirst?",
+   "red": "first",
+   "media": "media/v10/mk_236.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Morning coffee pour under the question"
+  },
+  {
+   "at": "Comment it",
+   "type": "cta",
+   "title": "What's the first thing\nyou check every morning?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card with comment button"
+  }
+ ]
+}

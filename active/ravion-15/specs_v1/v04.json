@@ -1,0 +1,258 @@
+{
+ "id": "v04",
+ "title": "Just tell your computer",
+ "beats": [
+  {
+   "at": "Every business has",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "That one piece\nof software",
+   "red": "one piece",
+   "sub": "Every business has it",
+   "subAt": "software"
+  },
+  {
+   "at": "10 years old",
+   "type": "cards",
+   "title": "You know the one",
+   "items": [
+    {
+     "label": "AGE",
+     "text": "10 years old",
+     "at": "10 years"
+    },
+    {
+     "label": "DATA",
+     "text": "No export button",
+     "at": "export button",
+     "hot": true
+    },
+    {
+     "label": "DAILY",
+     "text": "Clicked every morning",
+     "at": "clicks through"
+    }
+   ]
+  },
+  {
+   "at": "but you don't",
+   "type": "headline",
+   "title": "You don't have\nto replace it",
+   "red": "replace it",
+   "mark": {
+    "type": "strike",
+    "text": "replace it",
+    "at": "replace it"
+   }
+  },
+  {
+   "at": "You can just",
+   "type": "headline",
+   "title": "Just tell your\ncomputer what to do",
+   "red": "tell",
+   "sub": "In plain words",
+   "subAt": "what to do"
+  },
+  {
+   "at": "OpenAI's new skydive",
+   "type": "proof",
+   "tag": "02 THE PROOF",
+   "title": "OpenAI Skydive",
+   "kind": "post",
+   "source": "@OpenAI on X",
+   "date": "14 Dec 2026",
+   "headline": "Introducing Skydive in ChatGPT",
+   "quote": "You speak. Skydive does.",
+   "stat": {
+    "value": "39.5M",
+    "label": "views"
+   },
+   "url": "x.com/OpenAI/status/2132557293476823050",
+   "media": "media/v04/skydive-calendar.mp4",
+   "mediaKind": "video",
+   "items": [
+    {
+     "text": "Watches your screen",
+     "at": "watches your screen"
+    },
+    {
+     "text": "Clicks and types",
+     "at": "clicks and types"
+    },
+    {
+     "text": "While you talk",
+     "at": "you talk"
+    }
+   ]
+  },
+  {
+   "at": "It's on Mac",
+   "type": "proof",
+   "title": "Mac first",
+   "kind": "post",
+   "source": "@ChatGPT on X",
+   "date": "18 Dec 2026",
+   "headline": "Update: now on Windows too",
+   "quote": "Skydive into the ChatGPT desktop app for Windows.",
+   "url": "x.com/ChatGPT/status/2134029835479499198",
+   "items": [
+    {
+     "text": "Mac: 14 Dec",
+     "at": "Mac"
+    },
+    {
+     "text": "Windows: 18 Dec",
+     "at": "for now"
+    }
+   ]
+  },
+  {
+   "at": "and OpenAI says",
+   "type": "stat",
+   "title": "How fast",
+   "value": "10x",
+   "label": "Over 10x faster than computer use before",
+   "source": "OpenAI, Meet Skydive, 14 Dec 2026"
+  },
+  {
+   "at": "so picture this",
+   "type": "headline",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "Picture this\nmorning",
+   "red": "morning"
+  },
+  {
+   "at": "Open the supplier",
+   "type": "prompt",
+   "title": "You say it",
+   "lines": [
+    {
+     "text": "Open the supplier portal",
+     "at": "Open the supplier"
+    },
+    {
+     "text": "Download today's orders",
+     "at": "download today's"
+    },
+    {
+     "text": "Put them in the sheet",
+     "at": "put them"
+    }
+   ]
+  },
+  {
+   "at": "Take every invoice",
+   "type": "prompt",
+   "title": "Then the invoices",
+   "lines": [
+    {
+     "text": "Take every invoice in this inbox",
+     "at": "every invoice"
+    },
+    {
+     "text": "Enter it into the billing software",
+     "at": "enter it"
+    }
+   ]
+  },
+  {
+   "at": "Update the stock",
+   "type": "prompt",
+   "title": "Then the stock",
+   "lines": [
+    {
+     "text": "Update the stock count",
+     "at": "stock count"
+    },
+    {
+     "text": "...in the old system",
+     "at": "old system"
+    }
+   ]
+  },
+  {
+   "at": "Each of those",
+   "type": "compare",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "The same jobs",
+   "left": {
+    "label": "BEFORE",
+    "items": [
+     "Someone's morning"
+    ]
+   },
+   "right": {
+    "label": "NOW",
+    "items": [
+     "One sentence"
+    ]
+   },
+   "leftAt": "someone's morning",
+   "rightAt": "one sentence"
+  },
+  {
+   "at": "And your new",
+   "type": "chat",
+   "title": "Your new hire",
+   "items": [
+    {
+     "from": "New hire",
+     "text": "Where do I find things?",
+     "at": "new hire"
+    },
+    {
+     "from": "Computer",
+     "text": "Here. Let me show you.",
+     "at": "ask where"
+    }
+   ]
+  },
+  {
+   "at": "and the computer",
+   "type": "proof",
+   "kind": "video",
+   "source": "OpenAI launch video",
+   "date": "14 Dec 2026",
+   "headline": "Skydive working across Mac apps",
+   "url": "x.com/OpenAI/status/2132557293476823050",
+   "media": "media/v04/skydive-inbox.mp4",
+   "mediaKind": "video",
+   "items": [
+    {
+     "text": "You ask",
+     "at": "the computer"
+    },
+    {
+     "text": "It shows you",
+     "at": "shows them"
+    }
+   ]
+  },
+  {
+   "at": "Nobody had to",
+   "type": "headline",
+   "title": "Nobody rebuilt\nthe old software",
+   "red": "old software",
+   "mark": {
+    "type": "underline",
+    "text": "old software",
+    "at": "old software"
+   }
+  },
+  {
+   "at": "Something new just",
+   "type": "headline",
+   "title": "Something new\nlearned to use it",
+   "red": "learned",
+   "mark": {
+    "type": "circle",
+    "text": "learned",
+    "at": "learned"
+   }
+  },
+  {
+   "at": "use it",
+   "type": "brand"
+  }
+ ]
+}

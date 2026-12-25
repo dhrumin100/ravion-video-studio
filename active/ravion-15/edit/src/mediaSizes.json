@@ -1,0 +1,1240 @@
+{
+ "media/v01/aisle.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/avatar.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v01/counting.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/empty.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/expiry.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/mk_43270.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 7.590917
+ },
+ "media/v01/mk_4705.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 15.448767
+ },
+ "media/v01/mk_48129.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 11.92
+ },
+ "media/v01/mk_4915.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v01/mk_49349.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 6.28
+ },
+ "media/v01/mk_5903.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12.012
+ },
+ "media/v01/news_mcgoo.png": {
+  "w": 1080,
+  "h": 626
+ },
+ "media/v01/phone_shot.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/p_shelf.jpg": {
+  "w": 600,
+  "h": 780
+ },
+ "media/v01/shelfscout_app.png": {
+  "w": 1080,
+  "h": 734
+ },
+ "media/v01/shelfscout_invoice.png": {
+  "w": 1080,
+  "h": 476
+ },
+ "media/v01/shelfscout_note.png": {
+  "w": 648,
+  "h": 148
+ },
+ "media/v01/shelf_labels.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/stockroom.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v01/taxi.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 12
+ },
+ "media/v02/avatar.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v02/coldroom.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/compressor.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/engine.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/espresso.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/factory.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/ikts.png": {
+  "w": 2160,
+  "h": 2000
+ },
+ "media/v02/ikts_crop.png": {
+  "w": 1080,
+  "h": 1068
+ },
+ "media/v02/ikts_sensors.png": {
+  "w": 1080,
+  "h": 732
+ },
+ "media/v02/listen.mp4": {
+  "w": 1080,
+  "h": 1080,
+  "d": 10
+ },
+ "media/v02/mk_14631.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v02/mk_17675.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v02/mk_2250.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v02/mk_40518.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 6.625
+ },
+ "media/v02/mk_41865.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 12.012
+ },
+ "media/v02/mk_4716.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 11.6116
+ },
+ "media/v02/motor.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/news_clash.png": {
+  "w": 1080,
+  "h": 896
+ },
+ "media/v02/repair.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/score.mp4": {
+  "w": 1080,
+  "h": 1080,
+  "d": 6
+ },
+ "media/v02/technician.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v02/van.jpg": {
+  "w": 1400,
+  "h": 1000
+ },
+ "media/v03/aisle-shoppers.jpg": {
+  "w": 1280,
+  "h": 960
+ },
+ "media/v03/astra-launch.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 9
+ },
+ "media/v03/cctv-ceiling.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v03/cctv-dome.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v03/checkout-queue.jpg": {
+  "w": 1280,
+  "h": 960
+ },
+ "media/v03/cined.png": {
+  "w": 1320,
+  "h": 1730
+ },
+ "media/v03/counter-staff.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v03/loading-dock.jpg": {
+  "w": 1000,
+  "h": 767
+ },
+ "media/v03/mk_15901.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 8
+ },
+ "media/v03/mk_22997.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v03/mk_23280.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v03/mk_34278.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v03/mk_4705.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v03/mk_48922.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v03/mk_49845.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v03/openai.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v03/production-line.jpg": {
+  "w": 1227,
+  "h": 663
+ },
+ "media/v03/p_cam.jpg": {
+  "w": 400,
+  "h": 400
+ },
+ "media/v03/p_sales.jpg": {
+  "w": 600,
+  "h": 800
+ },
+ "media/v03/sales-counter.jpg": {
+  "w": 1280,
+  "h": 960
+ },
+ "media/v03/unite-key.png": {
+  "w": 1570,
+  "h": 700
+ },
+ "media/v03/unite-top.png": {
+  "w": 1570,
+  "h": 1577
+ },
+ "media/v03/unite.png": {
+  "w": 2160,
+  "h": 2800
+ },
+ "media/v04/chatgpt.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v04/mk_1728.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v04/mk_1749.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 2.833333
+ },
+ "media/v04/mk_42652.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 11.333333
+ },
+ "media/v04/office-clicking.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v04/office-desk.jpg": {
+  "w": 1280,
+  "h": 711
+ },
+ "media/v04/office-morning.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v04/old-computers.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v04/openai.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v04/skydive-calendar.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 12
+ },
+ "media/v04/skydive-inbox.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 12
+ },
+ "media/v04/techstartups.png": {
+  "w": 1321,
+  "h": 1432
+ },
+ "media/v04/testingcatalog.png": {
+  "w": 2050,
+  "h": 1945
+ },
+ "media/v04/typing.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v04/windows.mp4": {
+  "w": 1080,
+  "h": 1080,
+  "d": 5.066667
+ },
+ "media/v05/bill.jpg": {
+  "w": 1024,
+  "h": 680
+ },
+ "media/v05/github_news.png": {
+  "w": 1200,
+  "h": 578
+ },
+ "media/v05/greengrocer.jpg": {
+  "w": 1200,
+  "h": 900
+ },
+ "media/v05/minicpm_card.png": {
+  "w": 1280,
+  "h": 905
+ },
+ "media/v05/mk_242.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 9.050708
+ },
+ "media/v05/mk_41183.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 5.797458
+ },
+ "media/v05/mk_45923.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 9.72
+ },
+ "media/v05/mk_4705.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v05/press_release.png": {
+  "w": 1200,
+  "h": 466
+ },
+ "media/v05/p_bill_blur.jpg": {
+  "w": 600,
+  "h": 780
+ },
+ "media/v05/p_bill_paper.jpg": {
+  "w": 600,
+  "h": 780
+ },
+ "media/v05/p_bill_pdf.jpg": {
+  "w": 600,
+  "h": 780
+ },
+ "media/v05/receipt.jpg": {
+  "w": 1100,
+  "h": 1126
+ },
+ "media/v05/three_bills.jpg": {
+  "w": 1280,
+  "h": 700
+ },
+ "media/v05/typing.jpg": {
+  "w": 1200,
+  "h": 800
+ },
+ "media/v06/auto_assist_approve.png": {
+  "w": 1160,
+  "h": 725
+ },
+ "media/v06/auto_assist_zoom.png": {
+  "w": 1040,
+  "h": 660
+ },
+ "media/v06/confidence_fields.png": {
+  "w": 355,
+  "h": 537
+ },
+ "media/v06/mk_1781.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v06/mk_46680.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12.012
+ },
+ "media/v06/reading_phone.jpg": {
+  "w": 1200,
+  "h": 800
+ },
+ "media/v06/support_desk.jpg": {
+  "w": 1200,
+  "h": 898
+ },
+ "media/v06/triage_view_intents.png": {
+  "w": 1013,
+  "h": 559
+ },
+ "media/v06/triage_view_sentiment.png": {
+  "w": 1024,
+  "h": 774
+ },
+ "media/v06/zd_demo_dashboard.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 10
+ },
+ "media/v06/zd_demo_ticket.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 10
+ },
+ "media/v06/zd_demo_ticket_zoom.mp4": {
+  "w": 1260,
+  "h": 960,
+  "d": 10
+ },
+ "media/v06/zendesk_announce.png": {
+  "w": 1200,
+  "h": 600
+ },
+ "media/v06/zendesk_card.png": {
+  "w": 2160,
+  "h": 920
+ },
+ "media/v06/zendesk_confidence_line.png": {
+  "w": 1200,
+  "h": 292
+ },
+ "media/v06/zendesk_workflows.png": {
+  "w": 1200,
+  "h": 544
+ },
+ "media/v07/bt_headline.png": {
+  "w": 2160,
+  "h": 540
+ },
+ "media/v07/clothes_rack.jpg": {
+  "w": 1024,
+  "h": 768
+ },
+ "media/v07/dh_headline.png": {
+  "w": 1420,
+  "h": 660
+ },
+ "media/v07/gemini_docs.png": {
+  "w": 1680,
+  "h": 1150
+ },
+ "media/v07/kurti.jpg": {
+  "w": 1024,
+  "h": 768
+ },
+ "media/v07/meta_agent_card.png": {
+  "w": 656,
+  "h": 369
+ },
+ "media/v07/meta_onboarding.jpg": {
+  "w": 1600,
+  "h": 900
+ },
+ "media/v07/meta_top.png": {
+  "w": 1420,
+  "h": 1560
+ },
+ "media/v07/mk_42133.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 10.552208
+ },
+ "media/v07/mk_42137.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 12.012
+ },
+ "media/v07/mk_42652.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 11.344667
+ },
+ "media/v07/phone_hand.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v07/p_blouse.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v07/p_brownloafer.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v07/p_dresses.jpg": {
+  "w": 600,
+  "h": 448
+ },
+ "media/v07/p_heels.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v07/p_knit.jpg": {
+  "w": 600,
+  "h": 452
+ },
+ "media/v07/p_loafer.jpg": {
+  "w": 600,
+  "h": 600
+ },
+ "media/v07/p_oxford.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v07/p_redloafer.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v07/racks_jaipur.jpg": {
+  "w": 1280,
+  "h": 840
+ },
+ "media/v07/shoe_stall.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v07/shop_jaipur.jpg": {
+  "w": 1280,
+  "h": 908
+ },
+ "media/v07/stock_stacks.jpg": {
+  "w": 1280,
+  "h": 874
+ },
+ "media/v07/tc_global_hero.png": {
+  "w": 1080,
+  "h": 660
+ },
+ "media/v07/tc_global_para.png": {
+  "w": 1080,
+  "h": 300
+ },
+ "media/v07/whatsapp_icon.jpg": {
+  "w": 1024,
+  "h": 768
+ },
+ "media/v08/hbr_top.png": {
+  "w": 1420,
+  "h": 1200
+ },
+ "media/v08/mk_12946.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v08/mk_39803.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v08/mk_914.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v08/mk_918.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 11.833333
+ },
+ "media/v08/office_desk.jpg": {
+  "w": 1280,
+  "h": 906
+ },
+ "media/v08/phone_call.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v08/phone_call2.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v08/property_sign.jpg": {
+  "w": 1280,
+  "h": 1706
+ },
+ "media/v08/sc_headline.png": {
+  "w": 1500,
+  "h": 470
+ },
+ "media/v08/sticky_wall.jpg": {
+  "w": 1280,
+  "h": 720
+ },
+ "media/v09/avatar_cohere.png": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v09/blog_crop.png": {
+  "w": 2160,
+  "h": 2000
+ },
+ "media/v09/cohere_blog.png": {
+  "w": 2160,
+  "h": 2240
+ },
+ "media/v09/cohere_ondevice.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 9
+ },
+ "media/v09/cohere_text.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 6
+ },
+ "media/v09/cohere_transcribe.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 12
+ },
+ "media/v09/hf_card.png": {
+  "w": 2160,
+  "h": 2800
+ },
+ "media/v09/hf_crop.png": {
+  "w": 2160,
+  "h": 1020
+ },
+ "media/v09/mk_21401.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v09/mk_23064.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v09/mk_39815.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 6.833333
+ },
+ "media/v09/mk_4658.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v09/mk_4809.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v09/news_voiceaispace.png": {
+  "w": 1980,
+  "h": 760
+ },
+ "media/v09/photo_agent.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v09/photo_agent2.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v09/photo_phone.jpg": {
+  "w": 1280,
+  "h": 927
+ },
+ "media/v09/photo_training.jpg": {
+  "w": 950,
+  "h": 633
+ },
+ "media/v10/avatar_claude.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v10/duet_article.png": {
+  "w": 2160,
+  "h": 2800
+ },
+ "media/v10/duet_brief.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 8
+ },
+ "media/v10/duet_help.png": {
+  "w": 2160,
+  "h": 2800
+ },
+ "media/v10/duet_permit.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 7
+ },
+ "media/v10/duet_send.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 9
+ },
+ "media/v10/duet_sources.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 8
+ },
+ "media/v10/help_ask.png": {
+  "w": 1520,
+  "h": 880
+ },
+ "media/v10/help_brief.png": {
+  "w": 1520,
+  "h": 220
+ },
+ "media/v10/mk_1787.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v10/mk_236.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v10/news_9to5mac.png": {
+  "w": 1800,
+  "h": 1070
+ },
+ "media/v10/news_engadget.png": {
+  "w": 1620,
+  "h": 1360
+ },
+ "media/v10/news_techcrunch.png": {
+  "w": 2160,
+  "h": 1350
+ },
+ "media/v10/photo_calendar.jpg": {
+  "w": 1280,
+  "h": 960
+ },
+ "media/v10/photo_coffee.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v10/photo_inbox.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v10/photo_owner.jpg": {
+  "w": 1280,
+  "h": 854
+ },
+ "media/v10/photo_shop.jpg": {
+  "w": 1280,
+  "h": 960
+ },
+ "media/v11/calendar.jpg": {
+  "w": 960,
+  "h": 720
+ },
+ "media/v11/hs_accounts.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 8.6
+ },
+ "media/v11/hs_accounts_crop.mp4": {
+  "w": 1080,
+  "h": 796,
+  "d": 8.6
+ },
+ "media/v11/hs_email.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 5.6
+ },
+ "media/v11/hs_email_crop.mp4": {
+  "w": 1080,
+  "h": 720,
+  "d": 2.4
+ },
+ "media/v11/hs_inbox.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 3.966667
+ },
+ "media/v11/hs_research.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 7.666667
+ },
+ "media/v11/hs_research_crop.mp4": {
+  "w": 1080,
+  "h": 960,
+  "d": 7.666667
+ },
+ "media/v11/hs_review.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 2.9
+ },
+ "media/v11/hs_review_crop.mp4": {
+  "w": 1080,
+  "h": 840,
+  "d": 2.9
+ },
+ "media/v11/hubspot.png": {
+  "w": 1600,
+  "h": 637
+ },
+ "media/v11/hunter_56.png": {
+  "w": 1800,
+  "h": 360
+ },
+ "media/v11/mk_308.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v11/mk_41174.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 7.25725
+ },
+ "media/v11/mk_41183.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 5.797458
+ },
+ "media/v11/mk_43270.mp4": {
+  "w": 1080,
+  "h": 1920,
+  "d": 7.590917
+ },
+ "media/v11/news_apollo.png": {
+  "w": 1200,
+  "h": 1060
+ },
+ "media/v11/news_hubspot.png": {
+  "w": 2160,
+  "h": 640
+ },
+ "media/v11/news_salesforce.png": {
+  "w": 1460,
+  "h": 760
+ },
+ "media/v11/p_site.png": {
+  "w": 660,
+  "h": 860
+ },
+ "media/v11/storefront.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v11/typing.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v12/cafe_menu.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v12/dropper.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v12/flatlay_ig.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v12/gdm_avatar.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v12/google_blog.png": {
+  "w": 1600,
+  "h": 815
+ },
+ "media/v12/menu_poster.png": {
+  "w": 760,
+  "h": 988
+ },
+ "media/v12/mk_23148.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v12/mk_41859.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v12/mk_44119.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 9.843167
+ },
+ "media/v12/mk_50598.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v12/nb3_layers.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 7.3
+ },
+ "media/v12/nb3_objects.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 6.8
+ },
+ "media/v12/nb3_recolor.mp4": {
+  "w": 1080,
+  "h": 608,
+  "d": 7.2
+ },
+ "media/v12/overchat.png": {
+  "w": 1500,
+  "h": 760
+ },
+ "media/v12/product_white.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v12/p_cup.jpg": {
+  "w": 760,
+  "h": 760
+ },
+ "media/v12/p_heels.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v12/p_knit.jpg": {
+  "w": 600,
+  "h": 452
+ },
+ "media/v12/p_loafer.jpg": {
+  "w": 600,
+  "h": 600
+ },
+ "media/v12/p_oxford.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v12/p_redloafer.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v12/text_edit.mp4": {
+  "w": 1080,
+  "h": 1012,
+  "d": 8
+ },
+ "media/v13/avatar.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v13/bills.jpg": {
+  "w": 768,
+  "h": 852
+ },
+ "media/v13/flipchart.jpg": {
+  "w": 1280,
+  "h": 834
+ },
+ "media/v13/followup.jpg": {
+  "w": 1280,
+  "h": 770
+ },
+ "media/v13/mk_23043.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v13/mk_308.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v13/mk_32833.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v13/mk_46680.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12.012
+ },
+ "media/v13/mk_4809.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12.012
+ },
+ "media/v13/mk_918.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 11.845167
+ },
+ "media/v13/news-nbc.png": {
+  "w": 940,
+  "h": 300
+ },
+ "media/v13/news-unite.png": {
+  "w": 760,
+  "h": 780
+ },
+ "media/v13/notebook.jpg": {
+  "w": 1280,
+  "h": 1010
+ },
+ "media/v13/openai-post.jpg": {
+  "w": 2400,
+  "h": 1350
+ },
+ "media/v13/p_shoe.jpg": {
+  "w": 600,
+  "h": 450
+ },
+ "media/v13/report.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v13/team.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v13/unite-figures.png": {
+  "w": 760,
+  "h": 165
+ },
+ "media/v13/whiteboard.jpg": {
+  "w": 1280,
+  "h": 761
+ },
+ "media/v14/anthropic.mp4": {
+  "w": 1080,
+  "h": 568,
+  "d": 8
+ },
+ "media/v14/checklist.jpg": {
+  "w": 1280,
+  "h": 1010
+ },
+ "media/v14/flipchart.jpg": {
+  "w": 1280,
+  "h": 834
+ },
+ "media/v14/fortune.png": {
+  "w": 1200,
+  "h": 433
+ },
+ "media/v14/kingy_reply.png": {
+  "w": 1040,
+  "h": 264
+ },
+ "media/v14/metr.png": {
+  "w": 1080,
+  "h": 370
+ },
+ "media/v14/mk_1728.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v14/mk_1749.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 2.833333
+ },
+ "media/v14/mk_4809.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v14/mk_49845.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 12
+ },
+ "media/v14/news-hindu.png": {
+  "w": 700,
+  "h": 200
+ },
+ "media/v14/news-prefect.png": {
+  "w": 760,
+  "h": 780
+ },
+ "media/v14/night.jpg": {
+  "w": 1280,
+  "h": 960
+ },
+ "media/v14/report.jpg": {
+  "w": 1280,
+  "h": 853
+ },
+ "media/v14/review.jpg": {
+  "w": 1280,
+  "h": 761
+ },
+ "media/v14/test.png": {
+  "w": 1200,
+  "h": 420
+ },
+ "media/v15/aa.png": {
+  "w": 1344,
+  "h": 860
+ },
+ "media/v15/aa_cost.png": {
+  "w": 668,
+  "h": 622
+ },
+ "media/v15/bills.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v15/chatgpt_user.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v15/contract.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v15/email.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v15/epoch.png": {
+  "w": 1040,
+  "h": 1180
+ },
+ "media/v15/epoch_avatar.jpg": {
+  "w": 200,
+  "h": 200
+ },
+ "media/v15/epoch_chart.jpg": {
+  "w": 2048,
+  "h": 1553
+ },
+ "media/v15/epoch_quote.png": {
+  "w": 1040,
+  "h": 350
+ },
+ "media/v15/fortune.png": {
+  "w": 1080,
+  "h": 350
+ },
+ "media/v15/invoice.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v15/mk_23282.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v15/mk_46680.mp4": {
+  "w": 1280,
+  "h": 720,
+  "d": 12
+ },
+ "media/v15/mk_918.mp4": {
+  "w": 1920,
+  "h": 1080,
+  "d": 11.833333
+ },
+ "media/v15/money.jpg": {
+  "w": 960,
+  "h": 640
+ },
+ "media/v15/npr.png": {
+  "w": 1080,
+  "h": 350
+ },
+ "media/v15/proposal.jpg": {
+  "w": 960,
+  "h": 720
+ },
+ "media/v15/p_contract.png": {
+  "w": 600,
+  "h": 780
+ },
+ "media/v15/p_invoice.png": {
+  "w": 600,
+  "h": 780
+ },
+ "media/v15/vals.png": {
+  "w": 1060,
+  "h": 242
+ }
+}

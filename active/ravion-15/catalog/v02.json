@@ -1,0 +1,333 @@
+{
+ "id": "v02",
+ "title": "AI can hear a breakdown coming",
+ "total": 59.309999999999995,
+ "pct": 90,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 3.06,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your compressor whines for weeks before it dies.",
+   "type": "prop",
+   "screen": "[designed wave] · Your compressor whines for weeks · A new whine · Still running. Louder. · It dies.",
+   "assets": [],
+   "src": "Illustration · Compressor · microphone",
+   "note": "Designed: live audio from a machine; the signal turns red on the noise.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 2,
+   "start": 3.06,
+   "end": 4.55,
+   "chapter": "01 THE PROBLEM",
+   "said": "Who's listening?",
+   "type": "media",
+   "screen": "Who's listening?",
+   "assets": [
+    "media/v02/mk_2250.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD close-up of a machine running with no one there; circle on \"listening\".",
+   "caption": "A machine left running",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 3,
+   "start": 4.55,
+   "end": 6.9399999999999995,
+   "chapter": "01 THE PROBLEM",
+   "said": "AI can now hear the difference.",
+   "type": "news",
+   "screen": "AI can now hear the difference · Mechanics \"not safe from AI\" as ChatGPT correctly identifies car faults · Researcher Says OpenAI’s Astra Diagnosed 5 of 6 Broke",
+   "assets": [
+    "media/v02/news_clash.png"
+   ],
+   "src": "CarExpert 14 Dec 2026 · Clash Report 14 Dec 2026",
+   "note": "CarExpert headline lands, then the Clash Report screenshot on top on \"hear\".",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 4,
+   "start": 6.9399999999999995,
+   "end": 11.56,
+   "chapter": "02 THE PROOF",
+   "said": "Someone gave OpenAI's new GPT-6.3 Astra",
+   "type": "post",
+   "screen": "OpenAI's new GPT-6.3 Astra · … I gave Astra 6.3 audio from a car and asked it to diagnose what was wrong with just the audio … I did this with 5 others, and it ",
+   "assets": [
+    "media/v02/listen.mp4",
+    "media/v02/avatar.jpg"
+   ],
+   "src": "x.com/atareh/status/2132229301802295714 · source: x.com/atareh",
+   "note": "The original post rebuilt, demo clip playing.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 5,
+   "start": 11.56,
+   "end": 16.020000000000003,
+   "chapter": "02 THE PROOF",
+   "said": "six recordings of broken cars. Sound only, no picture.",
+   "type": "prop",
+   "screen": "[designed wave] · Six broken cars, six recordings · Sound only · No picture",
+   "assets": [],
+   "src": "Illustration · Broken car · recording",
+   "note": "Designed: the recording playing; sound only, no picture.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 6,
+   "start": 16.020000000000003,
+   "end": 19.01,
+   "chapter": "02 THE PROOF",
+   "said": "It named the faulty part in five.",
+   "type": "proof",
+   "screen": "5 of 6 faults named · Blind test: what it heard vs the actual fault · 1 first test + 4 of 5 more",
+   "assets": [
+    "media/v02/score.mp4"
+   ],
+   "src": "x.com/atareh/status/2132229301802295714 · @atareh on X",
+   "note": "Score table from the test plays: what it heard vs the actual fault.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 7,
+   "start": 19.01,
+   "end": 20.25,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "Now think about your business,",
+   "type": "media",
+   "screen": "Now think about your business",
+   "assets": [
+    "media/v02/mk_17675.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip of production machinery.",
+   "caption": "Machinery at work",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 8,
+   "start": 20.25,
+   "end": 24.970000000000002,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "a small microphone next to the compressor, and alert the moment",
+   "type": "prop",
+   "screen": "[designed flow] · One small microphone · By the compressor · Learns its normal sound · Rhythm changed",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: microphone to AI to alert.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 9,
+   "start": 24.970000000000002,
+   "end": 26.73,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "its rhythm changes.",
+   "type": "proof",
+   "screen": "Already studied · CompWatch – Automatic monitoring of compressors for highly efficient maintenance",
+   "assets": [
+    "media/v02/ikts_crop.png"
+   ],
+   "src": "ikts.fraunhofer.de (CompWatch) · Fraunhofer IKTS",
+   "note": "Fraunhofer page with acoustic sensors; scroll to the \"early detection\" line.",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 10,
+   "start": 26.73,
+   "end": 30.51,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "A note to the technician before the line stops, not after,",
+   "type": "prop",
+   "screen": "[designed notify] · Before the line stops · Sounds different today · Line is still running · Today, 12:30",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: an example alert reaches the technician.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 30.51,
+   "end": 32.870000000000005,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "and it's not just factories.",
+   "type": "media",
+   "screen": "Not just factories",
+   "assets": [
+    "media/v02/mk_14631.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Aerial HD clip of a plant; strike through \"factories\".",
+   "caption": "A plant from above",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 12,
+   "start": 32.870000000000005,
+   "end": 35.53,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "The cold room fridge in a restaurant,",
+   "type": "media",
+   "screen": "The cold room in a restaurant",
+   "assets": [
+    "media/v02/mk_40518.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD view from inside a fridge as the door opens.",
+   "caption": "Inside a fridge",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 13,
+   "start": 35.53,
+   "end": 39.67,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "the delivery van that started making that noise again.",
+   "type": "prop",
+   "screen": "[designed wave] · The van making that noise again · Delivery round starts · The rattle is back",
+   "assets": [],
+   "src": "Illustration · Delivery van · microphone",
+   "note": "Designed: the van microphone catches the rattle again.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 39.67,
+   "end": 43.13,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "The coffee machine your whole cafe depends on.",
+   "type": "media",
+   "screen": "[full frame] · The coffee machine your cafe runs on",
+   "assets": [
+    "media/v02/mk_41865.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame vertical HD clip of an espresso pour.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 15,
+   "start": 43.13,
+   "end": 45.27,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "It won't replace your technician.",
+   "type": "media",
+   "screen": "It won't replace your technician",
+   "assets": [
+    "media/v02/mk_4716.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip of a technician working on an engine.",
+   "caption": "The technician still fixes it",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 16,
+   "start": 45.27,
+   "end": 47.95,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "It just tells them where to look earlier.",
+   "type": "headline",
+   "screen": "It tells them where to look earlier",
+   "assets": [
+    "media/v02/ikts_sensors.png"
+   ],
+   "src": "source: ikts.fraunhofer.de (© Fraunhofer IKTS)",
+   "note": "Labelled sensors show \"where to look\".",
+   "caption": "Sensor positions on a compressor",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 17,
+   "start": 47.95,
+   "end": 50.120000000000005,
+   "chapter": "05 YOUR MOVE",
+   "said": "Most breakdowns make a noise first.",
+   "type": "prop",
+   "screen": "[designed table] · Breakdowns often make a noise first",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: four machines being listened to; the noisy ones flip to at risk.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 18,
+   "start": 50.120000000000005,
+   "end": 51.49,
+   "chapter": "05 YOUR MOVE",
+   "said": "Now something can hear it.",
+   "type": "headline",
+   "screen": "Now something can hear it",
+   "assets": [
+    "media/v02/mk_2250.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Punchline over the machine from the hook.",
+   "caption": "A machine left running",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 19,
+   "start": 51.49,
+   "end": 55.71,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word noise, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Hear it before it breaks",
+   "assets": [],
+   "src": "",
+   "note": "Call to action card with the comment keyword.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 20,
+   "start": 55.71,
+   "end": 59.309999999999995,
+   "chapter": "05 YOUR MOVE",
+   "said": "",
+   "type": "brand",
+   "screen": "",
+   "assets": [],
+   "src": "",
+   "note": "Ravion Lab end card.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

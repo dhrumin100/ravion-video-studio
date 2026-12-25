@@ -1,0 +1,22 @@
+{
+  "id": "v03",
+  "title": "Your CCTV can finally report",
+  "beats": [
+    {"at": "Your shop's camera", "type": "headline", "tag": "01 THE PROBLEM", "title": "Your camera records\nevery hour", "red": "every hour", "sub": "You're open. It's recording.", "subAt": "you're open"},
+    {"at": "but nobody watches", "type": "headline", "title": "Nobody watches\na single minute", "red": "single minute", "mark": {"type": "circle", "text": "single minute", "at": "single minute"}},
+    {"at": "That used to", "type": "compare", "title": "It used to make sense", "left": {"label": "COST", "items": ["Pay a person", "To watch footage"]}, "right": {"label": "VALUE", "items": ["A few problems", "Found now and then"]}, "leftAt": "Paying someone", "rightAt": "problems they'd find"},
+    {"at": "But AI can", "type": "proof", "tag": "02 THE PROOF", "title": "AI can watch now", "kind": "post", "source": "@OpenAI on X", "date": "11 Dec 2026", "headline": "GPT-6.3 Astra starts rolling out", "quote": "GPT-6.3 Astra starts rolling out today", "url": "x.com/OpenAI/status/2131479599213351401", "media": "media/v03/astra-launch.mp4", "mediaKind": "video", "items": [{"text": "Watches video", "at": "watch video"}, {"text": "Hears sound", "at": "hear sound"}]},
+    {"at": "and it got", "type": "proof", "kind": "article", "source": "OpenAI", "date": "Dec 2026", "headline": "Introducing GPT-6.3 Astra", "quote": "This makes video analysis faster and less expensive.", "url": "openai.com/index/introducing-gpt-6-3-astra/"},
+    {"at": "OpenAI says one", "type": "stat", "title": "One answer about an\nhour-long video", "from": "$5.11", "value": "$0.26", "label": "Estimated cost per answer", "source": "OpenAI's LVBench figures, Dec 2026"},
+    {"at": "so your CCTV", "type": "proof", "kind": "article", "source": "Unite.AI", "date": "11 Dec 2026", "headline": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception", "url": "unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception/", "media": "media/v03/unite.png", "mediaKind": "image", "items": [{"text": "$5.11 before", "at": "CCTV"}, {"text": "$0.26 now", "at": "could tell"}]},
+    {"at": "the hour the", "type": "cards", "tag": "03 IN YOUR BUSINESS", "title": "What it could\ntell you", "items": [{"label": "THE QUEUE", "text": "When it got too long", "at": "queue got", "hot": true}, {"label": "THE DOOR", "text": "When people left", "at": "walked out"}]},
+    {"at": "The shelf everyone", "type": "compare", "title": "The shelf", "left": {"label": "STOPS", "items": ["Everyone looks"]}, "right": {"label": "SALES", "items": ["Nobody buys"]}, "leftAt": "everyone stops", "rightAt": "nobody buys"},
+    {"at": "The counter where", "type": "compare", "title": "The counter", "left": {"label": "STAFF", "items": ["Standing, waiting"]}, "right": {"label": "CUSTOMERS", "items": ["Waiting elsewhere"]}, "leftAt": "staff stand", "rightAt": "customers wait"},
+    {"at": "and it's not", "type": "headline", "title": "And it's not\njust shops", "red": "not"},
+    {"at": "The production line", "type": "rows", "title": "Beyond the shop", "items": [{"text": "Line: the slow step", "at": "production line"}, {"text": "Warehouse: loading dock", "at": "loading dock"}, {"text": "Sales: your best call", "at": "best salesperson"}]},
+    {"at": "turned into training", "type": "headline", "title": "Your best seller\nbecomes training", "red": "training", "sub": "For everyone else on the team", "subAt": "everyone else"},
+    {"at": "The footage you", "type": "headline", "tag": "04 WHAT IT UNLOCKS", "title": "You already paid\nto store it", "red": "already paid", "mark": {"type": "underline", "text": "already paid", "at": "paid a store"}},
+    {"at": "could become the", "type": "headline", "title": "It can become\nthe report\nyou never had", "red": "the report", "mark": {"type": "circle", "text": "the report", "at": "report you"}},
+    {"at": "never had", "type": "brand"}
+  ]
+}

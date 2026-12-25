@@ -1,0 +1,332 @@
+{
+ "id": "v15",
+ "title": "Stop overpaying for AI",
+ "total": 73.93,
+ "pct": 95,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 5.27,
+   "chapter": "01 THE GAP",
+   "said": "Same job, your AI bill: $3 on one model, $40 on another.",
+   "type": "prop",
+   "screen": "[designed table] · Your AI bill: $3 or $40?",
+   "assets": [],
+   "src": "Illustration · example prices",
+   "note": "Designed: the same job logged twice, at $3 and $40.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 2,
+   "start": 5.27,
+   "end": 7.93,
+   "chapter": "01 THE GAP",
+   "said": "And the expensive one isn't always better.",
+   "type": "media",
+   "screen": "Expensive isn't always better",
+   "assets": [
+    "media/v15/mk_23282.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD data-centre clip behind the turn line.",
+   "caption": "Where the models run",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 3,
+   "start": 7.93,
+   "end": 14.77,
+   "chapter": "02 THE PROOF",
+   "said": "In one coding test, OpenAI's GPT-6.2 Sol cost about $3 a run.",
+   "type": "proof",
+   "screen": "OpenAI's GPT-6.2 Sol · Vibe Code Bench v1.1.1: building web apps from scratch · Same set of coding tasks · GPT-6.2 Sol: $3.23 a test, 79.48%",
+   "assets": [
+    "media/v15/vals.png"
+   ],
+   "src": "vals.ai/benchmarks/vibe-code · vals.ai/benchmarks/vibe-code · Vals AI",
+   "note": "Real Vals leaderboard rows (ranks 7 and 11 cropped together); red box on $3.23",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 4,
+   "start": 14.77,
+   "end": 19.92,
+   "chapter": "02 THE PROOF",
+   "said": "GPT-6 Astra cost almost $40, and scored lower.",
+   "type": "stat",
+   "screen": "GPT-6 Astra: 12x the price. · $38.51",
+   "assets": [
+    "media/v15/vals.png"
+   ],
+   "src": "vals.ai/benchmarks/vibe-code · Vals AI, Vibe Code Bench, 21 Dec 2026",
+   "note": "Big $38.51 over the same table; red box moves to the $38.51 row",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 5,
+   "start": 19.92,
+   "end": 22.580000000000002,
+   "chapter": "02 THE PROOF",
+   "said": "And free open models are now only a",
+   "type": "post",
+   "screen": "We took another look at the capability gap between open-weight and proprietary models. Since the start of the year, open-weight models have lagged the state of ",
+   "assets": [
+    "media/v15/epoch_chart.jpg",
+    "media/v15/epoch_avatar.jpg"
+   ],
+   "src": "https://x.com/EpochAIResearch/status/2060451576779886942 · x.com/EpochAIResearch (chart CC-BY Epoch AI)",
+   "note": "Real Epoch AI post with its chart: pink open models trail teal closed ones",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 6,
+   "start": 22.580000000000002,
+   "end": 24.16,
+   "chapter": "02 THE PROOF",
+   "said": "few months behind the best ones at",
+   "type": "proof",
+   "screen": "A few months behind · Open models lag state-of-the-art closed models by 4 months · Free to download · About 4 months behind",
+   "assets": [
+    "media/v15/epoch_quote.png"
+   ],
+   "src": "epoch.ai/data-insights/open-closed-eci-gap · epoch.ai/data-insights/open-closed-eci-gap · Epoch AI",
+   "note": "Epoch's own sentence; red box on 'average of four months'",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 7,
+   "start": 24.16,
+   "end": 26.1,
+   "chapter": "02 THE PROOF",
+   "said": "around a 10th of the price.",
+   "type": "media",
+   "screen": "A fraction of the price",
+   "assets": [
+    "media/v15/aa_cost.png"
+   ],
+   "src": "artificialanalysis.ai/agents/coding-agents",
+   "note": "Artificial Analysis cost-per-task chart; red box on DeepSeek's $0.43 bar",
+   "caption": "DeepSeek: $0.43 a task",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 8,
+   "start": 26.1,
+   "end": 31.060000000000002,
+   "chapter": "03 YOUR BUSINESS",
+   "said": "Now you're probably thinking, I just pay for chat GPT, so this isn't my problem.",
+   "type": "prop",
+   "screen": "[designed phone] · You might think · I just pay for ChatGPT. · So this isn't my problem.",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: the objection typed out on a phone.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 9,
+   "start": 31.060000000000002,
+   "end": 32.84,
+   "chapter": "03 YOUR BUSINESS",
+   "said": "It will be. Once AI runs",
+   "type": "media",
+   "screen": "It will be.",
+   "assets": [
+    "media/v15/mk_918.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD office clip; red circle on \"will be.\"",
+   "caption": "A busy open office",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 10,
+   "start": 32.84,
+   "end": 34.38,
+   "chapter": "03 YOUR BUSINESS",
+   "said": "part of your business,",
+   "type": "news",
+   "screen": "AI bills are news · Why every company wants an AI model router right now · American AI is expensive. Some startups are turning to cheap Chinese models",
+   "assets": [
+    "media/v15/fortune.png",
+    "media/v15/npr.png"
+   ],
+   "src": "fortune.com · npr.org · Fortune 9 Aug 2026 · NPR 15 Jul 2026",
+   "note": "Two real headlines fan in as the voice says AI runs part of your business",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 11,
+   "start": 34.38,
+   "end": 38.26,
+   "chapter": "03 YOUR BUSINESS",
+   "said": "like reading bills, sorting messages, or following up leads,",
+   "type": "prop",
+   "screen": "[designed flow] · Work AI can run · Reading bills · Sorting messages · Following up leads",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: three everyday jobs connect into one pipeline.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 12,
+   "start": 38.26,
+   "end": 40.88,
+   "chapter": "03 YOUR BUSINESS",
+   "said": "you pay for every task, every day,",
+   "type": "prop",
+   "screen": "[designed notify] · You pay each time · Charged per task · And the next one · Again tomorrow",
+   "assets": [],
+   "src": "Illustration · example prices",
+   "note": "Designed: small charges stacking up on a lock screen.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 40.88,
+   "end": 44.42,
+   "chapter": "03 YOUR BUSINESS",
+   "said": "and most of those tasks don't need the smartest model.",
+   "type": "prop",
+   "screen": "[designed table] · Most tasks don't need the smartest",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: a task sheet where most rows say no.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 44.42,
+   "end": 48.300000000000004,
+   "chapter": "04 THE MATCH",
+   "said": "Sorting an email is a quick yes or no.",
+   "type": "prop",
+   "screen": "[designed flow] · Match the model · Sorting an email · A small, cheap model · A quick yes or no",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: an easy job routed to a small model.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 15,
+   "start": 48.300000000000004,
+   "end": 51.82,
+   "chapter": "04 THE MATCH",
+   "said": "Reading an invoice is a small specialized job.",
+   "type": "prop",
+   "screen": "[designed extract] · Reading an invoice · Northline · $294.00 · 15 Jan · Specialised",
+   "assets": [
+    "media/v15/p_invoice.png"
+   ],
+   "src": "Illustration",
+   "note": "Designed: a scan reads an example invoice; fields fly out.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 51.82,
+   "end": 55.620000000000005,
+   "chapter": "04 THE MATCH",
+   "said": "Save the expensive model for the hard work, like writing a proposal",
+   "type": "prop",
+   "screen": "[designed screen] · Save the big one for hard work · Client proposal · Brief, notes, past work · A full first draft",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: the proposal goes to the big model.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 55.620000000000005,
+   "end": 58.26,
+   "chapter": "04 THE MATCH",
+   "said": "or analyzing a contract.",
+   "type": "prop",
+   "screen": "[designed extract] · Analyzing a contract · Auto-renews · 60 days · No liability cap",
+   "assets": [
+    "media/v15/p_contract.png"
+   ],
+   "src": "Illustration",
+   "note": "Designed: an example contract read clause by clause.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 18,
+   "start": 58.26,
+   "end": 60.84,
+   "chapter": "04 THE MATCH",
+   "said": "So the skill isn't picking the best AI,",
+   "type": "media",
+   "screen": "Not the best AI",
+   "assets": [
+    "media/v15/mk_46680.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD meeting clip; strike through \"the best AI\".",
+   "caption": "A team deciding how to work",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 19,
+   "start": 60.84,
+   "end": 66.1,
+   "chapter": "04 THE MATCH",
+   "said": "it's matching each task to the cheapest one that gets it right.",
+   "type": "prop",
+   "screen": "[designed price] · The cheapest one that gets it right",
+   "assets": [],
+   "src": "Illustration · example prices",
+   "note": "Designed: the big price struck, the matched one lands.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 20,
+   "start": 66.1,
+   "end": 73.93,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word cost, and we'll DM you a free Ravion Lab audit. We'll show you what you should be paying.",
+   "type": "cta",
+   "screen": "What should you be paying?",
+   "assets": [],
+   "src": "",
+   "note": "CTA button press.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

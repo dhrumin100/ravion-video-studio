@@ -1,0 +1,543 @@
+{
+ "id": "v08",
+ "title": "Leads you forgot",
+ "beats": [
+  {
+   "at": "You didn't lose",
+   "type": "media",
+   "fill": true,
+   "title": "You didn't lose it\nto a rival.",
+   "media": "media/v08/mk_918.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "HD office clip; \"rivals\" struck out.",
+   "tag": "01 THE PROBLEM",
+   "mark": {
+    "type": "strike",
+    "text": "rival",
+    "at": "rival"
+   },
+   "caption": "A busy team, a full day"
+  },
+  {
+   "at": "You forgot it",
+   "type": "prop",
+   "prop": "notify",
+   "title": "You forgot it.",
+   "credit": "Illustration",
+   "note": "Lock screen: unanswered enquiries pile up.",
+   "red": "forgot it.",
+   "mark": {
+    "type": "circle",
+    "text": "forgot",
+    "at": "forgot"
+   },
+   "time": "6:45",
+   "date": "Friday",
+   "items": [
+    {
+     "app": "Reminder",
+     "title": "Call back the quote lead",
+     "text": "Due 2 days ago",
+     "when": "Wed",
+     "pre": true
+    },
+    {
+     "app": "Email",
+     "title": "Re: property viewing",
+     "text": "Still waiting for your reply",
+     "when": "Thu",
+     "at": "forgot"
+    },
+    {
+     "app": "Reminder",
+     "title": "Follow up: home loan",
+     "text": "Missed. 4 days ago",
+     "when": "now",
+     "at": "it",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "Someone asks",
+   "type": "prop",
+   "prop": "phone",
+   "title": "One week\nof leads",
+   "credit": "Illustration",
+   "note": "Three enquiries arrive Monday, Tuesday, Wednesday.",
+   "chat": "New enquiries",
+   "chatSub": "Website · email · chat",
+   "items": [
+    {
+     "kind": "text",
+     "from": "Sam · Monday",
+     "text": "Can you help me with a home loan?",
+     "time": "10:12",
+     "at": "home loan"
+    },
+    {
+     "kind": "text",
+     "from": "Dana · Tuesday",
+     "text": "Is the two-bed flat still available?",
+     "time": "14:30",
+     "at": "property"
+    },
+    {
+     "kind": "text",
+     "from": "Leo · Wednesday",
+     "text": "Could you send me a quote?",
+     "time": "09:05",
+     "at": "quote"
+    }
+   ],
+   "side": [
+    {
+     "label": "Monday",
+     "text": "Home loan",
+     "at": "home loan"
+    },
+    {
+     "label": "Tuesday",
+     "text": "Property",
+     "at": "property"
+    },
+    {
+     "label": "Wednesday",
+     "text": "Quote",
+     "at": "quote"
+    }
+   ]
+  },
+  {
+   "at": "By Friday",
+   "type": "prop",
+   "prop": "table",
+   "title": "By Friday,\nwho replied?",
+   "credit": "Illustration",
+   "note": "Lead sheet; status chips flip when \"went quiet\" is spoken.",
+   "sheet": "Leads this week",
+   "sheetSub": "Friday",
+   "rowH": 176,
+   "cols": [
+    {
+     "name": "Lead",
+     "w": 1
+    },
+    {
+     "name": "Asked about",
+     "w": 1.4,
+     "mono": false
+    },
+    {
+     "name": "Status",
+     "w": 1.6,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Sam",
+      "Home loan",
+      "Open→No reply 4d"
+     ],
+     "at": "Friday",
+     "flipAfter": 3.2,
+     "hot": true
+    },
+    {
+     "cells": [
+      "Dana",
+      "Property",
+      "Open→Replied"
+     ],
+     "at": "nobody",
+     "flipAfter": 2.1
+    },
+    {
+     "cells": [
+      "Leo",
+      "Quote",
+      "Open→No reply 2d"
+     ],
+     "at": "who replied",
+     "flipAfter": 1.5,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "Harvard Business Review",
+   "type": "proof",
+   "title": "Reply within\nan hour",
+   "kind": "article",
+   "source": "Harvard Business Review",
+   "date": "Mar 2011",
+   "headline": "The Short Life of Online Sales Leads",
+   "quote": "most companies are not responding nearly fast enough.",
+   "stat": {
+    "value": "~7x",
+    "label": "likelier to qualify: contact within 1h"
+   },
+   "url": "hbr.org/2011/03/the-short-life-of-online-sales-leads",
+   "media": "media/v08/hbr_top.png",
+   "mediaKind": "image",
+   "credit": "source: hbr.org",
+   "focus": {
+    "x": 0.045,
+    "y": 0.1,
+    "w": 0.73,
+    "h": 0.15,
+    "at": "within an hour"
+   },
+   "items": [
+    {
+     "text": "1.25M US sales leads, 2011 study",
+     "at": "found"
+    },
+    {
+     "text": "23% of 2,241 US firms never replied",
+     "at": "likelier"
+    }
+   ],
+   "note": "HBR (Mar 2011, US data): headline boxed in red on 'within an hour', ~7x stat.",
+   "tag": "02 THE PROOF"
+  },
+  {
+   "at": "AI can now watch",
+   "type": "prop",
+   "prop": "inbox",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "AI watches\nevery lead",
+   "red": "every lead",
+   "chat": "All leads",
+   "items": [
+    {
+     "name": "Sam · home loan",
+     "last": "Can you help me with a home loan?",
+     "unread": 1,
+     "time": "Mon",
+     "at": "watch"
+    },
+    {
+     "name": "Dana · property",
+     "last": "Is the two-bed flat still available?",
+     "unread": 1,
+     "time": "Tue",
+     "at": "every"
+    },
+    {
+     "name": "Leo · quote",
+     "last": "Could you send me a quote?",
+     "unread": 1,
+     "time": "Wed",
+     "at": "lead"
+    }
+   ],
+   "totalSub": "waiting, all in view",
+   "credit": "Illustration",
+   "note": "Designed: every enquiry gathers in one watched list."
+  },
+  {
+   "at": "If someone",
+   "type": "news",
+   "title": "Leads go\ncold",
+   "items": [
+    {
+     "outlet": "Harvard Business Review",
+     "date": "Mar 2011",
+     "headline": "The Short Life of Online Sales Leads",
+     "image": "media/v08/hbr_top.png",
+     "at": "If someone"
+    },
+    {
+     "outlet": "SmartCompany",
+     "date": "1 Jul 2011",
+     "headline": "Are you letting online leads go cold?",
+     "image": "media/v08/sc_headline.png",
+     "at": "three days"
+    }
+   ],
+   "credit": "hbr.org · smartcompany.com.au",
+   "note": "Two published headlines stack; dates (2011) stay visible."
+  },
+  {
+   "at": "it drafts",
+   "type": "prop",
+   "prop": "phone",
+   "title": "A follow-up,\ndrafted",
+   "credit": "Illustration",
+   "note": "The quiet lead gets a drafted reply; a person presses send.",
+   "chat": "Sam",
+   "chatSub": "No reply for 3 days",
+   "items": [
+    {
+     "kind": "text",
+     "from": "Sam · Monday",
+     "text": "Can you help me with a home loan?",
+     "time": "10:12",
+     "pre": true
+    },
+    {
+     "kind": "text",
+     "out": true,
+     "from": "AI draft",
+     "text": "Hi Sam, happy to help. Shall I send you the loan options?",
+     "time": "Not sent yet",
+     "at": "polite",
+     "hot": true
+    }
+   ],
+   "side": [
+    {
+     "label": "Quiet",
+     "text": "3 days",
+     "at": "drafts"
+    },
+    {
+     "label": "Draft ready",
+     "text": "You press send",
+     "at": "ready",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "and it ranks",
+   "type": "prop",
+   "prop": "table",
+   "title": "Ranked every\nmorning",
+   "credit": "Illustration",
+   "note": "Call list ordered by priority.",
+   "sheet": "Today's call list",
+   "sheetSub": "Ranked by AI",
+   "rowH": 176,
+   "cols": [
+    {
+     "name": "Lead",
+     "w": 1.1
+    },
+    {
+     "name": "Asked about",
+     "w": 1.6,
+     "mono": false
+    },
+    {
+     "name": "Priority",
+     "w": 1,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "1  Dana",
+      "Viewing",
+      "High"
+     ],
+     "at": "ranks",
+     "hot": true,
+     "flipAfter": 0.3
+    },
+    {
+     "cells": [
+      "2  Leo",
+      "Quote",
+      "Warm"
+     ],
+     "at": "your leads"
+    },
+    {
+     "cells": [
+      "3  Sam",
+      "Home loan",
+      "Cool"
+     ],
+     "at": "morning"
+    }
+   ]
+  },
+  {
+   "at": "so you call",
+   "type": "media",
+   "fill": true,
+   "title": "Call the hottest\nfirst.",
+   "media": "media/v08/mk_39803.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Man on a phone call.",
+   "red": "hottest",
+   "mark": {
+    "type": "underline",
+    "text": "hottest",
+    "at": "hottest"
+   },
+   "mediaFrom": 4,
+   "caption": "On the call"
+  },
+  {
+   "at": "And for businesses",
+   "type": "media",
+   "fill": true,
+   "title": "Loans and\nproperty deals",
+   "media": "media/v08/mk_12946.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Agent goes through paperwork with buyers.",
+   "caption": "Deals that need paperwork"
+  },
+  {
+   "at": "It can track",
+   "type": "prop",
+   "prop": "table",
+   "title": "Documents still\nmissing",
+   "credit": "Illustration",
+   "note": "Document checklist; chips flip on \"remind\".",
+   "sheet": "Documents",
+   "sheetSub": "Example",
+   "rowH": 176,
+   "cols": [
+    {
+     "name": "Customer",
+     "w": 1
+    },
+    {
+     "name": "Document",
+     "w": 1.4,
+     "mono": false
+    },
+    {
+     "name": "Status",
+     "w": 1.5,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Sam",
+      "Photo ID",
+      "Not sent→Nudge sent"
+     ],
+     "at": "documents",
+     "flipAfter": 2.9
+    },
+    {
+     "cells": [
+      "Sam",
+      "Payslips",
+      "Not sent→Nudge sent"
+     ],
+     "at": "each customer",
+     "flipAfter": 2.5
+    },
+    {
+     "cells": [
+      "Dana",
+      "Bank letter",
+      "Received ok"
+     ],
+     "at": "still"
+    }
+   ]
+  },
+  {
+   "at": "It can tell",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Stuck deals,\nand why",
+   "credit": "Illustration",
+   "note": "Three alerts, each with the reason the deal is stuck.",
+   "time": "8:00",
+   "date": "Monday",
+   "items": [
+    {
+     "app": "Deal watch",
+     "title": "Sam · home loan",
+     "text": "Stuck: bank statement missing",
+     "at": "which deals"
+    },
+    {
+     "app": "Deal watch",
+     "title": "Dana · property",
+     "text": "Stuck: no viewing date set",
+     "at": "stuck"
+    },
+    {
+     "app": "Deal watch",
+     "title": "Leo · quote",
+     "text": "Stuck: waiting for approval",
+     "at": "why",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "The lead was",
+   "type": "media",
+   "fill": true,
+   "title": "The lead was\nnever lost.",
+   "media": "media/v08/mk_914.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Wide open-plan office from above.",
+   "tag": "04 YOUR MOVE",
+   "red": "never lost.",
+   "mark": {
+    "type": "underline",
+    "text": "never lost",
+    "at": "never lost"
+   },
+   "caption": "It was in the building all along"
+  },
+  {
+   "at": "It was just",
+   "type": "prop",
+   "prop": "phone",
+   "title": "Just waiting\nfor a reply",
+   "credit": "Illustration",
+   "note": "One unanswered message sits in the inbox.",
+   "chat": "Leo",
+   "chatSub": "Unread · since Wednesday",
+   "items": [
+    {
+     "kind": "text",
+     "from": "Leo",
+     "text": "Could you send me a quote?",
+     "time": "Wed 09:05",
+     "pre": true
+    },
+    {
+     "kind": "text",
+     "from": "Leo",
+     "text": "Hi, any update on my quote?",
+     "time": "Fri 17:40",
+     "at": "sitting",
+     "hot": true
+    }
+   ],
+   "side": [
+    {
+     "label": "Inbox",
+     "text": "Unread",
+     "at": "inbox"
+    },
+    {
+     "label": "Waiting on",
+     "text": "Your reply",
+     "at": "waiting",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "at": "Comment the word",
+   "title": "Stop forgetting\nyour leads.",
+   "button": "Comment LEADS",
+   "sub": "We'll DM you a free Ravion Lab audit.",
+   "note": "Closing card with the keyword button."
+  }
+ ]
+}

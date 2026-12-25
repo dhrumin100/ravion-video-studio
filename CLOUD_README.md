@@ -1,0 +1,36 @@
+# Ravion Lab video studio: cloud copy (25 Dec 2026)
+
+Scripts, pipelines and docs for Ravion Lab's Instagram reels and Christmas films. The laptop folder is about 25 GB.
+This repo holds only the text, code and reference images, about 100 MB.
+
+## Where things stand
+| Work | Status | Start here |
+|---|---|---|
+| Santa's Inbox **v3**, "Every letter, read" | Story locked, **nothing generated yet**: next to build | `active/ravion-xmas/SANTA_V3.md` |
+| Santa's Inbox v2 (59 s) | Rendered on the laptop, waiting for Dhruvin's review | `active/ravion-xmas/SANTA_V2.md`, `santa2.py`, `active/ravion-15/edit/src/film/Santa2.tsx` |
+| Batch 2 reels (32, v16–v47) | Scripts written. 21 READY, 5 need a screen recording, 3 need a source check, 3 on hold. No voiceovers yet | `active/cloud-handoff/README.md`, `active/ravion-15/batch2/` |
+| Santa's AI elves (bakery demo) | Draft, only worth posting 25–26 Dec | `active/ravion-xmas/SCRIPT.md`, `elves.py` |
+| Lead-agent pipeline | Built, 30/30 offline checks pass, never run live | `active/ravion-lead-agents/README.md` |
+
+House style, voice and claim rules: `active/cloud-handoff/STYLE.md`.
+
+## What is NOT in this repo
+- **Media:** Veo clips, renders, voice and music files.
+  - They're on Dhruvin's laptop.
+  - The Christmas film media is also in a private artifact in Dhruvin's claude.ai account: https://claude.ai/artifact/CRHpM7HGGsQfCNTv9dMvsu
+- **Keys and credentials:** never commit them, not even to this private repo.
+  - On the laptop, `santa.py`, `santa2.py` and `elves.py` call Vertex AI through Dhruvin's local Google sign-in (ADC).
+  - In the cloud there is no sign-in. To generate images or video here, Dhruvin adds a Google AI Studio key as the environment variable `GEMINI_API_KEY` in this cloud environment's settings.
+  - Then switch the `image()` and Veo calls to the Gemini API, which serves both Gemini 3 Pro Image and Veo 3.1, and read the key from the environment.
+  - Without that key, the cloud can write and revise scripts, captions and shot lists, but it can't generate media.
+
+## Known small fixes
+- `santa2.py` `NAMES`: Nauru shows as "Naoero" (a World Bank label). Add `"NRU": "Nauru"`, regenerate `countries195.json`, and copy it to `active/ravion-15/edit/src/film/`.
+
+## Rules
+- Never post or schedule anything without Dhruvin's explicit yes for that post.
+- Creative work uses top models only (Veo 3.1 standard, Gemini 3 Pro Image), never Fast drafts.
+- In video prompts, write "the white-bearded man" instead of Santa, or Veo adds a hat.
+- ElevenLabs generations spend credits: never retry by calling twice.
+- Fictional businesses say DEMO SHOP on screen.
+- Every claim shows a real source.

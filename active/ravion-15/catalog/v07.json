@@ -1,0 +1,298 @@
+{
+ "id": "v07",
+ "title": "Supplier photos into one catalog",
+ "total": 61.61,
+ "pct": 94,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 2.8200000000000003,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your suppliers send hundreds of photos.",
+   "type": "prop",
+   "screen": "[designed phone] · Suppliers send hundreds of photos",
+   "assets": [
+    "media/v07/p_loafer.jpg",
+    "media/v07/p_blouse.jpg",
+    "media/v07/p_heels.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: a supplier chat floods with product photos while the photo counter climbs.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 2,
+   "start": 2.8200000000000003,
+   "end": 8.18,
+   "chapter": "01 THE PROBLEM",
+   "said": "Nobody catalogs a single one. They just scroll past on WhatsApp.",
+   "type": "media",
+   "screen": "[full frame] · Nobody catalogs a single one. · Just scrolled past on WhatsApp",
+   "assets": [
+    "media/v07/mk_42133.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame thumb scrolling past; a chip lands on 'scroll past on WhatsApp'.",
+   "caption": "A thumb scrolling a shop app",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 3,
+   "start": 8.18,
+   "end": 10,
+   "chapter": "01 THE PROBLEM",
+   "said": "The new dress range,",
+   "type": "prop",
+   "screen": "[designed phone] · The new dress range · New dress range · 12 colours",
+   "assets": [],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the new range arrives as a photo album in the supplier chat.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 4,
+   "start": 10,
+   "end": 12.32,
+   "chapter": "01 THE PROBLEM",
+   "said": "the shoe sizes back in stock,",
+   "type": "prop",
+   "screen": "[designed phone] · Shoe sizes back in stock · New dress range · 12 colours · Sizes 38–42 back in stock",
+   "assets": [
+    "media/v07/p_redloafer.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Same phone: a restock photo lands and pushes the album up.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 5,
+   "start": 12.32,
+   "end": 15.66,
+   "chapter": "01 THE PROBLEM",
+   "said": "the price change buried in a voice note.",
+   "type": "prop",
+   "screen": "[designed phone] · A price change, in a voice note · New dress range · 12 colours · Sizes 38–42 back in stock",
+   "assets": [
+    "media/v07/p_redloafer.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Same phone: a 0:47 voice note arrives; 'New prices inside' gets a hand-drawn circle.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 6,
+   "start": 15.66,
+   "end": 21.6,
+   "chapter": "01 THE PROBLEM",
+   "said": "Someone has to go through every group, save the photos and type the details into a catalog.",
+   "type": "media",
+   "screen": "Someone has to do this · Go through every group · Save the photos · Type it into a catalog",
+   "assets": [
+    "media/v07/mk_42652.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Big HD clip of someone typing; the three manual steps land as chips on the picture.",
+   "caption": "Typing it all in by hand",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 7,
+   "start": 21.6,
+   "end": 24.18,
+   "chapter": "01 THE PROBLEM",
+   "said": "Or more likely, nobody does.",
+   "type": "prop",
+   "screen": "[designed inbox] · Or more likely, nobody does.",
+   "assets": [
+    "media/v07/p_dresses.jpg",
+    "media/v07/p_redloafer.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the chat list, unread counts climbing until the rows turn red.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 8,
+   "start": 24.18,
+   "end": 27.14,
+   "chapter": "02 THE PROOF",
+   "said": "AI can now read each photo and message",
+   "type": "proof",
+   "screen": "AI can read images · Image understanding",
+   "assets": [
+    "media/v07/gemini_docs.png"
+   ],
+   "src": "ai.google.dev/gemini-api/docs/image-understanding · source: ai.google.dev · Google AI for Developers",
+   "note": "Google's own docs page; red box on the 'image captioning, classification' line.",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 9,
+   "start": 27.14,
+   "end": 31.44,
+   "chapter": "02 THE PROOF",
+   "said": "and pull out the product, the price, the sizes and the colors.",
+   "type": "prop",
+   "screen": "[designed extract] · Read from one photo · Suede loafer · $24.00 · 38–42 · Fuchsia",
+   "assets": [
+    "media/v07/p_loafer.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: a scan line reads the photo; product, price, sizes and colour fly out on each spoken word.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 10,
+   "start": 31.44,
+   "end": 33.92,
+   "chapter": "02 THE PROOF",
+   "said": "Then it adds them to one clean catalog",
+   "type": "prop",
+   "screen": "[designed grid] · One clean catalog.",
+   "assets": [
+    "media/v07/p_loafer.jpg",
+    "media/v07/p_heels.jpg",
+    "media/v07/p_oxford.jpg",
+    "media/v07/p_blouse.jpg",
+    "media/v07/p_knit.jpg",
+    "media/v07/p_brownloafer.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the catalog fills card by card, item count ticking up.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 33.92,
+   "end": 36.980000000000004,
+   "chapter": "02 THE PROOF",
+   "said": "automatically. And it can go further.",
+   "type": "news",
+   "screen": "WhatsApp has AI too · Be There for Every Customer With Meta Business Agent · Meta's AI agent for WhatsApp Business is now available globally",
+   "assets": [
+    "media/v07/meta_agent_card.png",
+    "media/v07/tc_global_hero.png"
+   ],
+   "src": "about.fb.com · techcrunch.com · Meta Newsroom 3 Jun 2026 · TechCrunch 3 Jun 2026",
+   "note": "Two real global headlines (3 Jun 2026) land as a stack.",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 12,
+   "start": 36.980000000000004,
+   "end": 41.28,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "It can remove the duplicates when three suppliers post the same item.",
+   "type": "prop",
+   "screen": "[designed merge] · 3 suppliers, same item",
+   "assets": [
+    "media/v07/p_heels.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: three posts of the same heels slide together into one listing; the copies get struck out.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 41.28,
+   "end": 45.32,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "It can mark something sold out the moment a supplier says so.",
+   "type": "prop",
+   "screen": "[designed soldout] · Sold out? Marked.",
+   "assets": [
+    "media/v07/p_blouse.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the supplier's message arrives and the listing gets a SOLD OUT stamp.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 45.32,
+   "end": 48.480000000000004,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "And it can post your new arrivals to your own customers group",
+   "type": "prop",
+   "screen": "[designed phone] · Posted to your customer group · Loafer in a 39?",
+   "assets": [],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: an outgoing New Arrivals post in your customer group, with your prices; a customer replies.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 15,
+   "start": 48.480000000000004,
+   "end": 51.22,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "with your prices, not theirs.",
+   "type": "prop",
+   "screen": "[designed price] · Your prices, not theirs",
+   "assets": [],
+   "src": "Illustration · example prices",
+   "note": "Designed: their price gets struck through, yours lands big.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 51.22,
+   "end": 53.78,
+   "chapter": "04 YOUR MOVE",
+   "said": "You stop scrolling and start selling.",
+   "type": "media",
+   "screen": "[full frame] · Stop scrolling. Start selling.",
+   "assets": [
+    "media/v07/mk_42137.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame vertical HD clip: an order being taped up and shipped.",
+   "caption": "Packing an order",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 17,
+   "start": 53.78,
+   "end": 61.61,
+   "chapter": "04 YOUR MOVE",
+   "said": "Comment the word catalog, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Supplier photos into one catalog.",
+   "assets": [],
+   "src": "",
+   "note": "Closing card with the keyword button.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

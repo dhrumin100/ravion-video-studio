@@ -1,0 +1,489 @@
+{
+ "id": "v01",
+ "title": "Your phone can count stock",
+ "beats": [
+  {
+   "at": "Still counting",
+   "type": "media",
+   "fill": true,
+   "title": "Still counting\nstock by hand?",
+   "media": "media/v01/mk_4705.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Counting on a clipboard",
+   "note": "Big HD clip of a stock count on a clipboard; underline on \"by hand?\".",
+   "tag": "01 THE PROBLEM",
+   "red": "by hand?",
+   "mark": {
+    "type": "underline",
+    "text": "by hand?",
+    "at": "by hand"
+   }
+  },
+  {
+   "at": "Your phone",
+   "type": "media",
+   "full": true,
+   "title": "Your phone can\ndo it now.",
+   "media": "media/v01/mk_43270.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "",
+   "note": "Full-frame vertical clip of someone holding a phone.",
+   "red": "do it now."
+  },
+  {
+   "at": "Here's what that",
+   "type": "headline",
+   "title": "Here's what that\nlooks like",
+   "media": "media/v01/shelfscout_app.png",
+   "mediaKind": "image",
+   "credit": "source: apps.apple.com (ShelfScout listing)",
+   "caption": "ShelfScout app, App Store screens",
+   "note": "Real product screens show what it looks like; slow push-in."
+  },
+  {
+   "at": "You point the camera",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Point the camera\nat a shelf",
+   "tag": "02 HOW IT WORKS",
+   "red": "a shelf",
+   "mark": {
+    "type": "circle",
+    "text": "a shelf",
+    "at": "shelf"
+   },
+   "image": "media/v01/p_shelf.jpg",
+   "imageLabel": "Shelf photo · Aisle 3",
+   "items": [
+    {
+     "label": "Product",
+     "text": "Red peppers",
+     "at": "camera"
+    },
+    {
+     "label": "Location",
+     "text": "Aisle 3",
+     "at": "at"
+    },
+    {
+     "label": "Count",
+     "text": "24",
+     "at": "shelf",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · shelf photo from a Mixkit clip",
+   "note": "Designed: a scan line reads a shelf photo; fields fly out."
+  },
+  {
+   "at": "and AI tells",
+   "type": "prop",
+   "prop": "table",
+   "title": "AI tells you\nwhat's wrong",
+   "red": "what's wrong",
+   "sheet": "Shelf report · Aisle 3",
+   "sheetSub": "Example",
+   "cols": [
+    "Product",
+    {
+     "name": "Count",
+     "w": 0.55
+    },
+    {
+     "name": "Status",
+     "chip": true,
+     "w": 1.1
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Red peppers",
+      "24",
+      "OK"
+     ],
+     "at": "what's there"
+    },
+    {
+     "cells": [
+      "Aubergines",
+      "3",
+      "Low"
+     ],
+     "at": "what's running",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Lemons",
+      "8",
+      "Out of place"
+     ],
+     "at": "what's in the wrong",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: a shelf report fills row by row, one per spoken item."
+  },
+  {
+   "at": "One man pointed",
+   "type": "post",
+   "tag": "03 THE PROOF",
+   "network": "X",
+   "name": "Gavin Purcell",
+   "handle": "@gavinpurcell",
+   "avatar": "media/v01/avatar.jpg",
+   "date": "14 Dec 2026",
+   "text": "got bored in the taxi from the airport so i asked gpt-6.3 astra to give me the make, model and kelly blue book value of the cars i was passing\n\nyep, they cooked on this",
+   "views": "2.0M",
+   "likes": "18K",
+   "url": "x.com/gavinpurcell/status/2132273031494197470",
+   "media": "media/v01/taxi.mp4",
+   "mediaKind": "video",
+   "credit": "source: x.com/gavinpurcell",
+   "caption": "",
+   "note": "The original post rebuilt, clip playing muted.",
+   "title": "OpenAI's\nGPT-6.3 Astra",
+   "red": "GPT-6.3 Astra",
+   "mark": {
+    "type": "underline",
+    "text": "GPT-6.3 Astra",
+    "at": "GPT-6.3"
+   }
+  },
+  {
+   "at": "named every passing",
+   "type": "media",
+   "title": "Make, model,\nestimated price",
+   "media": "media/v01/taxi.mp4",
+   "mediaKind": "video",
+   "mediaFrom": 3,
+   "credit": "source: x.com/gavinpurcell",
+   "caption": "Gavin Purcell's taxi clip",
+   "note": "Clip goes big so the price labels are readable."
+  },
+  {
+   "at": "A million and",
+   "type": "news",
+   "title": "1.5 million views,\nand climbing",
+   "items": [
+    {
+     "outlet": "Mcgoo Magazine",
+     "date": "16 Dec 2026",
+     "headline": "A Bored Taxi Passenger Let GPT-6.3 Astra Value Every Passing Car — The Demo Has Been Viewed 1.5 Million Times",
+     "image": "media/v01/news_mcgoo.png",
+     "at": "million"
+    }
+   ],
+   "note": "Press headline card drops in on \"million\"."
+  },
+  {
+   "at": "Now put that",
+   "type": "proof",
+   "tag": "04 IN YOUR STORE",
+   "title": "Now, a shelf",
+   "kind": "doc",
+   "source": "ShelfScout on the App Store",
+   "date": "18 Apr 2026",
+   "headline": "ShelfScout - AI Shelf Scanner",
+   "quote": "Simply take a photo of a store shelf and ShelfScout's AI automatically identifies every product and adds it to that store's inventory.",
+   "url": "apps.apple.com/us/app/shelfscout-ai-shelf-scanner/id6761638855",
+   "media": "media/v01/shelfscout_app.png",
+   "mediaKind": "image",
+   "credit": "source: apps.apple.com (ShelfScout listing)",
+   "caption": "",
+   "note": "App screens inside the evidence card: \"53 products added\"."
+  },
+  {
+   "at": "your stock sheet",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Walk one aisle",
+   "items": [
+    {
+     "label": "Camera",
+     "text": "Sees the shelf",
+     "image": "media/v01/p_shelf.jpg",
+     "at": "your"
+    },
+    {
+     "label": "AI",
+     "text": "Counts each product",
+     "at": "stock"
+    },
+    {
+     "label": "Stock sheet",
+     "text": "Updates itself",
+     "at": "updates"
+    }
+   ],
+   "credit": "Illustration · shelf photo from a Mixkit clip",
+   "note": "Designed: camera, AI, stock sheet connect in turn."
+  },
+  {
+   "at": "and it doesn't",
+   "type": "media",
+   "fill": true,
+   "title": "It doesn't stop\nat counting",
+   "media": "media/v01/mk_5903.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Restocking the shelves",
+   "note": "HD clip of staff restocking produce; underline on \"counting\".",
+   "tag": "05 WHAT IT UNLOCKS",
+   "red": "counting",
+   "mark": {
+    "type": "underline",
+    "text": "counting",
+    "at": "counting"
+   }
+  },
+  {
+   "at": "It could read",
+   "type": "prop",
+   "prop": "table",
+   "title": "Expiry dates,\nback row",
+   "red": "back row",
+   "sheet": "Back row · best before",
+   "sheetSub": "Example",
+   "cols": [
+    "Item",
+    {
+     "name": "Date",
+     "w": 0.7
+    },
+    {
+     "name": "Status",
+     "chip": true,
+     "w": 0.9
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Yogurt cups",
+      "24 Dec",
+      "Urgent"
+     ],
+     "at": "expiry",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Fresh juice",
+      "29 Dec",
+      "At risk"
+     ],
+     "at": "dates",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Pasta sauce",
+      "14 Aug",
+      "OK"
+     ],
+     "at": "back row"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: a back-row date sheet flags what expires first."
+  },
+  {
+   "at": "It could check",
+   "type": "prop",
+   "prop": "table",
+   "title": "Shelf vs\ninvoice",
+   "red": "invoice",
+   "sheet": "Delivery check",
+   "sheetSub": "Example",
+   "cols": [
+    "Item",
+    {
+     "name": "Billed",
+     "w": 0.55
+    },
+    {
+     "name": "Shelf",
+     "w": 0.55
+    },
+    {
+     "name": "Status",
+     "chip": true,
+     "w": 0.9
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Olive oil",
+      "24",
+      "24",
+      "OK"
+     ],
+     "at": "check"
+    },
+    {
+     "cells": [
+      "Tomato cans",
+      "48",
+      "36",
+      "12 out"
+     ],
+     "at": "shelf",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Rice 1 kg",
+      "30",
+      "30",
+      "OK"
+     ],
+     "at": "against"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: invoice count against shelf count, the gap turns red."
+  },
+  {
+   "at": "the supplier's invoice",
+   "type": "media",
+   "title": "One app already\nreads invoices",
+   "red": "reads invoices",
+   "media": "media/v01/shelfscout_note.png",
+   "mediaKind": "image",
+   "credit": "source: apps.apple.com (ShelfScout listing)",
+   "caption": "ShelfScout's own update note",
+   "note": "Real App Store update note, highlight on the invoice line."
+  },
+  {
+   "at": "It could spot",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Spot the gap\nfirst",
+   "red": "the gap",
+   "time": "8:14",
+   "items": [
+    {
+     "app": "Shelf watch",
+     "title": "Aisle 3 scanned",
+     "text": "Checking for gaps",
+     "at": "spot"
+    },
+    {
+     "app": "Shelf watch",
+     "title": "Gap ahead",
+     "text": "Peppers: 3 left",
+     "at": "gap",
+     "hot": true
+    },
+    {
+     "app": "Shelf watch",
+     "title": "Restock now",
+     "text": "A box is in the back",
+     "at": "customer"
+    }
+   ],
+   "side": [
+    {
+     "label": "Shelf",
+     "text": "Almost empty",
+     "at": "gap"
+    },
+    {
+     "label": "Customers",
+     "text": "Haven't noticed yet",
+     "at": "customer",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: a restock alert lands on a lock screen."
+  },
+  {
+   "at": "No scanner",
+   "type": "media",
+   "fill": true,
+   "title": "Nothing new\nto buy",
+   "media": "media/v01/mk_4915.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "An ordinary phone",
+   "note": "HD close-up of an ordinary phone; three NO chips land.",
+   "red": "to buy",
+   "items": [
+    {
+     "text": "No scanner",
+     "at": "scanner"
+    },
+    {
+     "text": "No barcodes",
+     "at": "barcodes"
+    },
+    {
+     "text": "No new system",
+     "at": "new system"
+    }
+   ]
+  },
+  {
+   "at": "just the phone",
+   "type": "media",
+   "fill": true,
+   "title": "Just the phone\nyou already have",
+   "media": "media/v01/mk_49349.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A phone in a store aisle",
+   "note": "HD clip of a shopper using a phone in a store aisle.",
+   "tag": "06 YOUR MOVE",
+   "red": "you already have"
+  },
+  {
+   "at": "an AI that",
+   "type": "headline",
+   "title": "An AI that can\nfinally see",
+   "red": "finally see",
+   "mark": {
+    "type": "underline",
+    "text": "finally see",
+    "at": "finally"
+   },
+   "media": "media/v01/p_shelf.jpg",
+   "mediaKind": "image",
+   "caption": "A shop shelf",
+   "credit": "frame: Mixkit (free licence)",
+   "note": "Shelf frame under the punchline; underline on \"finally see\"."
+  },
+  {
+   "at": "Want that",
+   "type": "media",
+   "fill": true,
+   "title": "Want that in\nyour shop?",
+   "red": "your shop?",
+   "media": "media/v01/mk_5903.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Restocking the shelves",
+   "note": "The question over a shop clip."
+  },
+  {
+   "at": "Comment the word",
+   "type": "cta",
+   "title": "Free audit for\nyour shop",
+   "button": "Comment STOCK",
+   "sub": "We'll DM you a free Ravion Lab audit.",
+   "note": "Call to action card with the comment keyword."
+  },
+  {
+   "at": "Ravion Lab audit",
+   "type": "brand",
+   "sub": "An AI that can finally see.",
+   "note": "Ravion Lab end card."
+  }
+ ]
+}

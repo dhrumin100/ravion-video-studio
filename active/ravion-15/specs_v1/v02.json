@@ -1,0 +1,33 @@
+{
+ "id": "v02",
+ "title": "AI can hear a breakdown coming",
+ "beats": [
+  {"at":"Your machine makes","type":"headline","tag":"01 THE PROBLEM","title":"A strange noise,\nfor weeks","red":"for weeks","mark":{"type":"underline","text":"for weeks","at":"weeks"},"sub":"Then it breaks.","subAt":"breaks"},
+  {"at":"but nobody's","type":"headline","title":"Nobody is really\nlistening","red":"listening","mark":{"type":"circle","text":"listening","at":"listening"}},
+  {"at":"AI can now","type":"headline","title":"AI can now hear\nthe difference","red":"hear"},
+  {"at":"Someone gave","type":"proof","tag":"02 THE PROOF","title":"A sound-only test","kind":"post","source":"@atareh on X","date":"13 Dec 2026","headline":"GPT-6.3 Astra diagnoses a car from audio","quote":"asked it to diagnose what was wrong with just the audio","stat":{"value":"5.8M","label":"views"},"url":"x.com/atareh/status/2132229301802295714","media":"media/v02/listen.mp4","mediaKind":"video","items":[
+    {"text":"6 broken cars","at":"broken cars"}]},
+  {"at":"with the sound","type":"cards","title":"What it was given","items":[
+    {"label":"GIVEN","text":"Sound only","at":"sound only","hot":true},
+    {"label":"NOT GIVEN","text":"No picture","at":"no picture"}]},
+  {"at":"and it named","type":"proof","title":"5 of 6 faults named","kind":"video","source":"@atareh on X","date":"13 Dec 2026","headline":"Blind test: what it heard vs the actual fault","quote":"it diagnosed 4/5 correctly","url":"x.com/atareh/status/2132229301802295714","media":"media/v02/score.mp4","mediaKind":"video","items":[
+    {"text":"1 first test + 4 of 5 more","at":"five of them"}]},
+  {"at":"Now think about","type":"headline","tag":"03 IN YOUR BUSINESS","title":"Now think about\nyour business","red":"your business"},
+  {"at":"a small microphone","type":"rows","title":"One small\nmicrophone","items":[
+    {"text":"Mic next to compressor","at":"microphone"},
+    {"text":"Learns its normal sound","tag":"AI","at":"compressor"},
+    {"text":"Alert when rhythm changes","tag":"AUTOMATE","at":"alert"}]},
+  {"at":"its rhythm changes","type":"proof","title":"Already studied","kind":"article","source":"Fraunhofer IKTS","date":"CompWatch project","headline":"CompWatch: automatic monitoring of compressors","quote":"The aim is the early detection of possible failures","url":"ikts.fraunhofer.de (CompWatch)","media":"media/v02/ikts.png","mediaKind":"image"},
+  {"at":"A note to","type":"chat","title":"Before the line\nstops","items":[
+    {"from":"Machine monitor (example)","text":"Compressor sounds different today. Please check it.","tag":"ALERT","at":"technician"}]},
+  {"at":"and it's not","type":"headline","title":"Not just\nfactories","red":"factories","mark":{"type":"strike","text":"factories","at":"factories"}},
+  {"at":"The cold room","type":"cards","title":"Listen to","items":[
+    {"label":"RESTAURANT","text":"Cold room fridge","at":"fridge","hot":true},
+    {"label":"DELIVERY","text":"That van noise","at":"delivery van"}]},
+  {"at":"The coffee machine","type":"headline","title":"The coffee machine\nyour cafe runs on","red":"coffee machine","mark":{"type":"circle","text":"coffee machine","at":"coffee machine"}},
+  {"at":"It won't replace","type":"headline","tag":"04 WHAT IT UNLOCKS","title":"It won't replace\nyour technician","red":"technician"},
+  {"at":"It just tells","type":"headline","title":"It tells them\nwhere to look\nearlier","red":"earlier","mark":{"type":"underline","text":"earlier","at":"earlier"}},
+  {"at":"Most breakdowns","type":"headline","tag":"05 YOUR MOVE","title":"Breakdowns often\nmake a noise first","red":"noise first"},
+  {"at":"Now something can","type":"brand","sub":"Now something can hear it."}
+ ]
+}

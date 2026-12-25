@@ -1,0 +1,176 @@
+Video one, line one.
+<break time="1.0s" />
+Still counting stock by hand? Your phone can do it now.
+<break time="2.0s" />
+Video one, line two.
+<break time="1.0s" />
+One man pointed OpenAI's new GPT-6.3 Astra out of a taxi window, and it named every passing car and its price.
+<break time="2.0s" />
+Video one, line three.
+<break time="1.0s" />
+Want that in your shop? Comment the word stock, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video two, line one.
+<break time="1.0s" />
+Your compressor whines for weeks before it dies. Who's listening?
+<break time="2.0s" />
+Video two, line two.
+<break time="1.0s" />
+Someone gave OpenAI's new GPT-6.3 Astra six recordings of broken cars. Sound only, no picture. It named the faulty part in five.
+<break time="2.0s" />
+Video two, line three.
+<break time="1.0s" />
+Now something can hear it. Comment the word noise, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video three, line one.
+<break time="1.0s" />
+Your CCTV recorded 300 hours last month. Nobody watched one.
+<break time="2.0s" />
+Video three, line two.
+<break time="1.0s" />
+But OpenAI's new GPT-6.3 Astra can watch video and hear sound together. And it got cheap.
+<break time="2.0s" />
+Video three, line three.
+<break time="1.0s" />
+Just tell your staff and customers first. In many places, that's the law.
+<break time="2.0s" />
+Video three, line four.
+<break time="1.0s" />
+Comment the word CCTV, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video four, line one.
+<break time="1.0s" />
+Your oldest software has no export button. And someone clicks through it every single morning. You don't have to replace it.
+<break time="2.0s" />
+Video four, line two.
+<break time="1.0s" />
+OpenAI says it's ten times faster than before. Here's a normal morning.
+<break time="2.0s" />
+Video four, line three.
+<break time="1.0s" />
+Just try it on a copy first, never on your live billing. Comment the word software, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video five, line one.
+<break time="1.0s" />
+Your team still types every supplier bill. Stop. Snap a photo.
+<break time="2.0s" />
+Video five, line two.
+<break time="1.0s" />
+Knowing what you owe was. Comment the word bills, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video six, line one.
+<break time="1.0s" />
+Your urgent emails still wait behind the spam. Nobody sorts them first. Now AI can, before anyone opens one. Zendesk already does it.
+<break time="2.0s" />
+Video six, line two.
+<break time="1.0s" />
+Comment the word inbox, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video seven, line one.
+<break time="1.0s" />
+Your suppliers send hundreds of photos. Nobody catalogs a single one. They just scroll past on WhatsApp.
+<break time="2.0s" />
+Video seven, line two.
+<break time="1.0s" />
+The new dress range, the shoe sizes back in stock, the price change buried in a voice note.
+<break time="2.0s" />
+Video seven, line three.
+<break time="1.0s" />
+Comment the word catalog, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video eight, line one.
+<break time="1.0s" />
+You didn't lose that lead to a rival. You forgot it.
+<break time="2.0s" />
+Video eight, line two.
+<break time="1.0s" />
+Harvard Business Review found that replying within an hour makes you about seven times likelier to qualify a lead.
+<break time="2.0s" />
+Video eight, line three.
+<break time="1.0s" />
+Comment the word leads, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video nine, line one.
+<break time="1.0s" />
+Your sales calls already hold the answer. Then the call ends, and it's gone.
+<break time="2.0s" />
+Video nine, line two.
+<break time="1.0s" />
+Just tell callers they're being recorded. In many places, you have to.
+<break time="2.0s" />
+Video nine, line three.
+<break time="1.0s" />
+Comment the word calls, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video ten, line one.
+<break time="1.0s" />
+Your inbox has three fires in it. Which one first?
+<break time="2.0s" />
+Video ten, line two.
+<break time="1.0s" />
+It asks before it sends, pays or deletes anything. And your morning brief can grow with you.
+<break time="2.0s" />
+Video ten, line three.
+<break time="1.0s" />
+Comment the word brief, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video eleven, line one.
+<break time="1.0s" />
+Finding clients is a full-time job. Nobody on your team has it.
+<break time="2.0s" />
+Video eleven, line two.
+<break time="1.0s" />
+Just follow the email rules: an easy opt-out, and a few a day, not hundreds.
+<break time="2.0s" />
+Video eleven, line three.
+<break time="1.0s" />
+Comment the word clients, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video twelve, line one.
+<break time="1.0s" />
+Your menu price changed. Don't pay a designer to redo it. AI can now edit just that part and leave the rest alone.
+<break time="2.0s" />
+Video twelve, line two.
+<break time="1.0s" />
+Google's new Nano Banana 3 splits a picture into layers.
+<break time="2.0s" />
+Video twelve, line three.
+<break time="1.0s" />
+Comment the word design, and we'll DM you a free Ravion Lab audit.
+<break time="2.0s" />
+Video thirteen, line one.
+<break time="1.0s" />
+The top 10% of companies use AI 8 times more. Not by buying more.
+<break time="2.0s" />
+Video thirteen, line two.
+<break time="1.0s" />
+That's OpenAI's own data. Between May and November, the gap between the top 10% and typical companies grew from about five times to eight.
+<break time="2.0s" />
+Video thirteen, line three.
+<break time="1.0s" />
+Comment the word leak, and we'll DM you a free Ravion Lab audit. One session, and we'll find yours.
+<break time="2.0s" />
+Video fourteen, line one.
+<break time="1.0s" />
+You can leave AI working overnight now. But it still needs a manager.
+<break time="2.0s" />
+Video fourteen, line two.
+<break time="1.0s" />
+What done looks like. What it's allowed to touch. And when it has to stop and ask you. Get that wrong, and you get surprises. In one test, OpenAI's GPT-6.3 Astra marked a job complete, then admitted in the same reply that part of it was never checked.
+<break time="2.0s" />
+Video fourteen, line three.
+<break time="1.0s" />
+Comment the word manager, and we'll DM you a free Ravion Lab audit. We'll map it out for your business.
+<break time="2.0s" />
+Video fifteen, line one.
+<break time="1.0s" />
+Same job, your AI bill: $3 on one model, $40 on another. And the expensive one isn't always better.
+<break time="2.0s" />
+Video fifteen, line two.
+<break time="1.0s" />
+In one coding test, OpenAI's GPT-6.2 Sol cost about $3 a run. GPT-6 Astra cost almost $40, and scored lower.
+<break time="2.0s" />
+Video fifteen, line three.
+<break time="1.0s" />
+Comment the word cost, and we'll DM you a free Ravion Lab audit. We'll show you what you should be paying.
+<break time="2.0s" />

@@ -1,0 +1,398 @@
+{
+ "id": "v12",
+ "title": "Edit one price, keep the design",
+ "beats": [
+  {
+   "at": "Your menu price",
+   "type": "media",
+   "fill": true,
+   "title": "Your menu price\nchanged.",
+   "media": "media/v12/mk_41859.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A cafe counter",
+   "note": "HD latte pour under the hook.",
+   "tag": "01 THE PROBLEM",
+   "red": "changed.",
+   "mark": {
+    "type": "underline",
+    "text": "changed.",
+    "at": "changed"
+   }
+  },
+  {
+   "at": "Don't pay a",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Don't pay for\na redo.",
+   "credit": "Illustration",
+   "red": "a redo.",
+   "items": [
+    {
+     "label": "New price",
+     "text": "Flat white goes up",
+     "at": "pay"
+    },
+    {
+     "label": "Send it off",
+     "text": "Email the designer",
+     "at": "designer"
+    },
+    {
+     "label": "Then",
+     "text": "Pay for a redo",
+     "at": "redo",
+     "hot": true
+    }
+   ],
+   "note": "The old loop: price, designer, paid redo."
+  },
+  {
+   "at": "AI can now",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Edit the part.\nLeave the rest.",
+   "credit": "Illustration · cup photo from a Mixkit clip",
+   "red": "Leave the rest.",
+   "mark": {
+    "type": "circle",
+    "text": "the part.",
+    "at": "part"
+   },
+   "image": "media/v12/menu_poster.png",
+   "imageLabel": "A cafe menu poster",
+   "items": [
+    {
+     "label": "Price",
+     "text": "Change it",
+     "at": "edit",
+     "hot": true
+    },
+    {
+     "label": "Photo",
+     "text": "Leave it",
+     "at": "leave"
+    },
+    {
+     "label": "Title",
+     "text": "Leave it",
+     "at": "rest"
+    },
+    {
+     "label": "Background",
+     "text": "Leave it",
+     "at": "alone"
+    }
+   ],
+   "note": "A menu poster is scanned into parts; only the price is marked to change."
+  },
+  {
+   "at": "Google's new Nano",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "Google DeepMind",
+   "handle": "@GoogleDeepMind",
+   "avatar": "media/v12/gdm_avatar.jpg",
+   "date": "8 Dec 2026",
+   "text": "Nano Banana 3 is here. 🍌\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.",
+   "views": "7.9M",
+   "likes": "39K",
+   "media": "media/v12/nb3_layers.mp4",
+   "mediaKind": "video",
+   "credit": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+   "note": "The real launch post; its video pulls a picture apart into layers",
+   "title": "Nano Banana 3",
+   "red": "Nano Banana 3"
+  },
+  {
+   "at": "The background each",
+   "type": "news",
+   "title": "Split into layers",
+   "items": [
+    {
+     "outlet": "TechSpot",
+     "date": "Dec 2026",
+     "headline": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers",
+     "at": "background"
+    },
+    {
+     "outlet": "PetaPixel",
+     "date": "9 Dec 2026",
+     "headline": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
+     "at": "each object"
+    },
+    {
+     "outlet": "TweakTown",
+     "date": "9 Dec 2026",
+     "headline": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
+     "at": "even the text"
+    }
+   ],
+   "credit": "headlines: techspot.com, petapixel.com, tweaktown.com",
+   "note": "Headline lands on each of background, object, text"
+  },
+  {
+   "at": "So you can",
+   "type": "prop",
+   "prop": "price",
+   "title": "Change one price.\nKeep the design.",
+   "credit": "Illustration · example prices, photo from a Mixkit clip",
+   "red": "Keep the design.",
+   "tag": "03 IN YOUR BUSINESS",
+   "from": {
+    "label": "Flat white",
+    "text": "$4.50",
+    "image": "media/v12/p_cup.jpg"
+   },
+   "to": {
+    "label": "Flat white, new price",
+    "text": "$4.80",
+    "image": "media/v12/p_cup.jpg",
+    "at": "price"
+   },
+   "strikeAt": "one price",
+   "via": "Only the price layer changes",
+   "foot": "Photo and layout stay put.",
+   "note": "Old menu price struck, new one lands."
+  },
+  {
+   "at": "without rebuilding",
+   "type": "proof",
+   "title": "Edit one thing",
+   "kind": "article",
+   "source": "Google",
+   "date": "8 Dec 2026",
+   "headline": "Nano Banana 3 brings precise creative control to your images",
+   "quote": "Pick out any object in an image and edit it while the rest of the scene stays intact.",
+   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "media": "media/v12/google_blog.png",
+   "mediaKind": "image",
+   "credit": "blog.google",
+   "focus": {
+    "x": 0.31,
+    "y": 0.625,
+    "w": 0.48,
+    "h": 0.1,
+    "at": "whole design"
+   },
+   "note": "Google's blog; red box on the edit-one-object sentence"
+  },
+  {
+   "at": "You can cut",
+   "type": "media",
+   "title": "Cut out your\nproduct",
+   "media": "media/v12/nb3_objects.mp4",
+   "mediaKind": "video",
+   "credit": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "caption": "Google demo: pick up and change one object",
+   "note": "Google demo isolates single objects.",
+   "red": "product"
+  },
+  {
+   "at": "ready for your",
+   "type": "prop",
+   "prop": "grid",
+   "title": "Ready for your\nonline store",
+   "credit": "Illustration · product photos from Mixkit clips",
+   "chat": "Online store",
+   "chatSub": "New arrivals",
+   "base": 18,
+   "cols": 3,
+   "step": 0.18,
+   "items": [
+    {
+     "name": "House mug",
+     "price": "$14",
+     "image": "media/v12/p_cup.jpg"
+    },
+    {
+     "name": "Bow heels",
+     "price": "$39",
+     "image": "media/v12/p_heels.jpg"
+    },
+    {
+     "name": "Flat shoe",
+     "price": "$32",
+     "image": "media/v12/p_redloafer.jpg"
+    },
+    {
+     "name": "Penny loafer",
+     "price": "$45",
+     "image": "media/v12/p_loafer.jpg"
+    },
+    {
+     "name": "Strap oxford",
+     "price": "$55",
+     "image": "media/v12/p_oxford.jpg"
+    },
+    {
+     "name": "Camel knit",
+     "price": "$29",
+     "image": "media/v12/p_knit.jpg"
+    }
+   ],
+   "note": "Store catalogue fills with product cards."
+  },
+  {
+   "at": "You can match",
+   "type": "media",
+   "title": "Match your\nbrand colours",
+   "red": "brand colours",
+   "media": "media/v12/nb3_recolor.mp4",
+   "mediaKind": "video",
+   "credit": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "caption": "Google demo: change colour by hex code",
+   "note": "Demo recolours a sleeve with a hex code"
+  },
+  {
+   "at": "And from one",
+   "type": "media",
+   "fill": true,
+   "title": "One product photo.\nEvery version.",
+   "media": "media/v12/mk_44119.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Shooting one product",
+   "note": "HD product shoot.",
+   "tag": "04 WHAT IT UNLOCKS",
+   "red": "Every version.",
+   "mark": {
+    "type": "underline",
+    "text": "Every version.",
+    "at": "every version"
+   }
+  },
+  {
+   "at": "a square for",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Every size\nyou need",
+   "credit": "Illustration · cup photo from a Mixkit clip",
+   "image": "media/v12/p_cup.jpg",
+   "imageLabel": "One product photo",
+   "items": [
+    {
+     "label": "Instagram",
+     "text": "Square",
+     "at": "square"
+    },
+    {
+     "label": "Website",
+     "text": "Banner",
+     "at": "banner"
+    },
+    {
+     "label": "Amazon",
+     "text": "White background",
+     "at": "white background",
+     "hot": true
+    }
+   ],
+   "note": "One photo fans out into three formats."
+  },
+  {
+   "at": "It's not perfect",
+   "type": "media",
+   "fill": true,
+   "title": "It's not perfect yet.",
+   "media": "media/v12/mk_50598.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A design file being tuned",
+   "note": "HD design screen.",
+   "tag": "05 THE CATCH",
+   "red": "not perfect",
+   "mark": {
+    "type": "circle",
+    "text": "not perfect",
+    "at": "perfect"
+   }
+  },
+  {
+   "at": "Testers found it",
+   "type": "proof",
+   "title": "What a tester found",
+   "kind": "article",
+   "source": "Andrew Dyuzhov, Overchat",
+   "date": "9 Dec 2026",
+   "headline": "Nano Banana 3 Layers: Split, Transparent PNG and SVG, Tested",
+   "quote": "the layers were clean ... but shadows and reflections were lost.",
+   "url": "overchat.ai/ai-hub/nano-banana-3-layers",
+   "media": "media/v12/overchat.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Shadows",
+     "at": "shadows"
+    },
+    {
+     "text": "Reflections",
+     "at": "reflections"
+    }
+   ],
+   "credit": "overchat.ai/ai-hub/nano-banana-3-layers",
+   "focus": {
+    "x": 0.19,
+    "y": 0.4,
+    "w": 0.47,
+    "h": 0.07,
+    "at": "shadows"
+   },
+   "note": "Red box on \"shadows and reflections were lost\""
+  },
+  {
+   "at": "So a person",
+   "type": "media",
+   "fill": true,
+   "title": "A person still\nchecks the final.",
+   "media": "media/v12/mk_23148.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Reviewing on screen",
+   "note": "HD: two people review work on a monitor.",
+   "red": "person",
+   "mark": {
+    "type": "underline",
+    "text": "checks the final.",
+    "at": "checks"
+   }
+  },
+  {
+   "at": "But the designer's",
+   "type": "compare",
+   "tag": "06 YOUR MOVE",
+   "title": "One small change",
+   "left": {
+    "label": "BEFORE",
+    "items": [
+     "An afternoon",
+     "Rebuild the file"
+    ]
+   },
+   "right": {
+    "label": "WITH AI",
+    "items": [
+     "About five minutes",
+     "Edit, then check"
+    ]
+   },
+   "leftAt": "afternoon",
+   "rightAt": "five minute",
+   "media": "media/v12/text_edit.mp4",
+   "mediaKind": "video",
+   "credit": "video: Google, blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "caption": "Google demo: live text editing",
+   "note": "Before and after, with the live edit playing"
+  },
+  {
+   "type": "cta",
+   "at": "Comment the word",
+   "title": "Need a design\nchanged?",
+   "button": "Comment DESIGN",
+   "sub": "We'll DM you a free Ravion Lab audit.",
+   "note": "Ending card"
+  }
+ ]
+}

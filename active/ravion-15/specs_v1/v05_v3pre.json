@@ -1,0 +1,583 @@
+{
+ "id": "v05",
+ "title": "Stop typing supplier bills",
+ "beats": [
+  {
+   "at": "Someone in your business",
+   "type": "media",
+   "full": true,
+   "tag": "01 THE PROBLEM",
+   "title": "Supplier bills,\ntyped by hand",
+   "red": "typed by hand",
+   "mark": {
+    "type": "underline",
+    "text": "Supplier bills",
+    "at": "supplier bills"
+   },
+   "media": "media/v05/mk_41183.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Full-frame vertical clip of typing into a sheet."
+  },
+  {
+   "at": "but that job",
+   "type": "media",
+   "fill": true,
+   "title": "Not a job for\na person anymore",
+   "red": "anymore",
+   "mark": {
+    "type": "circle",
+    "text": "anymore",
+    "at": "anymore"
+   },
+   "media": "media/v05/mk_45923.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "A desk buried in paper, worked through by hand."
+  },
+  {
+   "at": "The milk supplier",
+   "type": "prop",
+   "prop": "phone",
+   "title": "The dairy sends\na paper bill",
+   "red": "paper bill",
+   "chat": "Supplier bills",
+   "chatSub": "3 suppliers",
+   "items": [
+    {
+     "kind": "photo",
+     "from": "Dairy supplier",
+     "image": "media/v05/p_bill_paper.jpg",
+     "imgH": 250,
+     "text": "Today's bill",
+     "time": "8:12",
+     "at": "paper"
+    }
+   ],
+   "side": [
+    {
+     "label": "Dairy",
+     "text": "Paper bill",
+     "at": "paper",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · sample bills",
+   "note": "Designed: a paper bill lands in the supplier chat."
+  },
+  {
+   "at": "The packaging guy",
+   "type": "prop",
+   "prop": "phone",
+   "title": "Packaging sends\na PDF",
+   "red": "PDF",
+   "chat": "Supplier bills",
+   "chatSub": "3 suppliers",
+   "items": [
+    {
+     "kind": "photo",
+     "from": "Dairy supplier",
+     "image": "media/v05/p_bill_paper.jpg",
+     "imgH": 250,
+     "text": "Today's bill",
+     "time": "8:12",
+     "pre": true
+    },
+    {
+     "kind": "photo",
+     "from": "Packaging supplier",
+     "image": "media/v05/p_bill_pdf.jpg",
+     "imgH": 250,
+     "pos": "top",
+     "text": "invoice-PK-209.pdf",
+     "time": "8:40",
+     "at": "PDF"
+    }
+   ],
+   "side": [
+    {
+     "label": "Dairy",
+     "text": "Paper bill",
+     "pre": true
+    },
+    {
+     "label": "Packaging",
+     "text": "A PDF",
+     "at": "PDF",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · sample bills",
+   "keep": true,
+   "note": "Same phone: the PDF lands."
+  },
+  {
+   "at": "The vegetable vendor",
+   "type": "prop",
+   "prop": "phone",
+   "title": "The vendor sends\na blurry photo",
+   "red": "blurry photo",
+   "chat": "Supplier bills",
+   "chatSub": "3 suppliers",
+   "items": [
+    {
+     "kind": "photo",
+     "from": "Dairy supplier",
+     "image": "media/v05/p_bill_paper.jpg",
+     "imgH": 250,
+     "text": "Today's bill",
+     "time": "8:12",
+     "pre": true
+    },
+    {
+     "kind": "photo",
+     "from": "Packaging supplier",
+     "image": "media/v05/p_bill_pdf.jpg",
+     "imgH": 250,
+     "pos": "top",
+     "text": "invoice-PK-209.pdf",
+     "time": "8:40",
+     "pre": true
+    },
+    {
+     "kind": "photo",
+     "from": "Vegetable vendor",
+     "image": "media/v05/p_bill_blur.jpg",
+     "imgH": 250,
+     "time": "9:05",
+     "at": "blurry"
+    }
+   ],
+   "side": [
+    {
+     "label": "Dairy",
+     "text": "Paper bill",
+     "pre": true
+    },
+    {
+     "label": "Packaging",
+     "text": "A PDF",
+     "pre": true
+    },
+    {
+     "label": "Vegetables",
+     "text": "Blurry photo",
+     "at": "photo",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · sample bills",
+   "keep": true,
+   "note": "Same phone: a blurry photo lands."
+  },
+  {
+   "at": "and someone types",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Typed in,\none by one",
+   "red": "one by one",
+   "app": "Bills spreadsheet",
+   "badge": "By hand",
+   "items": [
+    {
+     "label": "Date",
+     "text": "04 Jun",
+     "at": "date"
+    },
+    {
+     "label": "Supplier",
+     "text": "Greenfield Dairy",
+     "at": "supplier"
+    },
+    {
+     "label": "Amount",
+     "text": "$184.00",
+     "at": "amount"
+    },
+    {
+     "label": "Due",
+     "text": "18 Jun",
+     "at": "sheet"
+    }
+   ],
+   "button": "Add row",
+   "buttonAt": "one by one",
+   "done": "Row added. Next bill.",
+   "credit": "Illustration · example values",
+   "note": "Designed: a cursor types each field by hand."
+  },
+  {
+   "at": "Now AI can",
+   "type": "prop",
+   "prop": "flow",
+   "tag": "02 THE SHIFT",
+   "title": "AI can read\nall three",
+   "red": "all three",
+   "mark": {
+    "type": "circle",
+    "text": "all three",
+    "at": "three"
+   },
+   "items": [
+    {
+     "label": "IN",
+     "text": "Paper, PDF, photo",
+     "image": "media/v05/p_bill_paper.jpg",
+     "at": "Now"
+    },
+    {
+     "label": "AI",
+     "text": "Reads the bill",
+     "at": "AI"
+    },
+    {
+     "label": "OUT",
+     "text": "One clean row",
+     "at": "read"
+    }
+   ],
+   "credit": "Illustration · sample bills",
+   "note": "Designed: three formats in, AI, one row out."
+  },
+  {
+   "at": "snap a photo",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Snap it. The row\nfills itself.",
+   "red": "fills itself.",
+   "image": "media/v05/p_bill_paper.jpg",
+   "imageLabel": "Photo of the bill",
+   "items": [
+    {
+     "label": "Supplier",
+     "text": "Greenfield Dairy",
+     "at": "snap"
+    },
+    {
+     "label": "Date",
+     "text": "04 Jun",
+     "at": "photo"
+    },
+    {
+     "label": "Amount",
+     "text": "$184.00",
+     "at": "row"
+    },
+    {
+     "label": "Due",
+     "text": "18 Jun",
+     "at": "fills",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · sample bills",
+   "note": "Designed: the bill is scanned and the fields fly out."
+  },
+  {
+   "at": "Small AI models",
+   "type": "news",
+   "tag": "03 THE PROOF",
+   "title": "Built for documents",
+   "items": [
+    {
+     "outlet": "PR Newswire",
+     "date": "31 Oct 2026",
+     "headline": "ModelBest and OpenBMB Open-Source MiniCPM-OCR Series, Delivering High-Performance Document Parsing and AI-Powered Quality Control",
+     "image": "media/v05/press_release.png",
+     "at": "models"
+    }
+   ],
+   "credit": "PR Newswire release, via thailand-business-news.com",
+   "note": "press release headline card drops in"
+  },
+  {
+   "at": "reading documents",
+   "type": "proof",
+   "title": "A small model,\njust for documents",
+   "kind": "doc",
+   "source": "OpenBMB on Hugging Face",
+   "date": "27 Oct 2026",
+   "headline": "openbmb/MiniCPM-OCR-1.0 model card",
+   "quote": "the first OCR-specific model in the MiniCPM-V/o family",
+   "url": "huggingface.co/openbmb/MiniCPM-OCR-1.0",
+   "media": "media/v05/minicpm_card.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "1.3 billion parameters",
+     "at": "documents"
+    },
+    {
+     "text": "Reads photos and PDFs",
+     "at": "can now"
+    }
+   ],
+   "credit": "huggingface.co/openbmb/MiniCPM-OCR-1.0",
+   "focus": {
+    "x": 0.03,
+    "y": 0.13,
+    "w": 0.73,
+    "h": 0.065,
+    "at": "documents",
+    "style": "box"
+   },
+   "note": "model card, red box on the (1.3B) line"
+  },
+  {
+   "at": "do this on your",
+   "type": "proof",
+   "title": "On your own\ncomputer",
+   "kind": "doc",
+   "source": "OpenBMB on GitHub",
+   "date": "12 Nov 2026",
+   "headline": "MiniCPM-OCR news, 12 Nov 2026",
+   "quote": "Parse documents entirely on your own device — no network needed.",
+   "url": "github.com/OpenBMB/MiniCPM-OCR",
+   "items": [
+    {
+     "text": "Free, Apache 2.0 licence",
+     "at": "computer"
+    }
+   ],
+   "media": "media/v05/github_news.png",
+   "mediaKind": "image",
+   "credit": "github.com/OpenBMB/MiniCPM-OCR",
+   "focus": {
+    "x": 0.06,
+    "y": 0.64,
+    "w": 0.93,
+    "h": 0.17,
+    "at": "own computer",
+    "style": "box"
+   },
+   "note": "GitHub news line, red box on 'on your own device'"
+  },
+  {
+   "at": "and once your bills",
+   "type": "prop",
+   "prop": "table",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "Once bills\nare data",
+   "red": "data",
+   "mark": {
+    "type": "circle",
+    "text": "data",
+    "at": "data"
+   },
+   "sheet": "Supplier bills",
+   "sheetSub": "Auto-filled",
+   "cols": [
+    {
+     "name": "Supplier",
+     "w": 2
+    },
+    "Amount",
+    {
+     "name": "Status",
+     "chip": true,
+     "w": 1.2
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Greenfield Dairy",
+      "$184",
+      "Due→Overdue"
+     ],
+     "at": "once",
+     "hot": true,
+     "flipAfter": 1.6
+    },
+    {
+     "cells": [
+      "Harbor Packaging",
+      "$128",
+      "Due"
+     ],
+     "at": "bills"
+    },
+    {
+     "cells": [
+      "Green Cart Produce",
+      "$62",
+      "Paid"
+     ],
+     "at": "data"
+    }
+   ],
+   "credit": "Illustration · example values",
+   "note": "Designed: the sheet fills; one bill flips to overdue."
+  },
+  {
+   "at": "it can check",
+   "type": "media",
+   "fill": true,
+   "title": "Delivered vs\nordered",
+   "red": "ordered",
+   "media": "media/v05/mk_4705.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence) · example figures",
+   "items": [
+    {
+     "text": "Delivered: 180 boxes",
+     "at": "delivered"
+    },
+    {
+     "text": "Ordered: 200 boxes",
+     "at": "ordered"
+    },
+    {
+     "text": "20 short, flagged",
+     "at": "ordered",
+     "hot": true
+    }
+   ],
+   "note": "Delivery check clip with example counts."
+  },
+  {
+   "at": "it can flag",
+   "type": "prop",
+   "prop": "price",
+   "title": "A quiet price\nrise, flagged",
+   "red": "flagged",
+   "from": {
+    "label": "Box price · last month",
+    "text": "$0.48"
+   },
+   "to": {
+    "label": "Box price · this month",
+    "text": "$0.55",
+    "at": "raises"
+   },
+   "strikeAt": "quietly",
+   "via": "AI compares every bill",
+   "foot": "Flagged before you pay it.",
+   "credit": "Illustration · example prices",
+   "note": "Designed: old price struck, new one lands."
+  },
+  {
+   "at": "and it can remind",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Never pay\nlate again",
+   "red": "late",
+   "time": "9:00",
+   "date": "Monday 15 June",
+   "items": [
+    {
+     "app": "Bills",
+     "title": "Bill added",
+     "text": "Greenfield Dairy · $184",
+     "when": "04 Jun",
+     "pre": true
+    },
+    {
+     "app": "Bills",
+     "title": "Due in 3 days",
+     "text": "Greenfield Dairy · $184 · 18 Jun",
+     "hot": true,
+     "at": "three days"
+    },
+    {
+     "app": "Bills",
+     "title": "Paid on time",
+     "text": "No late fee",
+     "at": "late fee"
+    }
+   ],
+   "side": [
+    {
+     "label": "Reminder",
+     "text": "3 days early",
+     "at": "three days",
+     "hot": true
+    },
+    {
+     "label": "Result",
+     "text": "No late fee",
+     "at": "late fee"
+    }
+   ],
+   "credit": "Illustration · example values",
+   "note": "Designed: the due reminder arrives on a lock screen."
+  },
+  {
+   "at": "the typing was",
+   "type": "media",
+   "fill": true,
+   "tag": "05 YOUR MOVE",
+   "title": "Typing was never\nthe real job",
+   "red": "real job",
+   "mark": {
+    "type": "strike",
+    "text": "Typing",
+    "at": "never"
+   },
+   "media": "media/v05/mk_242.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Hands typing; 'Typing' struck through."
+  },
+  {
+   "at": "Knowing what you",
+   "type": "prop",
+   "prop": "table",
+   "title": "Knowing what\nyou owe was",
+   "red": "you owe",
+   "mark": {
+    "type": "circle",
+    "text": "you owe",
+    "at": "owe"
+   },
+   "sheet": "What you owe",
+   "sheetSub": "Today",
+   "cols": [
+    {
+     "name": "Supplier",
+     "w": 2
+    },
+    "Due",
+    "Amount"
+   ],
+   "items": [
+    {
+     "cells": [
+      "Greenfield Dairy",
+      "18 Jun",
+      "$184"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "Harbor Packaging",
+      "18 Jun",
+      "$128"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "Total owed",
+      "",
+      "$312"
+     ],
+     "at": "owe",
+     "hot": true,
+     "flipAfter": 0
+    }
+   ],
+   "credit": "Illustration · example values",
+   "note": "Designed: what you owe, totalled."
+  },
+  {
+   "at": "what does your team",
+   "type": "cta",
+   "title": "What does your\nteam still type\nby hand?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "ending CTA, button pops"
+  }
+ ]
+}

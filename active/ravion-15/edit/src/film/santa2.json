@@ -1,0 +1,35 @@
+{
+  "screen": {"img": "media/santa2/c02.png", "rect": [0.12, 0.338, 0.762, 0.29]},
+  "cuts": [
+    {"t": 0, "d": 3.4, "clip": "media/santa2/a01.mp4"},
+    {"t": 3.4, "d": 4.8, "clip": "media/santa2/a02.mp4", "in": 0.9, "duck": true},
+    {"t": 8.2, "d": 3.4, "clip": "media/santa2/a03.mp4", "duck": true},
+    {"t": 11.6, "d": 3.8, "agent": {"ask": "Sort these by country", "at": 1.0, "gap": 0.6, "steps": ["Read #2000878355 letters", "Find each sender's country", "Sort into 195 sacks"]}},
+    {"t": 15.4, "d": 5.0, "clip": "media/santa2/a04.mp4"},
+    {"t": 20.4, "d": 5.0, "clip": "media/santa2/a05.mp4"},
+    {"t": 25.4, "d": 6.0, "grid": true},
+    {"t": 31.4, "d": 4.0, "clip": "media/santa2/a06.mp4", "in": 0.3},
+    {"t": 35.4, "d": 2.4, "clip": "media/santa2/a07.mp4", "in": 0.2, "duck": true},
+    {"t": 37.8, "d": 3.0, "agent": {"ask": "Where do I start?", "at": 0.8, "answer": ["Kiribati.", "Midnight hits there first."]}},
+    {"t": 40.8, "d": 6.5, "map": true},
+    {"t": 47.3, "d": 5.0, "clip": "media/santa/s08.mp4", "in": 0.3},
+    {"t": 52.3, "d": 2.4, "clip": "media/santa2/a09.mp4", "duck": true},
+    {"t": 54.7, "d": 4.3, "end": true}
+  ],
+  "overlays": [
+    {"t": 0.2, "d": 3.1, "kind": "hook", "label": "Dec 24 · 6:00 PM", "big": "2,000,000,000 letters"},
+    {"t": 3.7, "d": 4.3, "kind": "math", "label": "Sorting by hand", "big": "46,317 letters", "small": "every second till dawn", "pos": "bottom"},
+    {"t": 47.8, "d": 4.4, "kind": "counter", "label": "Delivered", "to": 195, "after": "before sunrise"}
+  ],
+  "music": [
+    {"src": "media/santa/chaos.wav", "from": 0, "to": 12.0, "vol": 0.5, "fade": 0.9},
+    {"src": "media/santa2/agent.wav", "from": 11.6, "to": 41.4, "vol": 0.5, "fade": 0.9},
+    {"src": "media/santa2/finale.wav", "from": 40.8, "to": 59.0, "vol": 0.5, "fade": 1.2}
+  ],
+  "sfx": [
+    {"t": 11.65, "src": "sfx/click.wav", "vol": 0.35},
+    {"t": 12.6, "src": "sfx/ding_ai.wav", "vol": 0.5},
+    {"t": 37.85, "src": "sfx/click.wav", "vol": 0.35},
+    {"t": 38.6, "src": "sfx/ding_ai.wav", "vol": 0.5}
+  ]
+}

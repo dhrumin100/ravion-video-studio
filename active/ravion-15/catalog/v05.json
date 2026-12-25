@@ -1,0 +1,337 @@
+{
+ "id": "v05",
+ "title": "Stop typing supplier bills",
+ "total": 60.11,
+ "pct": 90,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 3.02,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your team still types every supplier bill.",
+   "type": "media",
+   "screen": "[full frame] · Your team still types every bill",
+   "assets": [
+    "media/v05/mk_41183.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame vertical clip of typing into a sheet.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 3.02,
+   "end": 4.22,
+   "chapter": "01 THE PROBLEM",
+   "said": "Stop.",
+   "type": "headline",
+   "screen": "Stop.",
+   "assets": [],
+   "src": "",
+   "note": "One word on its own, the pattern break.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 3,
+   "start": 4.22,
+   "end": 5.199999999999999,
+   "chapter": "01 THE PROBLEM",
+   "said": "Snap a photo.",
+   "type": "media",
+   "screen": "Snap a photo.",
+   "assets": [
+    "media/v05/p_bill_paper.jpg"
+   ],
+   "src": "Illustration · sample bill",
+   "note": "The paper bill, as the phone would capture it.",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 4,
+   "start": 5.199999999999999,
+   "end": 7.319999999999999,
+   "chapter": "01 THE PROBLEM",
+   "said": "Here's how it usually goes.",
+   "type": "media",
+   "screen": "How it usually goes",
+   "assets": [
+    "media/v05/mk_45923.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "A desk buried in paper, worked through by hand.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 5,
+   "start": 7.319999999999999,
+   "end": 9.84,
+   "chapter": "01 THE PROBLEM",
+   "said": "The milk supplier sends a paper bill.",
+   "type": "prop",
+   "screen": "[designed phone] · The dairy sends a paper bill · Today's bill",
+   "assets": [
+    "media/v05/p_bill_paper.jpg"
+   ],
+   "src": "Illustration · sample bills",
+   "note": "Designed: a paper bill lands in the supplier chat.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 6,
+   "start": 9.84,
+   "end": 13.06,
+   "chapter": "01 THE PROBLEM",
+   "said": "The packaging guy sends a PDF.",
+   "type": "prop",
+   "screen": "[designed phone] · Packaging sends a PDF · Today's bill · invoice-PK-209.pdf",
+   "assets": [
+    "media/v05/p_bill_paper.jpg",
+    "media/v05/p_bill_pdf.jpg"
+   ],
+   "src": "Illustration · sample bills",
+   "note": "Same phone: the PDF lands.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 7,
+   "start": 13.06,
+   "end": 16.84,
+   "chapter": "01 THE PROBLEM",
+   "said": "The vegetable vendor sends a blurry WhatsApp photo,",
+   "type": "prop",
+   "screen": "[designed phone] · The vendor sends a blurry photo · Today's bill · invoice-PK-209.pdf",
+   "assets": [
+    "media/v05/p_bill_paper.jpg",
+    "media/v05/p_bill_pdf.jpg",
+    "media/v05/p_bill_blur.jpg"
+   ],
+   "src": "Illustration · sample bills",
+   "note": "Same phone: a blurry photo lands.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 8,
+   "start": 16.84,
+   "end": 23.380000000000003,
+   "chapter": "01 THE PROBLEM",
+   "said": "and someone types the date, the supplier, and the amount into a sheet one by one.",
+   "type": "prop",
+   "screen": "[designed screen] · Typed in, one by one · 04 Jun · Greenfield Dairy · $184.00 · 18 Jun",
+   "assets": [],
+   "src": "Illustration · example values",
+   "note": "Designed: a cursor types each field by hand.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 9,
+   "start": 23.380000000000003,
+   "end": 25.720000000000002,
+   "chapter": "02 THE SHIFT",
+   "said": "Now, AI can read all three,",
+   "type": "prop",
+   "screen": "[designed flow] · AI can read all three · Paper, PDF, photo · Reads the bill · One clean row",
+   "assets": [
+    "media/v05/p_bill_paper.jpg"
+   ],
+   "src": "Illustration · sample bills",
+   "note": "Designed: three formats in, AI, one row out.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 10,
+   "start": 25.720000000000002,
+   "end": 29.34,
+   "chapter": "02 THE SHIFT",
+   "said": "snap a photo, and the row fills itself in.",
+   "type": "prop",
+   "screen": "[designed extract] · Snap it. The row fills itself. · Greenfield Dairy · 04 Jun · $184.00 · 18 Jun",
+   "assets": [
+    "media/v05/p_bill_paper.jpg"
+   ],
+   "src": "Illustration · sample bills",
+   "note": "Designed: the bill is scanned and the fields fly out.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 29.34,
+   "end": 31.080000000000002,
+   "chapter": "03 THE PROOF",
+   "said": "Small AI models built just for",
+   "type": "news",
+   "screen": "Built for documents · ModelBest and OpenBMB Open-Source MiniCPM-OCR Series, Delivering High-Performance Document Parsing and AI-Powered Quality Control",
+   "assets": [
+    "media/v05/press_release.png"
+   ],
+   "src": "PR Newswire release, via thailand-business-news.com · PR Newswire 31 Oct 2026",
+   "note": "press release headline card drops in",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 12,
+   "start": 31.080000000000002,
+   "end": 32.440000000000005,
+   "chapter": "03 THE PROOF",
+   "said": "reading documents can now",
+   "type": "proof",
+   "screen": "A small model, just for documents · openbmb/MiniCPM-OCR-1.0 model card · 1.3 billion parameters · Reads photos and PDFs",
+   "assets": [
+    "media/v05/minicpm_card.png"
+   ],
+   "src": "huggingface.co/openbmb/MiniCPM-OCR-1.0 · huggingface.co/openbmb/MiniCPM-OCR-1.0 · OpenBMB on Hugging Face",
+   "note": "model card, red box on the (1.3B) line",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 13,
+   "start": 32.440000000000005,
+   "end": 34,
+   "chapter": "03 THE PROOF",
+   "said": "do this on your own computer,",
+   "type": "proof",
+   "screen": "On your own computer · MiniCPM-OCR news, 12 Nov 2026 · Free, Apache 2.0 licence",
+   "assets": [
+    "media/v05/github_news.png"
+   ],
+   "src": "github.com/OpenBMB/MiniCPM-OCR · github.com/OpenBMB/MiniCPM-OCR · OpenBMB on GitHub",
+   "note": "GitHub news line, red box on 'on your own device'",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 14,
+   "start": 34,
+   "end": 36.940000000000005,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "and once your bills are data, it can do more,",
+   "type": "prop",
+   "screen": "[designed table] · Once bills are data",
+   "assets": [],
+   "src": "Illustration · example values",
+   "note": "Designed: the sheet fills; one bill flips to overdue.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 15,
+   "start": 36.940000000000005,
+   "end": 39.88,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "it can check that what was delivered matches what you ordered,",
+   "type": "media",
+   "screen": "Delivered vs ordered · Delivered: 180 boxes · Ordered: 200 boxes · 20 short, flagged",
+   "assets": [
+    "media/v05/mk_4705.mp4"
+   ],
+   "src": "video: Mixkit (free licence) · example figures",
+   "note": "Delivery check clip with example counts.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 16,
+   "start": 39.88,
+   "end": 43.800000000000004,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "it can flag when a supplier quietly raises a price,",
+   "type": "prop",
+   "screen": "[designed price] · A quiet price rise, flagged",
+   "assets": [],
+   "src": "Illustration · example prices",
+   "note": "Designed: old price struck, new one lands.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 43.800000000000004,
+   "end": 49.300000000000004,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "and it can remind you three days before a payment is due so you never pay a late fee again,",
+   "type": "prop",
+   "screen": "[designed notify] · Never pay late again · Greenfield Dairy · $184 · Greenfield Dairy · $184 · 18 Jun · No late fee",
+   "assets": [],
+   "src": "Illustration · example values",
+   "note": "Designed: the due reminder arrives on a lock screen.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 18,
+   "start": 49.300000000000004,
+   "end": 51.36,
+   "chapter": "05 YOUR MOVE",
+   "said": "the typing was never the real job.",
+   "type": "media",
+   "screen": "Typing was never the real job",
+   "assets": [
+    "media/v05/mk_242.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Hands typing; 'Typing' struck through.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 19,
+   "start": 51.36,
+   "end": 53.36,
+   "chapter": "05 YOUR MOVE",
+   "said": "Knowing what you owe was.",
+   "type": "prop",
+   "screen": "[designed table] · Knowing what you owe was",
+   "assets": [],
+   "src": "Illustration · example values",
+   "note": "Designed: what you owe, totalled.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 20,
+   "start": 53.36,
+   "end": 60.11,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word bills, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Still typing supplier bills?",
+   "assets": [],
+   "src": "",
+   "note": "ending CTA, button pops",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

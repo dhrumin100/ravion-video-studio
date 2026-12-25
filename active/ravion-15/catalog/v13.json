@@ -1,0 +1,300 @@
+{
+ "id": "v13",
+ "title": "Find the leak before you buy the tool",
+ "total": 65.69,
+ "pct": 94,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 4.3999999999999995,
+   "chapter": "01 THE PROBLEM",
+   "said": "The top 10% of companies use AI 8 times more.",
+   "type": "media",
+   "screen": "The top 10% use AI 8× more.",
+   "assets": [
+    "media/v13/mk_32833.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD: a team celebrating at a laptop.",
+   "caption": "OpenAI data, 15 Dec 2026",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 4.3999999999999995,
+   "end": 6.26,
+   "chapter": "01 THE PROBLEM",
+   "said": "Not by buying more.",
+   "type": "post",
+   "screen": "Not by buying more. · What sets frontier firms apart from others? Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser",
+   "assets": [
+    "media/v13/openai-post.jpg",
+    "media/v13/avatar.jpg"
+   ],
+   "src": "https://x.com/OpenAI/status/2132901997800239446 · @OpenAI on X",
+   "note": "Real post rebuilt; red box on the 7× \"browser or computer tools\" row: same tools, used differently.",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 3,
+   "start": 6.26,
+   "end": 8.62,
+   "chapter": "02 THE PROOF",
+   "said": "That's OpenAI's own data.",
+   "type": "news",
+   "screen": "OpenAI's own data · A divide is growing in how businesses use AI, OpenAI finds · OpenAI Reports Enterprise AI Usage Gap Widening as Agent Use Grows",
+   "assets": [
+    "media/v13/news-nbc.png",
+    "media/v13/news-unite.png"
+   ],
+   "src": "nbcnews.com · unite.ai · NBC News 15 Dec 2026 · Unite.AI 15 Dec 2026",
+   "note": "Two real headlines land as a fanned stack.",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 4,
+   "start": 8.62,
+   "end": 10.219999999999999,
+   "chapter": "02 THE PROOF",
+   "said": "Between May and November,",
+   "type": "proof",
+   "screen": "AI use is accelerating. So is the gap between companies. · Enterprise Signals data · May to November 2026",
+   "assets": [],
+   "src": "openai.com/index/enterprise-ai-in-2027/ · OpenAI",
+   "note": "Official report card with the exact 4.9× to 8.1× quote (openai.com blocks screenshots, so text only).",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 5,
+   "start": 10.219999999999999,
+   "end": 16.040000000000003,
+   "chapter": "02 THE PROOF",
+   "said": "the gap between the top 10% and typical companies grew from about five times to eight.",
+   "type": "stat",
+   "screen": "The gap grew · 4.9× → 8.1×",
+   "assets": [
+    "media/v13/unite-figures.png"
+   ],
+   "src": "unite.ai, on OpenAI Enterprise Signals · AI output per user, top 10% vs typical · OpenAI",
+   "note": "Big 4.9× struck, 8.1× counts up; published paragraph with the figures underneath.",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 6,
+   "start": 16.040000000000003,
+   "end": 18.46,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "Here's what most businesses do.",
+   "type": "media",
+   "screen": "Here's what most businesses do.",
+   "assets": [
+    "media/v13/mk_4809.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD overhead meeting.",
+   "caption": "A planning meeting",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 7,
+   "start": 18.46,
+   "end": 24.380000000000003,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "A new AI tool comes out. They buy it, try it on emails for a week, and then it just sits there, so",
+   "type": "prop",
+   "screen": "[designed flow] · The usual way · A new AI tool comes out · They buy it · Try it on emails · It just sits there",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Four steps down to a dead end.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 8,
+   "start": 24.380000000000003,
+   "end": 25.94,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "nothing really changes.",
+   "type": "media",
+   "screen": "Nothing really changes.",
+   "assets": [
+    "media/v13/mk_918.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD busy office.",
+   "caption": "Same office, same work",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 9,
+   "start": 25.94,
+   "end": 28.26,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "The leaders flip it, they write down the work first.",
+   "type": "media",
+   "screen": "The leaders write down the work first.",
+   "assets": [
+    "media/v13/mk_46680.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD: team working over papers.",
+   "caption": "Mapping the work on paper",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 10,
+   "start": 28.26,
+   "end": 32.72,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "Who does what every day in which software and where the hours go?",
+   "type": "prop",
+   "screen": "[designed table] · Write down the work",
+   "assets": [],
+   "src": "Illustration · example team",
+   "note": "The work sheet fills: who, job, software, hours.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 32.72,
+   "end": 34.940000000000005,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "Then the leaks jump out.",
+   "type": "prop",
+   "screen": "[designed table] · Then the leaks jump out.",
+   "assets": [],
+   "src": "Illustration · example team",
+   "note": "Same sheet: rows turn red one by one.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 12,
+   "start": 34.940000000000005,
+   "end": 38.24,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "An accountant retyping supplier bills.",
+   "type": "prop",
+   "screen": "[designed screen] · Retyping supplier bills · Northside Supplies · INV-0482 · $1,240.00 · 15 January",
+   "assets": [],
+   "src": "Illustration",
+   "note": "A cursor types a bill in by hand.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 38.24,
+   "end": 41.22,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "A sales team that forgets to follow up.",
+   "type": "prop",
+   "screen": "[designed notify] · Follow-ups forgotten · Sent 6 days ago. No reply yet. · Waiting since Monday. · Lead went quiet.",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Unanswered leads pile up on a lock screen.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 41.22,
+   "end": 44.88,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "A manager building the same report every Friday.",
+   "type": "media",
+   "screen": "Same report, every Friday · Open last week's sheet · Copy, paste, format · Again next Friday",
+   "assets": [
+    "media/v13/mk_308.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD spreadsheet on a laptop; three chips.",
+   "caption": "Building it again",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 15,
+   "start": 44.88,
+   "end": 49.940000000000005,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "Supplier photos nobody organizes, and that's where AI goes.",
+   "type": "prop",
+   "screen": "[designed flow] · Where AI goes · Supplier photos · Names and files them · A list you can search",
+   "assets": [
+    "media/v13/p_shoe.jpg"
+   ],
+   "src": "Illustration · product photo from a Mixkit clip",
+   "note": "The leak, the AI step, the result.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 49.940000000000005,
+   "end": 53.04,
+   "chapter": "04 WHAT LEADERS DO",
+   "said": "Not everywhere, just the leaks.",
+   "type": "prop",
+   "screen": "[designed table] · Not everywhere. Just the leaks.",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Most work stays; only leaks get flagged.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 53.04,
+   "end": 56.38,
+   "chapter": "05 YOUR MOVE",
+   "said": "So find the leak before you buy the tool.",
+   "type": "media",
+   "screen": "Find the leak before you buy the tool.",
+   "assets": [
+    "media/v13/mk_23043.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD: team working it out at a laptop.",
+   "caption": "Find it first",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 18,
+   "start": 56.38,
+   "end": 65.69,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word leak, and we'll DM you a free Ravion Lab audit. One session, and we'll find yours.",
+   "type": "cta",
+   "screen": "Find the leak before you buy the tool.",
+   "assets": [],
+   "src": "",
+   "note": "CTA button press.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

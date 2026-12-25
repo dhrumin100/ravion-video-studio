@@ -1,0 +1,238 @@
+{
+ "v01": {
+  "title": "Your phone can count stock",
+  "promotes": "Phone-camera AI that counts shelves, flags low stock and expiry, and checks deliveries. No scanner, no new system.",
+  "proof": "One viral taxi demo (AI naming cars and prices). It proves the AI can see, not that it can count a shelf.",
+  "cta": "None spoken",
+  "best": "No scanner, no barcodes, no new system, just the phone you already have.",
+  "missing": [
+   "No proof it works on a real shelf: which app, how accurate, what it gets wrong (similar packs, stock behind stock).",
+   "No cost or setup time.",
+   "No call to action in the voice, and no brand.",
+   "\"Live\" is the script's word; the demo doesn't show it."
+  ],
+  "hook": "Still counting stock by hand? Your phone can do it now.",
+  "hook_new_score": 81.4,
+  "hook_new_words": 11
+ },
+ "v02": {
+  "title": "AI can hear a breakdown coming",
+  "promotes": "Microphone-based monitoring that hears a machine's rhythm change and warns the technician before it breaks.",
+  "proof": "One person's test: six broken-car recordings, five parts named.",
+  "cta": "None spoken",
+  "best": "It won't replace your technician. It just tells them where to look earlier.",
+  "missing": [
+   "A six-clip test is not a product. Name a real system or say \"early, but real\".",
+   "False alarms: what happens when it cries wolf?",
+   "No cost: how much a sensor costs per machine.",
+   "Ending repeats itself (\"Now something can hear it, something can hear.\"). Check whether that's a retake left in the audio.",
+   "No call to action, no brand."
+  ],
+  "hook": "Your compressor whines for weeks before it dies. Who's listening?",
+  "hook_new_score": 76.4,
+  "hook_new_words": 10
+ },
+ "v03": {
+  "title": "Your CCTV can finally report",
+  "promotes": "Turning footage you already record into reports: queues, dead shelves, idle counters, bottlenecks, training clips.",
+  "proof": "OpenAI's price drop: one video answer from about $5 to 26 cents.",
+  "cta": "None spoken",
+  "best": "The footage you already paid to store could become the report you never had.",
+  "missing": [
+   "Privacy and consent: analysing staff and customers on camera is regulated in many countries. One line is needed.",
+   "How the footage gets to the AI, and what a month of four cameras costs (26 cents is per answer, not per day).",
+   "No call to action, no brand."
+  ],
+  "hook": "Your CCTV recorded 300 hours last month. Nobody watched one.",
+  "hook_new_score": 84.4,
+  "hook_new_words": 10
+ },
+ "v04": {
+  "title": "Just tell your computer",
+  "promotes": "OpenAI's Skydive computer-use agent: it clicks and types through old software from a spoken sentence.",
+  "proof": "OpenAI's own \"10 times faster\" claim.",
+  "cta": "None spoken",
+  "best": "Nobody had to rebuild the old software. Something new just learned how to use it.",
+  "missing": [
+   "\"It's on Mac for now\" is contradicted by ChatGPT's Windows post. Re-record it.",
+   "Risk: an agent with access to billing software. What stops a wrong click?",
+   "Which plan or price, and how reliable it is on real old software.",
+   "Longest hook of the 15 (31 words, about 11 s).",
+   "No call to action, no brand."
+  ],
+  "hook": "Your oldest software has no export button. Now you just talk.",
+  "hook_new_score": 76.4,
+  "hook_new_words": 11
+ },
+ "v05": {
+  "title": "Stop typing supplier bills",
+  "promotes": "Small document-reading AI on your own computer: bills become data, then price-rise flags and payment reminders.",
+  "proof": "\"Small AI models built just for reading documents\". No name or number is spoken.",
+  "cta": "Comment, then a DM link",
+  "best": "The typing was never the real job. Knowing what you owe was.",
+  "missing": [
+   "Name the model or tool, or one accuracy number. Right now the claim floats.",
+   "Accuracy on blurry photos: what happens when it misreads $184 as $134?",
+   "India-coded examples (milk supplier, vegetable vendor, WhatsApp) in a series meant to be global.",
+   "One 27-second run-on stretch (the \"it can do more\" list) with no breath or picture change in the words."
+  ],
+  "hook": "Your team still types every supplier bill. Stop. Snap a photo.",
+  "hook_new_score": 93.8,
+  "hook_new_words": 11
+ },
+ "v06": {
+  "title": "AI sorts your inbox",
+  "promotes": "AI triage that routes messages, says how sure it is, drafts replies, fills the CRM and spots repeat complaints.",
+  "proof": "None spoken (Zendesk only on screen).",
+  "cta": "Comment, then a DM link",
+  "best": "Your inbox stops being a pile and becomes a queue.",
+  "missing": [
+   "No named tool or source in the voice.",
+   "Which channels? Email only, or WhatsApp and Instagram DMs too, which are where small businesses actually drown.",
+   "Cost and setup.",
+   "Strongest structure of the set: it names the viewer's doubt (\"what if it gets one wrong?\") and answers it. Copy this into the others."
+  ],
+  "hook": "Your urgent emails still wait behind the spam. Nobody sorts them first.",
+  "hook_new_score": 85.6,
+  "hook_new_words": 12
+ },
+ "v07": {
+  "title": "Supplier photos into one catalog",
+  "promotes": "AI that reads supplier photos and messages, builds one catalog, removes duplicates, marks sold out and posts to your customers.",
+  "proof": "None spoken.",
+  "cta": "Comment, then a DM link",
+  "best": "You stop scrolling and start selling.",
+  "missing": [
+   "Feasibility: WhatsApp doesn't let tools read personal groups. Say how the photos get in (forward to a number, Business API).",
+   "Permission: reposting supplier photos to your customers.",
+   "\"Kurti\" and WhatsApp supplier groups are India-specific.",
+   "No proof or tool at all."
+  ],
+  "hook": "Your suppliers send hundreds of photos. Nobody catalogs a single one.",
+  "hook_new_score": 76.4,
+  "hook_new_words": 11
+ },
+ "v08": {
+  "title": "Leads you forgot",
+  "promotes": "AI that watches every lead, drafts follow-ups after three quiet days, ranks leads each morning and chases missing documents.",
+  "proof": "None spoken (HBR only on screen).",
+  "cta": "Comment, then a DM link",
+  "best": "The lead was never lost. It was just sitting in someone's inbox.",
+  "missing": [
+   "No number. This topic has a famous one (HBR: firms that reply within an hour are about 7x likelier to qualify the lead). Say it.",
+   "Home loans and property deals narrow it to brokers and agents; the rest of the audience drops off.",
+   "Consent rules for automated follow-ups.",
+   "Best hook score of the 15 (45), still past 3 s."
+  ],
+  "hook": "You didn't lose that lead to a rival. You forgot it.",
+  "hook_new_score": 87.0,
+  "hook_new_words": 11
+ },
+ "v09": {
+  "title": "Hear the calls you already made",
+  "promotes": "Free call transcription (Cohere's open model on your own server), then objection-finding, missed promises, coaching.",
+  "proof": "Cohere's open model, named.",
+  "cta": "Comment, then a DM link",
+  "best": "Your calling team doesn't need more calls. It needs to hear the ones it's already made.",
+  "missing": [
+   "Call-recording consent: many places require telling the caller. One line.",
+   "\"Free\" still needs a server or GPU to run. Say what that costs.",
+   "Six \"It can...\" sentences in a row: the longest list in the set."
+  ],
+  "hook": "Your sales calls already hold the answer. Nobody keeps it.",
+  "hook_new_score": 87.0,
+  "hook_new_words": 10
+ },
+ "v10": {
+  "title": "One brief before breakfast",
+  "promotes": "Claude Duet's daily brief from email, calendar and invoices, which asks before acting.",
+  "proof": "Anthropic's Claude Duet, named.",
+  "cta": "Comment, then a DM link",
+  "best": "You stay in charge. You just stop being the search engine.",
+  "missing": [
+   "Availability: research preview, which plan, which countries.",
+   "\"Signs\" has no source. Anthropic says it asks before sending or paying.",
+   "Giving an AI your email and invoices: one line on access and security.",
+   "The hook has no stakes word or address (\"Most owners...\"); it scored 26."
+  ],
+  "hook": "Your inbox has three fires in it. Which one first?",
+  "hook_new_score": 84.4,
+  "hook_new_words": 10
+ },
+ "v11": {
+  "title": "AI can find your next clients",
+  "promotes": "An AI prospecting agent that finds matching businesses, researches them, writes a personal first email, follows up and books calls.",
+  "proof": "None spoken (HubSpot only on screen).",
+  "cta": "Comment, then a DM link",
+  "best": "This isn't spam. It's a researched message to the right person, sent by you.",
+  "missing": [
+   "Cold-email law (CAN-SPAM, GDPR) and deliverability are the first objection of any owner who has tried it.",
+   "Where the business list comes from.",
+   "\"This isn't spam\" is asserted, not shown."
+  ],
+  "hook": "Finding clients is a full-time job. Nobody on your team has it.",
+  "hook_new_score": 76.4,
+  "hook_new_words": 12
+ },
+ "v12": {
+  "title": "Edit one price, keep the design",
+  "promotes": "Google's layer-splitting image model: change a menu price, cut out products, match brand colours, resize for every platform.",
+  "proof": "Google's launch, plus one tester's limits.",
+  "cta": "Comment, then a DM link",
+  "best": "It's not perfect yet. Testers found it sometimes loses shadows and reflections.",
+  "missing": [
+   "Model name and how to get it (app, price).",
+   "\"A five minute job\" is the script's estimate.",
+   "Good honesty: this is the only script that admits a flaw up front. Do this everywhere."
+  ],
+  "hook": "Your menu price changed. Don't pay a designer to redo it.",
+  "hook_new_score": 77.8,
+  "hook_new_words": 11
+ },
+ "v13": {
+  "title": "Find the leak before you buy the tool",
+  "promotes": "The Ravion audit method: write the work down, find the leaks, put AI only there. It sells the free audit directly.",
+  "proof": "OpenAI's gap data (top 10% vs typical, 4.9x to 8.1x).",
+  "cta": "Book a free Ravion Lab audit",
+  "best": "Not everywhere, just the leaks.",
+  "missing": [
+   "What the audit actually is: how long, what you get at the end, what happens after (price).",
+   "OpenAI compares the top 10% with *typical* firms on output tokens, not \"everyone else\" on results.",
+   "This is the most important sales video; it needs the deliverable said out loud."
+  ],
+  "hook": "The top 10% of companies use AI 8x more. Not by buying more.",
+  "hook_new_score": 61.3,
+  "hook_new_words": 13
+ },
+ "v14": {
+  "title": "AI still needs a manager",
+  "promotes": "Long-running AI agents need a clear finish line, limits and a stop-and-ask rule, and Ravion maps that for you.",
+  "proof": "Tests (Kingy) and reports, not named in the voice.",
+  "cta": "A free Ravion Lab audit maps it out",
+  "best": "The question isn't whether AI can do the work. It's which work you hand it and how you check it.",
+  "missing": [
+   "An 18-second run-on beat (\"get that wrong... a mess... in one test...\") that is hard to follow by ear.",
+   "\"The people using it most all say the same thing\" is unverifiable.",
+   "The \"mess\" example is weak: in the test the jobs passed later checks.",
+   "Lowest hook score (19): the subject is \"AI\", not the viewer."
+  ],
+  "hook": "You can leave AI working overnight. First, set three rules.",
+  "hook_new_score": 80.8,
+  "hook_new_words": 10
+ },
+ "v15": {
+  "title": "Stop overpaying for AI",
+  "promotes": "Matching each task to the cheapest model that gets it right; the audit shows what you should be paying.",
+  "proof": "Vals coding test ($3 vs about $40); open models a few months behind.",
+  "cta": "Book a free Ravion Lab audit",
+  "best": "The skill isn't picking the best AI, it's matching each task to the cheapest one that gets it right.",
+  "missing": [
+   "The cost is per task. Give one monthly small-business example (\"$400 a month becomes $60\") so it lands.",
+   "$3 vs $40 is the most extreme pair on the board; \"a tenth of the price\" holds for some models, not on average.",
+   "The best concrete hook of the set ($3 / $40), but at 20 words it runs 7 s."
+  ],
+  "hook": "Same job, your AI bill: $3 on one model, $40 on another.",
+  "hook_new_score": 80.8,
+  "hook_new_words": 12
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "id": "v10",
+ "title": "One brief before breakfast",
+ "beats": [
+  {
+   "at": "Most owners",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Your morning starts\nin the inbox.",
+   "red": "inbox",
+   "sub": "Digging through emails.",
+   "subAt": "digging"
+  },
+  {
+   "at": "trying to find",
+   "type": "cards",
+   "title": "What's on fire?",
+   "items": [
+    {
+     "label": "EMAIL",
+     "text": "Unread thread",
+     "at": "find",
+     "hot": false
+    },
+    {
+     "label": "EMAIL",
+     "text": "Late payment",
+     "at": "on fire",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "But AI can",
+   "type": "headline",
+   "title": "AI can dig\nbefore you wake up.",
+   "red": "before you wake up",
+   "mark": {
+    "type": "underline",
+    "text": "wake up",
+    "at": "wake up"
+   }
+  },
+  {
+   "at": "New assistants",
+   "type": "proof",
+   "tag": "02 THE PROOF",
+   "title": "Meet Claude Duet",
+   "kind": "article",
+   "source": "Anthropic (claude.com)",
+   "date": "21 Oct 2026",
+   "headline": "Introducing Claude Duet",
+   "quote": "Each morning, it sends you a short brief on the most important items",
+   "url": "claude.com/resources/articles/claude-duet",
+   "media": "media/v10/duet_article.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Proactive agent by Anthropic",
+     "at": "Claude Douay"
+    },
+    {
+     "text": "Paid plans, supported countries",
+     "at": "watch"
+    }
+   ]
+  },
+  {
+   "at": "your email",
+   "type": "cards",
+   "title": "It watches",
+   "items": [
+    {
+     "label": "CONNECTED",
+     "text": "Email",
+     "at": "email",
+     "hot": false
+    },
+    {
+     "label": "CONNECTED",
+     "text": "Calendar",
+     "at": "calendar",
+     "hot": false
+    },
+    {
+     "label": "CONNECTED",
+     "text": "Invoices",
+     "at": "invoices",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "Every morning",
+   "type": "headline",
+   "title": "Every morning,\none short brief.",
+   "red": "one short brief",
+   "mark": {
+    "type": "circle",
+    "text": "brief",
+    "at": "brief"
+   }
+  },
+  {
+   "at": "which invoices",
+   "type": "rows",
+   "title": "Your brief (example)",
+   "items": [
+    {
+     "text": "2 invoices overdue",
+     "at": "invoices are overdue"
+    },
+    {
+     "text": "Supplier waiting on you",
+     "at": "supplier"
+    },
+    {
+     "text": "2 meetings clash today",
+     "at": "meetings"
+    }
+   ]
+  },
+  {
+   "at": "Now you're",
+   "type": "chat",
+   "tag": "03 YOUR CONTROL",
+   "title": "The worry",
+   "items": [
+    {
+     "from": "You",
+     "text": "I don't want AI sending things for me.",
+     "at": "I don't want"
+    },
+    {
+     "from": "Claude",
+     "text": "Draft ready. Send it? Waiting for your OK.",
+     "tag": "ASKS FIRST",
+     "at": "doesn't"
+    }
+   ]
+  },
+  {
+   "at": "It asks before",
+   "type": "proof",
+   "title": "It asks first",
+   "kind": "doc",
+   "source": "Claude Help Center",
+   "date": "Seen 22 Dec 2026",
+   "headline": "Get started with Claude Duet",
+   "quote": "it's designed to ask before important actions, like sending an email or making a payment.",
+   "url": "support.claude.com/en/articles/17631495",
+   "media": "media/v10/duet_help.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Before it sends or pays",
+     "at": "sends"
+    },
+    {
+     "text": "Before it deletes",
+     "at": "deletes"
+    },
+    {
+     "text": "Scheduled tasks may not ask",
+     "at": "anything"
+    }
+   ]
+  },
+  {
+   "at": "and your morning",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "And the brief\ngrows with you.",
+   "red": "grows"
+  },
+  {
+   "at": "A weekly snapshot",
+   "type": "compare",
+   "title": "Weekly snapshot",
+   "left": {
+    "label": "CASH IN",
+    "items": [
+     "Payments received",
+     "Invoices due"
+    ]
+   },
+   "right": {
+    "label": "CASH OUT",
+    "items": [
+     "Supplier bills",
+     "Payroll"
+    ]
+   },
+   "leftAt": "cash in",
+   "rightAt": "cash out"
+  },
+  {
+   "at": "a list of",
+   "type": "rows",
+   "title": "Gone quiet",
+   "items": [
+    {
+     "text": "Regular customers",
+     "at": "regular customers"
+    },
+    {
+     "text": "No order in 60 days",
+     "at": "60 days"
+    }
+   ]
+  },
+  {
+   "at": "a reminder",
+   "type": "chat",
+   "title": "A heads-up",
+   "items": [
+    {
+     "from": "Brief",
+     "text": "A staff member's contract renews next week.",
+     "tag": "REMINDER",
+     "at": "contract"
+    }
+   ]
+  },
+  {
+   "at": "You stay",
+   "type": "headline",
+   "tag": "05 YOUR MOVE",
+   "title": "You stay\nin charge.",
+   "red": "in charge",
+   "mark": {
+    "type": "underline",
+    "text": "in charge",
+    "at": "charge"
+   }
+  },
+  {
+   "at": "You just stop",
+   "type": "headline",
+   "title": "Stop being the\nsearch engine.",
+   "red": "search engine",
+   "mark": {
+    "type": "strike",
+    "text": "search engine",
+    "at": "search engine"
+   }
+  },
+  {
+   "at": "What's the first",
+   "type": "headline",
+   "title": "What do you check\nfirst?",
+   "red": "first"
+  },
+  {
+   "at": "Comment it",
+   "type": "cta",
+   "title": "What's the first thing\nyou check every morning?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link."
+  }
+ ]
+}

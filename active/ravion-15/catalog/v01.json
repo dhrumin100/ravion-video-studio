@@ -1,0 +1,354 @@
+{
+ "id": "v01",
+ "title": "Your phone can count stock",
+ "total": 64.08,
+ "pct": 90,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 1.98,
+   "chapter": "01 THE PROBLEM",
+   "said": "Still counting stock by hand?",
+   "type": "media",
+   "screen": "Still counting stock by hand?",
+   "assets": [
+    "media/v01/mk_4705.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Big HD clip of a stock count on a clipboard; underline on \"by hand?\".",
+   "caption": "Counting on a clipboard",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 1.98,
+   "end": 3.73,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your phone can do it now.",
+   "type": "media",
+   "screen": "[full frame] · Your phone can do it now.",
+   "assets": [
+    "media/v01/mk_43270.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame vertical clip of someone holding a phone.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 3,
+   "start": 3.73,
+   "end": 5.449999999999999,
+   "chapter": "01 THE PROBLEM",
+   "said": "Here's what that looks like.",
+   "type": "headline",
+   "screen": "Here's what that looks like",
+   "assets": [
+    "media/v01/shelfscout_app.png"
+   ],
+   "src": "source: apps.apple.com (ShelfScout listing)",
+   "note": "Real product screens show what it looks like; slow push-in.",
+   "caption": "ShelfScout app, App Store screens",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 4,
+   "start": 5.449999999999999,
+   "end": 7.71,
+   "chapter": "02 HOW IT WORKS",
+   "said": "You point the camera at a shelf",
+   "type": "prop",
+   "screen": "[designed extract] · Point the camera at a shelf · Red peppers · Aisle 3 · 24",
+   "assets": [
+    "media/v01/p_shelf.jpg"
+   ],
+   "src": "Illustration · shelf photo from a Mixkit clip",
+   "note": "Designed: a scan line reads a shelf photo; fields fly out.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 5,
+   "start": 7.71,
+   "end": 13.69,
+   "chapter": "02 HOW IT WORKS",
+   "said": "and AI tells you what's there, what's running low and what's in the wrong place.",
+   "type": "prop",
+   "screen": "[designed table] · AI tells you what's wrong",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: a shelf report fills row by row, one per spoken item.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 6,
+   "start": 13.69,
+   "end": 20.360000000000003,
+   "chapter": "03 THE PROOF",
+   "said": "One man pointed OpenAI's new GPT-6.3 Astra out of a taxi window, and it",
+   "type": "post",
+   "screen": "OpenAI's GPT-6.3 Astra · got bored in the taxi from the airport so i asked gpt-6.3 astra to give me the make, model and kelly blue book value of the cars i was ",
+   "assets": [
+    "media/v01/taxi.mp4",
+    "media/v01/avatar.jpg"
+   ],
+   "src": "x.com/gavinpurcell/status/2132273031494197470 · source: x.com/gavinpurcell",
+   "note": "The original post rebuilt, clip playing muted.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 7,
+   "start": 20.360000000000003,
+   "end": 24.12,
+   "chapter": "03 THE PROOF",
+   "said": "named every passing car and its price.",
+   "type": "media",
+   "screen": "Make, model, estimated price",
+   "assets": [
+    "media/v01/taxi.mp4"
+   ],
+   "src": "source: x.com/gavinpurcell",
+   "note": "Clip goes big so the price labels are readable.",
+   "caption": "Gavin Purcell's taxi clip",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 8,
+   "start": 24.12,
+   "end": 26.740000000000002,
+   "chapter": "03 THE PROOF",
+   "said": "A million and a half people watched.",
+   "type": "news",
+   "screen": "1.5 million views, and climbing · A Bored Taxi Passenger Let GPT-6.3 Astra Value Every Passing Car — The Demo Has Been Viewed 1.5 Million Times",
+   "assets": [
+    "media/v01/news_mcgoo.png"
+   ],
+   "src": "Mcgoo Magazine 16 Dec 2026",
+   "note": "Press headline card drops in on \"million\".",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 9,
+   "start": 26.740000000000002,
+   "end": 30.040000000000003,
+   "chapter": "04 IN YOUR STORE",
+   "said": "Now put that in a store, walk one aisle and",
+   "type": "proof",
+   "screen": "Now, a shelf · ShelfScout - AI Shelf Scanner",
+   "assets": [
+    "media/v01/shelfscout_app.png"
+   ],
+   "src": "apps.apple.com/us/app/shelfscout-ai-shelf-scanner/id6761638855 · source: apps.apple.com (ShelfScout listing) · ShelfScout on the App Store",
+   "note": "App screens inside the evidence card: \"53 products added\".",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 10,
+   "start": 30.040000000000003,
+   "end": 32.28,
+   "chapter": "04 IN YOUR STORE",
+   "said": "your stock sheet updates itself",
+   "type": "prop",
+   "screen": "[designed flow] · Walk one aisle · Sees the shelf · Counts each product · Updates itself",
+   "assets": [
+    "media/v01/p_shelf.jpg"
+   ],
+   "src": "Illustration · shelf photo from a Mixkit clip",
+   "note": "Designed: camera, AI, stock sheet connect in turn.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 32.28,
+   "end": 34.120000000000005,
+   "chapter": "05 WHAT IT UNLOCKS",
+   "said": "and it doesn't stop it counting.",
+   "type": "media",
+   "screen": "It doesn't stop at counting",
+   "assets": [
+    "media/v01/mk_5903.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip of staff restocking produce; underline on \"counting\".",
+   "caption": "Restocking the shelves",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 12,
+   "start": 34.120000000000005,
+   "end": 36.78,
+   "chapter": "05 WHAT IT UNLOCKS",
+   "said": "It could read the expiry dates on the back row.",
+   "type": "prop",
+   "screen": "[designed table] · Expiry dates, back row",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: a back-row date sheet flags what expires first.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 36.78,
+   "end": 39.26,
+   "chapter": "05 WHAT IT UNLOCKS",
+   "said": "It could check what's on the shelf against what",
+   "type": "prop",
+   "screen": "[designed table] · Shelf vs invoice",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: invoice count against shelf count, the gap turns red.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 39.26,
+   "end": 41.7,
+   "chapter": "05 WHAT IT UNLOCKS",
+   "said": "the supplier's invoice says arrived.",
+   "type": "media",
+   "screen": "One app already reads invoices",
+   "assets": [
+    "media/v01/shelfscout_note.png"
+   ],
+   "src": "source: apps.apple.com (ShelfScout listing)",
+   "note": "Real App Store update note, highlight on the invoice line.",
+   "caption": "ShelfScout's own update note",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 15,
+   "start": 41.7,
+   "end": 44.88,
+   "chapter": "05 WHAT IT UNLOCKS",
+   "said": "It could spot the gap before a customer does.",
+   "type": "prop",
+   "screen": "[designed notify] · Spot the gap first · Checking for gaps · Peppers: 3 left · A box is in the back",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: a restock alert lands on a lock screen.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 44.88,
+   "end": 49.78,
+   "chapter": "05 WHAT IT UNLOCKS",
+   "said": "No scanner, no barcodes, no new system,",
+   "type": "media",
+   "screen": "Nothing new to buy · No scanner · No barcodes · No new system",
+   "assets": [
+    "media/v01/mk_4915.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD close-up of an ordinary phone; three NO chips land.",
+   "caption": "An ordinary phone",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 17,
+   "start": 49.78,
+   "end": 51.9,
+   "chapter": "06 YOUR MOVE",
+   "said": "just the phone you already have and",
+   "type": "media",
+   "screen": "Just the phone you already have",
+   "assets": [
+    "media/v01/mk_49349.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip of a shopper using a phone in a store aisle.",
+   "caption": "A phone in a store aisle",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 18,
+   "start": 51.9,
+   "end": 54.4,
+   "chapter": "06 YOUR MOVE",
+   "said": "an AI that can finally see.",
+   "type": "headline",
+   "screen": "An AI that can finally see",
+   "assets": [
+    "media/v01/p_shelf.jpg"
+   ],
+   "src": "frame: Mixkit (free licence)",
+   "note": "Shelf frame under the punchline; underline on \"finally see\".",
+   "caption": "A shop shelf",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 19,
+   "start": 54.4,
+   "end": 56.04,
+   "chapter": "06 YOUR MOVE",
+   "said": "Want that in your shop?",
+   "type": "media",
+   "screen": "Want that in your shop?",
+   "assets": [
+    "media/v01/mk_5903.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "The question over a shop clip.",
+   "caption": "Restocking the shelves",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 20,
+   "start": 56.04,
+   "end": 60.52,
+   "chapter": "06 YOUR MOVE",
+   "said": "Comment the word stock, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Free audit for your shop",
+   "assets": [],
+   "src": "",
+   "note": "Call to action card with the comment keyword.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 21,
+   "start": 60.52,
+   "end": 64.08,
+   "chapter": "06 YOUR MOVE",
+   "said": "",
+   "type": "brand",
+   "screen": "",
+   "assets": [],
+   "src": "",
+   "note": "Ravion Lab end card.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

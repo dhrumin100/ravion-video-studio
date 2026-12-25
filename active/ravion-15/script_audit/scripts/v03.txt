@@ -1,0 +1,10 @@
+Your shop's camera records every hour you're open, but nobody watches a single minute of it.
+That used to make sense.
+Paying someone to watch footage costs more than the problems they'd find.
+But AI can now watch video, and hear sound together, and it got cheap.
+OpenAI says one video analysis job dropped from about $5 to 26 cents, so your CCTV could tell you the hour the queue got too long and people walked out.
+The shelf everyone stops at, but nobody buys from.
+The counter where staff stand waiting while customers wait somewhere else, and it's not just shops.
+The production line where one step keeps slowing everything down.
+The loading dock at the warehouse, a recording of your best salesperson, turned into training for everyone else.
+The footage you already paid a store could become the report you never had.

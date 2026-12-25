@@ -1,0 +1,318 @@
+{
+ "id": "v13",
+ "title": "Find the leak before you buy the tool",
+ "beats": [
+  {
+   "at": "Some companies",
+   "type": "headline",
+   "title": "Some companies get\nfar more out of AI.",
+   "tag": "01 THE PROBLEM",
+   "red": "far more",
+   "note": "Clean hook headline, red on \"far more\"."
+  },
+  {
+   "at": "but it's not",
+   "type": "post",
+   "title": "Not better tools",
+   "network": "X",
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "avatar": "media/v13/avatar.jpg",
+   "date": "15 Dec 2026",
+   "text": "What sets frontier firms apart from others? Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.…",
+   "views": "551K",
+   "likes": "4K",
+   "url": "https://x.com/OpenAI/status/2132901997800239446",
+   "media": "media/v13/openai-post.jpg",
+   "mediaKind": "image",
+   "credit": "@OpenAI on X",
+   "focus": {
+    "x": 0.04,
+    "y": 0.28,
+    "w": 0.91,
+    "h": 0.13,
+    "at": "tools"
+   },
+   "note": "Real post rebuilt; red box on the 7× \"browser or computer tools\" row: same tools, used differently."
+  },
+  {
+   "at": "OpenAI's own data",
+   "type": "news",
+   "tag": "02 THE PROOF",
+   "title": "It's reported",
+   "items": [
+    {
+     "outlet": "NBC News",
+     "date": "15 Dec 2026",
+     "headline": "A divide is growing in how businesses use AI, OpenAI finds",
+     "image": "media/v13/news-nbc.png",
+     "at": "OpenAI's"
+    },
+    {
+     "outlet": "Unite.AI",
+     "date": "15 Dec 2026",
+     "headline": "OpenAI Reports Enterprise AI Usage Gap Widening as Agent Use Grows",
+     "image": "media/v13/news-unite.png",
+     "at": "data shows"
+    }
+   ],
+   "credit": "nbcnews.com · unite.ai",
+   "note": "Two real headlines land as a fanned stack."
+  },
+  {
+   "at": "between May",
+   "type": "proof",
+   "kind": "article",
+   "source": "OpenAI",
+   "date": "15 Dec 2026",
+   "headline": "AI use is accelerating. So is the gap between companies.",
+   "quote": "the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.",
+   "url": "openai.com/index/enterprise-ai-in-2027/",
+   "items": [
+    {
+     "text": "Enterprise Signals data",
+     "at": "May"
+    },
+    {
+     "text": "May to November 2026",
+     "at": "November"
+    }
+   ],
+   "note": "Official report card with the exact 4.9× to 8.1× quote (openai.com blocks screenshots, so text only)."
+  },
+  {
+   "at": "the gap between",
+   "type": "stat",
+   "title": "The gap got wider",
+   "value": "8.1×",
+   "from": "4.9×",
+   "label": "AI output per user, top 10% vs typical",
+   "source": "OpenAI Enterprise Signals, May vs Nov 2026",
+   "media": "media/v13/unite-figures.png",
+   "mediaKind": "image",
+   "credit": "unite.ai, on OpenAI Enterprise Signals",
+   "focus": {
+    "x": 0,
+    "y": 0.55,
+    "w": 1,
+    "h": 0.43,
+    "at": "wider"
+   },
+   "note": "Big 4.9× struck, 8.1× counts up; published paragraph with the figures underneath."
+  },
+  {
+   "at": "Here's what most",
+   "type": "headline",
+   "title": "Here's what most\nbusinesses do.",
+   "tag": "03 IN YOUR BUSINESS",
+   "media": "media/v13/flipchart.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Bill Branson / public domain, Commons",
+   "note": "Chapter wipe; real planning flip chart."
+  },
+  {
+   "at": "A new AI",
+   "type": "rows",
+   "title": "The usual way",
+   "items": [
+    {
+     "text": "A new AI tool comes out",
+     "at": "new AI tool",
+     "tag": ""
+    },
+    {
+     "text": "Buy it",
+     "at": "buy it",
+     "tag": ""
+    },
+    {
+     "text": "Try it on emails for a week",
+     "at": "try it",
+     "tag": ""
+    },
+    {
+     "text": "It just sits there",
+     "at": "sits there",
+     "tag": ""
+    }
+   ],
+   "media": "media/v13/team.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Injeongwon / CC BY-SA 3.0 via Wikimedia Commons",
+   "note": "Rows stack over a real team huddle: buy, try, shelve."
+  },
+  {
+   "at": "nothing really changes",
+   "type": "headline",
+   "title": "Nothing really\nchanges.",
+   "red": "changes.",
+   "mark": {
+    "type": "underline",
+    "text": "changes.",
+    "at": "changes"
+   },
+   "note": "Punchline headline, hand underline."
+  },
+  {
+   "at": "The leaders flip",
+   "type": "headline",
+   "title": "The leaders write\ndown the work first.",
+   "tag": "04 WHAT LEADERS DO",
+   "mark": {
+    "type": "underline",
+    "text": "work first",
+    "at": "work first"
+   },
+   "media": "media/v13/whiteboard.jpg",
+   "mediaKind": "image",
+   "credit": "photo: F. Florin, A. Arcos / CC BY-SA 3.0, Commons",
+   "note": "Turn: team mapping work on a whiteboard, slow push-in."
+  },
+  {
+   "at": "Who does what",
+   "type": "cards",
+   "title": "Write down the work",
+   "items": [
+    {
+     "label": "PEOPLE",
+     "text": "Who does what",
+     "at": "Who"
+    },
+    {
+     "label": "ROUTINE",
+     "text": "Every day",
+     "at": "every day"
+    },
+    {
+     "label": "SOFTWARE",
+     "text": "In which software",
+     "at": "software"
+    },
+    {
+     "label": "TIME",
+     "text": "Where the hours go",
+     "at": "hours",
+     "hot": true
+    }
+   ],
+   "media": "media/v13/notebook.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Matt Ragland / free use, Wikimedia Commons",
+   "note": "Cards cue on who / day / software / hours over a real written work log."
+  },
+  {
+   "at": "Then the leaks",
+   "type": "headline",
+   "title": "Then the leaks\njump out.",
+   "red": "leaks",
+   "mark": {
+    "type": "circle",
+    "text": "leaks",
+    "at": "leaks"
+   },
+   "note": "Turn headline, red circle on \"leaks\"."
+  },
+  {
+   "at": "An accountant",
+   "type": "media",
+   "title": "Retyping\nsupplier bills",
+   "media": "media/v13/bills.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Arun8388 / CC0 via Wikimedia Commons",
+   "caption": "Leak 01 · paperwork",
+   "note": "Leak 1: timesheets, payroll binders and calculator, slow push-in."
+  },
+  {
+   "at": "A sales team",
+   "type": "media",
+   "title": "Follow-ups\nforgotten",
+   "media": "media/v13/followup.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Anton Pishchulin / CC BY-SA 4.0 via Wikimedia Commons",
+   "caption": "Leak 02 · sales",
+   "note": "Leak 2: a desk with phone, laptop and paper."
+  },
+  {
+   "at": "A manager building",
+   "type": "media",
+   "title": "Same report,\nevery Friday",
+   "media": "media/v13/report.jpg",
+   "mediaKind": "image",
+   "credit": "photo: European Commission / CC BY 4.0 via Wikimedia Commons",
+   "caption": "Leak 03 · reporting",
+   "focus": {
+    "x": 0.38,
+    "y": 0.29,
+    "w": 0.45,
+    "h": 0.38,
+    "at": "Friday"
+   },
+   "note": "Leak 3: red box on the spreadsheet on screen at \"Friday\"."
+  },
+  {
+   "at": "Supplier photos",
+   "type": "rows",
+   "title": "Where AI goes",
+   "items": [
+    {
+     "text": "Unsorted supplier photos",
+     "at": "Supplier",
+     "tag": "AI",
+     "tagAt": "organizes"
+    },
+    {
+     "text": "Retyping supplier bills",
+     "at": "organizes",
+     "tag": "AI",
+     "tagAt": "that's where"
+    },
+    {
+     "text": "Forgotten follow-ups",
+     "at": "that's where",
+     "tag": "AUTOMATE",
+     "tagAt": "AI goes"
+    },
+    {
+     "text": "Same report every Friday",
+     "at": "AI goes",
+     "tag": "AUTOMATE",
+     "tagAt": "goes"
+    }
+   ],
+   "note": "Supplier photos row first, then all leaks listed with AI / Automate stamps."
+  },
+  {
+   "at": "Not everywhere just",
+   "type": "headline",
+   "title": "Not everywhere.\nJust the leaks.",
+   "red": "Just the leaks.",
+   "mark": {
+    "type": "circle",
+    "text": "leaks",
+    "at": "leaks"
+   },
+   "note": "Punchline headline, red circle."
+  },
+  {
+   "at": "So find the",
+   "type": "headline",
+   "title": "Find the leak\nbefore you buy\nthe tool.",
+   "tag": "05 YOUR MOVE",
+   "red": "Find the leak",
+   "mark": {
+    "type": "underline",
+    "text": "before you buy",
+    "at": "before you buy"
+   },
+   "note": "Closing line headline."
+  },
+  {
+   "at": "Book a free",
+   "type": "cta",
+   "title": "Find the leak\nbefore you buy\nthe tool.",
+   "button": "Book a free audit",
+   "sub": "Ravion Lab will find yours.",
+   "note": "CTA button press."
+  }
+ ]
+}

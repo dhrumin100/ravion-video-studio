@@ -1,0 +1,32 @@
+{
+  "screen": {"img": "media/santa/c01.png", "rect": [0.17, 0.3, 0.66, 0.27]},
+  "cuts": [
+    {"t": 0,    "d": 3.4, "clip": "media/santa/s01.mp4", "in": 0},
+    {"t": 3.4,  "d": 2.7, "clip": "media/santa/s02.mp4", "in": 0, "duck": true},
+    {"t": 6.1,  "d": 2.6, "clip": "media/santa/s03.mp4", "in": 0.4},
+    {"t": 8.7,  "d": 4.4, "clip": "media/santa/s04.mp4", "in": 0, "duck": true},
+    {"t": 13.1, "d": 2.4, "screen": ["> sort these by country", "2,000,000,000", "letters \u00b7 196 countries \u2713"], "answerAt": 0.85},
+    {"t": 15.5, "d": 5.2, "clip": "media/santa/s05.mp4", "in": 0.3},
+    {"t": 20.7, "d": 2.6, "clip": "media/santa/s06.mp4", "in": 0, "duck": true},
+    {"t": 23.3, "d": 2.6, "screen": ["> where do I start?", "Kiribati.", "Midnight hits there first."], "answerAt": 0.75},
+    {"t": 25.9, "d": 3.8, "clip": "media/santa/s07.mp4", "in": 1.0},
+    {"t": 29.7, "d": 5.0, "clip": "media/santa/s08.mp4", "in": 0.3},
+    {"t": 34.7, "d": 4.0, "clip": "media/santa/s09.mp4", "in": 1.6, "duck": true},
+    {"t": 38.7, "d": 4.3, "end": true}
+  ],
+  "overlays": [
+    {"t": 0.2,  "d": 3.1, "kind": "hook", "label": "Dec 24 \u00b7 6:00 PM", "big": "2,000,000,000 letters"},
+    {"t": 16.0, "d": 4.6, "kind": "chips", "items": ["India 436M", "Brazil 52M", "Kenya 25M", "Japan 17M"]},
+    {"t": 30.0, "d": 4.6, "kind": "counter", "label": "Delivered", "to": 196, "after": "5:58 AM"}
+  ],
+  "music": [
+    {"src": "media/santa/chaos.wav", "from": 0, "to": 14.0, "vol": 0.5, "fade": 0.9},
+    {"src": "media/santa/magic.wav", "from": 13.1, "to": 43.0, "vol": 0.5, "fade": 0.9}
+  ],
+  "sfx": [
+    {"t": 13.15, "src": "sfx/click.wav", "vol": 0.35},
+    {"t": 13.95, "src": "sfx/ding_ai.wav", "vol": 0.5},
+    {"t": 23.35, "src": "sfx/click.wav", "vol": 0.35},
+    {"t": 24.05, "src": "sfx/ding_ai.wav", "vol": 0.5}
+  ]
+}

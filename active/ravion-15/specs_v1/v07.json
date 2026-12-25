@@ -1,0 +1,40 @@
+{
+ "id": "v07",
+ "title": "Supplier photos into one catalog",
+ "beats": [
+  {"at":"If you resell","type":"headline","tag":"01 THE PROBLEM","title":"Hundreds of\nsupplier photos","red":"supplier photos","sub":"Every day. On WhatsApp.","subAt":"a day"},
+  {"at":"but most","type":"headline","title":"Most just\nscroll past.","red":"scroll past.","mark":{"type":"underline","text":"scroll past","at":"scroll past"},"sub":"And disappear.","subAt":"disappear"},
+  {"at":"The new Kirti","type":"cards","title":"Lost in the feed","items":[
+   {"label":"NEW","text":"Kurti range","at":"Kirti"},
+   {"label":"RESTOCK","text":"Shoe sizes back","at":"shoe sizes"},
+   {"label":"PRICE","text":"Price change","at":"price change"},
+   {"label":"VOICE NOTE","text":"Buried in audio","at":"voice note","hot":true}]},
+  {"at":"Someone has to","type":"rows","title":"Someone has to\ndo this","items":[
+   {"text":"Go through every group","at":"go through"},
+   {"text":"Save the photos","at":"save the photos"},
+   {"text":"Type into a catalog","at":"type the details"}]},
+  {"at":"Or more likely","type":"headline","title":"Or more likely,\nnobody does.","red":"nobody does.","mark":{"type":"circle","text":"nobody","at":"nobody"}},
+  {"at":"AI can now","type":"proof","tag":"02 THE PROOF","title":"AI can read images","kind":"doc","source":"Google AI for Developers","date":"Read 22 Dec 2026","headline":"Image understanding","quote":"image captioning, classification, and visual question answering","url":"ai.google.dev/gemini-api/docs/image-understanding","media":"media/v07/gemini_docs.png","mediaKind":"image"},
+  {"at":"and pull out","type":"cards","title":"One photo,\none message","items":[
+   {"label":"PRODUCT","text":"Kurti set","at":"product"},
+   {"label":"PRICE","text":"₹450","at":"price"},
+   {"label":"SIZES","text":"M · L · XL","at":"sizes"},
+   {"label":"COLOURS","text":"Red, blue","at":"colors"}]},
+  {"at":"Then it adds","type":"headline","title":"One clean\ncatalog.","red":"catalog.","mark":{"type":"underline","text":"catalog","at":"catalog"},"sub":"Added automatically.","subAt":"clean catalog"},
+  {"at":"automatically","type":"proof","title":"WhatsApp has AI too","kind":"article","source":"Meta Newsroom","date":"14 May 2026","headline":"Introducing Business AI on WhatsApp for Small Businesses in India","quote":"recommend products, and drive sales — all within the WhatsApp Business app.","url":"about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/","media":"media/v07/meta_top.png","mediaKind":"image","items":[{"text":"It answers using your catalog","at":"go further"}]},
+  {"at":"It can remove","type":"cards","tag":"03 IN YOUR BUSINESS","title":"3 suppliers,\nsame item","items":[
+   {"label":"SUPPLIER A","text":"Blue kurti","at":"duplicates"},
+   {"label":"SUPPLIER B","text":"Blue kurti","at":"three"},
+   {"label":"SUPPLIER C","text":"Blue kurti","at":"suppliers"},
+   {"label":"YOUR CATALOG","text":"1 listing","at":"same item","hot":true}]},
+  {"at":"It can mark","type":"chat","title":"Sold out?\nMarked.","items":[
+   {"from":"Supplier","text":"Blue kurti is sold out.","at":"sold out"},
+   {"from":"AI","text":"Updated your catalog.","tag":"SOLD OUT","at":"supplier says so"}]},
+  {"at":"And it can post","type":"chat","title":"Posted to your\ncustomer group","items":[
+   {"from":"Your shop","text":"New arrival: kurti set, M L XL","at":"new arrivals"},
+   {"from":"Your shop","text":"Price: ₹599","tag":"NEW","at":"customers group"}]},
+  {"at":"with your prices","type":"stat","title":"Your prices,\nnot theirs","from":"₹450","value":"₹599","label":"Example: supplier price vs yours","source":"Illustration only"},
+  {"at":"You stop","type":"headline","tag":"04 YOUR MOVE","title":"Stop scrolling.\nStart selling.","red":"Start selling.","mark":{"type":"strike","text":"scrolling","at":"scrolling"}},
+  {"at":"What do your","type":"cta","title":"What do suppliers\nsend that nobody\norganizes?","button":"Comment it","sub":"We'll DM you a link."}
+ ]
+}

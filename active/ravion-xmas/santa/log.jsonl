@@ -1,0 +1,64 @@
+{"step": "sheet", "look": "B", "model": "gemini-3-pro-image", "seconds": 21.8, "file": "B_santa_sheet.png", "at": "2026-12-25T03:12:59"}
+{"step": "sheet", "look": "A", "model": "gemini-3-pro-image", "seconds": 21.8, "file": "A_santa_sheet.png", "at": "2026-12-25T03:12:59"}
+{"step": "mailroom", "look": "B", "model": "gemini-3-pro-image", "seconds": 26.1, "file": "B_mailroom.png", "at": "2026-12-25T03:13:26"}
+{"step": "mailroom", "look": "A", "model": "gemini-3-pro-image", "seconds": 26.8, "file": "A_mailroom.png", "at": "2026-12-25T03:13:26"}
+{"step": "key", "shot": "s04", "model": "gemini-3-pro-image", "seconds": 25.2, "at": "2026-12-25T03:17:00"}
+{"step": "key", "shot": "s03", "model": "gemini-3-pro-image", "seconds": 26.2, "at": "2026-12-25T03:17:01"}
+{"step": "key", "shot": "s05", "model": "gemini-3-pro-image", "seconds": 26.9, "at": "2026-12-25T03:17:02"}
+{"step": "key", "shot": "s06", "model": "gemini-3-pro-image", "seconds": 19.5, "at": "2026-12-25T03:17:02"}
+{"step": "key", "shot": "s03", "model": "gemini-3-pro-image", "seconds": 45.3, "at": "2026-12-25T03:18:21"}
+{"step": "key", "shot": "s02", "model": "gemini-3-pro-image", "seconds": 108.3, "at": "2026-12-25T03:19:24"}
+{"step": "key", "shot": "s05", "model": "gemini-3-pro-image", "seconds": 63.7, "at": "2026-12-25T03:20:28"}
+{"step": "music", "cue": "chaos", "model": "lyria-002", "seconds": 32.6, "takes": 1, "at": "2026-12-25T03:20:30"}
+{"step": "music", "cue": "magic", "model": "lyria-002", "seconds": 26.1, "takes": 1, "at": "2026-12-25T03:20:56"}
+{"step": "key", "shot": "s04", "model": "gemini-3-pro-image", "seconds": 183.6, "at": "2026-12-25T03:21:25"}
+{"step": "key", "shot": "s06", "model": "gemini-3-pro-image", "seconds": 106.6, "at": "2026-12-25T03:22:14"}
+{"step": "key", "shot": "s08", "model": "gemini-3-pro-image", "seconds": 57.0, "at": "2026-12-25T03:23:11"}
+{"step": "key", "shot": "s07", "model": "gemini-3-pro-image", "seconds": 181.2, "at": "2026-12-25T03:24:26"}
+{"step": "key", "shot": "s09", "model": "gemini-3-pro-image", "seconds": 186.0, "at": "2026-12-25T03:26:05"}
+{"step": "key", "shot": "s01", "model": "gemini-3-pro-image", "seconds": 27.1, "at": "2026-12-25T03:28:52"}
+{"step": "key", "shot": "s02", "model": "gemini-3-pro-image", "seconds": 42.4, "at": "2026-12-25T03:29:35"}
+{"step": "clip", "shot": "s06", "model": "veo-3.1-generate-001", "seconds": 96.2, "video_seconds": 4, "takes": 2, "at": "2026-12-25T03:29:55"}
+{"step": "key", "shot": "s04", "model": "gemini-3-pro-image", "seconds": 30.9, "at": "2026-12-25T03:30:06"}
+{"step": "clip", "shot": "s03", "model": "veo-3.1-generate-001", "seconds": 112.3, "video_seconds": 4, "takes": 2, "at": "2026-12-25T03:30:11"}
+{"step": "key", "shot": "s05", "model": "gemini-3-pro-image", "seconds": 26.3, "at": "2026-12-25T03:30:32"}
+{"step": "clip", "shot": "s08", "model": "veo-3.1-generate-001", "seconds": 136.8, "video_seconds": 8, "takes": 2, "at": "2026-12-25T03:30:36"}
+{"step": "key", "shot": "s07", "model": "gemini-3-pro-image", "seconds": 36.2, "at": "2026-12-25T03:31:08"}
+{"step": "key", "shot": "c01", "model": "gemini-3-pro-image", "seconds": 23.9, "at": "2026-12-25T03:31:32"}
+{"step": "fix", "shot": "s09", "model": "gemini-3-pro-image", "seconds": 35.3, "at": "2026-12-25T03:32:08"}
+{"step": "clip", "shot": "s01", "model": "veo-3.1-generate-001", "seconds": 108.9, "video_seconds": 4, "takes": 2, "at": "2026-12-25T03:34:28"}
+{"step": "clip", "shot": "s02", "model": "veo-3.1-generate-001", "seconds": 110.3, "video_seconds": 6, "takes": 2, "at": "2026-12-25T03:34:30"}
+{"step": "clip", "shot": "s04", "model": "veo-3.1-generate-001", "seconds": 116.0, "video_seconds": 6, "takes": 2, "at": "2026-12-25T03:34:36"}
+{"step": "clip", "shot": "s07", "model": "veo-3.1-generate-001", "seconds": 110.9, "video_seconds": 6, "takes": 2, "at": "2026-12-25T03:36:21"}
+{"step": "clip", "shot": "s09", "model": "veo-3.1-generate-001", "seconds": 108.9, "video_seconds": 6, "takes": 2, "at": "2026-12-25T03:36:24"}
+{"step": "clip", "shot": "s05", "model": "veo-3.1-generate-001", "seconds": 127.8, "video_seconds": 8, "takes": 2, "at": "2026-12-25T03:36:36"}
+{"step": "clip", "shot": "s09", "model": "veo-3.1-generate-001", "seconds": 112.6, "video_seconds": 6, "takes": 3, "at": "2026-12-25T03:39:58"}
+{"step": "clip", "shot": "s05", "model": "veo-3.1-generate-001", "seconds": 128.6, "video_seconds": 8, "takes": 2, "at": "2026-12-25T03:40:14"}
+{"step": "clip", "shot": "s05", "model": "veo-3.1-generate-001", "seconds": 140.9, "video_seconds": 8, "takes": 3, "at": "2026-12-25T03:43:45"}
+{"step": "v2 room", "model": "gemini-3-pro-image", "seconds": 41.1, "file": "room_t1.png", "at": "2026-12-25T09:23:55"}
+{"step": "v2 room", "model": "gemini-3-pro-image", "seconds": 37.3, "file": "room_t2.png", "at": "2026-12-25T09:24:32"}
+{"step": "v2 key", "shot": "a05", "model": "gemini-3-pro-image", "seconds": 41.7, "at": "2026-12-25T09:25:33"}
+{"step": "v2 key", "shot": "a02", "model": "gemini-3-pro-image", "seconds": 61.7, "at": "2026-12-25T09:25:53"}
+{"step": "v2 music", "cue": "agent", "model": "lyria-002", "seconds": 60.9, "at": "2026-12-25T09:25:56"}
+{"step": "v2 key", "shot": "a01", "model": "gemini-3-pro-image", "seconds": 65.5, "at": "2026-12-25T09:25:57"}
+{"step": "v2 key", "shot": "a03", "model": "gemini-3-pro-image", "seconds": 39.5, "at": "2026-12-25T09:26:12"}
+{"step": "v2 key", "shot": "a04", "model": "gemini-3-pro-image", "seconds": 44.4, "at": "2026-12-25T09:26:37"}
+{"step": "v2 music", "cue": "agent", "model": "lyria-002", "seconds": 45.7, "at": "2026-12-25T09:26:42"}
+{"step": "v2 key", "shot": "a09", "model": "gemini-3-pro-image", "seconds": 43.4, "at": "2026-12-25T09:26:56"}
+{"step": "v2 key", "shot": "a07", "model": "gemini-3-pro-image", "seconds": 61.7, "at": "2026-12-25T09:26:58"}
+{"step": "v2 key", "shot": "c02", "model": "gemini-3-pro-image", "seconds": 38.6, "at": "2026-12-25T09:27:16"}
+{"step": "v2 music", "cue": "finale", "model": "lyria-002", "seconds": 42.4, "at": "2026-12-25T09:27:24"}
+{"step": "v2 music", "cue": "finale", "model": "lyria-002", "seconds": 32.9, "at": "2026-12-25T09:27:57"}
+{"step": "v2 key", "shot": "a06", "model": "gemini-3-pro-image", "seconds": 49.2, "at": "2026-12-25T09:28:05"}
+{"step": "v2 key", "shot": "a02", "model": "gemini-3-pro-image", "seconds": 37.6, "at": "2026-12-25T09:30:01"}
+{"step": "v2 key", "shot": "a03", "model": "gemini-3-pro-image", "seconds": 50.0, "at": "2026-12-25T09:30:13"}
+{"step": "v2 key", "shot": "a03", "model": "gemini-3-pro-image", "seconds": 65.1, "at": "2026-12-25T09:31:53"}
+{"step": "v2 key", "shot": "a03", "model": "gemini-3-pro-image", "seconds": 83.4, "at": "2026-12-25T09:33:35"}
+{"step": "v2 clip", "shot": "a04", "model": "veo-3.1-generate-001", "seconds": 214.9, "video_seconds": 8, "takes": 2, "at": "2026-12-25T09:33:55"}
+{"step": "v2 clip", "shot": "a06", "model": "veo-3.1-generate-001", "seconds": 278.9, "video_seconds": 6, "takes": 2, "at": "2026-12-25T09:34:59"}
+{"step": "v2 clip", "shot": "a05", "model": "veo-3.1-generate-001", "seconds": 294.9, "video_seconds": 8, "takes": 2, "at": "2026-12-25T09:35:15"}
+{"step": "v2 clip", "shot": "a02", "model": "veo-3.1-generate-001", "seconds": 124.7, "video_seconds": 6, "takes": 2, "at": "2026-12-25T09:35:51"}
+{"step": "v2 clip", "shot": "a03", "model": "veo-3.1-generate-001", "seconds": 136.3, "video_seconds": 6, "takes": 2, "at": "2026-12-25T09:36:02"}
+{"step": "v2 clip", "shot": "a01", "model": "veo-3.1-generate-001", "seconds": 135.5, "video_seconds": 4, "takes": 2, "at": "2026-12-25T09:36:10"}
+{"step": "v2 clip", "shot": "a07", "model": "veo-3.1-generate-001", "seconds": 107.1, "video_seconds": 4, "takes": 2, "at": "2026-12-25T09:36:46"}
+{"step": "v2 clip", "shot": "a09", "model": "veo-3.1-generate-001", "seconds": 132.8, "video_seconds": 6, "takes": 2, "at": "2026-12-25T09:37:28"}

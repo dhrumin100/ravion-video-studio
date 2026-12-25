@@ -1,0 +1,10 @@
+Someone in your shop still counts stock by hand, but the phone in their pocket can now do it while they walk.
+Here's what that looks like.
+You point the camera at a shelf and AI tells you what's there, what's running low and what's in the wrong place.
+One man pointed AI out of a taxi window and it named every passing car and its price live.
+A million and a half people watched.
+Now put that in a store, walk one aisle and your stock sheet updates itself and it doesn't stop it counting.
+It could read the expiry dates on the back row.
+It could check what's on the shelf against what the supplier's invoice says arrived.
+It could spot the gap before a customer does.
+No scanner, no barcodes, no new system, just the phone you already have and an AI that can finally see.

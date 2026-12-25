@@ -1,0 +1,314 @@
+{
+ "id": "v09",
+ "title": "Hear the calls you already made",
+ "total": 64.96000000000001,
+ "pct": 95,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 1.2000000000000002,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your sales calls already",
+   "type": "media",
+   "screen": "Your sales calls hold the answer.",
+   "assets": [
+    "media/v09/mk_4658.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Two agents on headsets taking calls.",
+   "caption": "Every sales call",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 1.2000000000000002,
+   "end": 3.3000000000000003,
+   "chapter": "01 THE PROBLEM",
+   "said": "hold the answer.",
+   "type": "prop",
+   "screen": "[designed wave] · It's in the call. · “We need it before spring.” · “The price feels high.” · “They offered free setup.”",
+   "assets": [],
+   "src": "Illustration · Sales call · example",
+   "note": "A call plays; what the customer says lands as transcript lines.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 3,
+   "start": 3.3000000000000003,
+   "end": 6.9399999999999995,
+   "chapter": "01 THE PROBLEM",
+   "said": "Then the call ends, and it's gone.",
+   "type": "media",
+   "screen": "[full frame] · Then the call ends. And it's gone.",
+   "assets": [
+    "media/v09/mk_39815.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame: earbud call ends, she moves on.",
+   "caption": "Call over",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 4,
+   "start": 6.9399999999999995,
+   "end": 9.6,
+   "chapter": "02 THE PROOF",
+   "said": "AI can now turn every call into text and",
+   "type": "media",
+   "screen": "Every call, as text",
+   "assets": [
+    "media/v09/cohere_transcribe.mp4"
+   ],
+   "src": "x.com/cohere (official)",
+   "note": "Official demo: waveform turns into a typed transcript",
+   "caption": "Cohere's demo: audio to text",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 5,
+   "start": 9.6,
+   "end": 12.299999999999999,
+   "chapter": "02 THE PROOF",
+   "said": "some of the best tools for this are free.",
+   "type": "post",
+   "screen": "Introducing Transcribe 2.0. The world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size. Released ",
+   "assets": [
+    "media/v09/cohere_transcribe.mp4",
+    "media/v09/avatar_cohere.png"
+   ],
+   "src": "https://x.com/cohere/status/2129946885452615697 · x.com/cohere (official)",
+   "note": "The original launch post; \"best\" is Cohere's own claim, shown as their post",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 6,
+   "start": 12.299999999999999,
+   "end": 14.08,
+   "chapter": "02 THE PROOF",
+   "said": "Cohere's new open source model",
+   "type": "news",
+   "screen": "It's reported · Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model · Cohere releases Transcribe 2 and Transcribe 2 Nano as open-weight ASR ",
+   "assets": [
+    "media/v09/news_voiceaispace.png"
+   ],
+   "src": "voiceaispace.com, marktechpost.com · MarkTechPost 9 Dec 2026 · Voice AI Space 7 Dec 2026",
+   "note": "Two real headlines fan in as the model is named",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 7,
+   "start": 14.08,
+   "end": 16.080000000000002,
+   "chapter": "02 THE PROOF",
+   "said": "can even run on your own server,",
+   "type": "proof",
+   "screen": "Runs on your server · Introducing Transcribe 2: the new frontier for open-weight speech recognition · Run it in your own cloud",
+   "assets": [
+    "media/v09/blog_crop.png"
+   ],
+   "src": "cohere.com/blog/transcribe-2 · cohere.com/blog/transcribe-2 · Cohere",
+   "note": "Cohere blog; red box on \"open-weight\"",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 8,
+   "start": 16.080000000000002,
+   "end": 20.01,
+   "chapter": "02 THE PROOF",
+   "said": "so your recordings never leave your business.",
+   "type": "proof",
+   "screen": "Your audio stays yours · cohere-transcribe-2.0 model card · Self-hosted: audio stays yours · Free weights, Apache 2.0",
+   "assets": [
+    "media/v09/hf_crop.png"
+   ],
+   "src": "huggingface.co/CohereLabs/cohere-transcribe-2.0 · huggingface.co/CohereLabs · Hugging Face: CohereLabs",
+   "note": "Model card; red box on the Apache 2.0 licence",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 9,
+   "start": 20.01,
+   "end": 25.110000000000003,
+   "chapter": "02 THE PROOF",
+   "said": "Just tell callers they're being recorded. In many places, you have to.",
+   "type": "prop",
+   "screen": "[designed wave] · Tell callers it's recorded. · “This call is recorded.” · Required in many places",
+   "assets": [],
+   "src": "Illustration · Incoming call · example",
+   "note": "Designed: a call opens with the recording notice; a red marker on 'in many places'.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 10,
+   "start": 25.110000000000003,
+   "end": 28.290000000000003,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "Once your calls are text, AI can do the listening.",
+   "type": "prop",
+   "screen": "[designed flow] · Then AI does the listening. · Sales call audio · Full transcript · Reads every line",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Call, text, AI: three steps light up.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 28.290000000000003,
+   "end": 32.050000000000004,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "It can find the objection that comes up in half your calls.",
+   "type": "prop",
+   "screen": "[designed table] · Find the objection",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Themes counted across calls; price reaches half.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 12,
+   "start": 32.050000000000004,
+   "end": 35.79,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "It can catch the discount a rep promised and forgot to log.",
+   "type": "prop",
+   "screen": "[designed screen] · Catch the promise · Jordan Lee · 10% off this month · Sales rep, on the call · Send the offer by Friday",
+   "assets": [],
+   "src": "Illustration",
+   "note": "CRM window: the spoken discount is filled in, then logged.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 35.79,
+   "end": 40.57,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "It can flag the deal that went quiet right after a price question,",
+   "type": "prop",
+   "screen": "[designed notify] · Flag the quiet deal · Customer asked about price · No reply since the price question · Follow up with pricing today",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Alert: a deal went silent right after the price question.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 40.57,
+   "end": 43.13,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "and it can help your team improve.",
+   "type": "media",
+   "screen": "And your team gets better.",
+   "assets": [
+    "media/v09/mk_4809.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Team reviewing around a table.",
+   "caption": "Coaching from real calls",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 15,
+   "start": 43.13,
+   "end": 47.51,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "It can turn your best salesperson's calls into training for everyone else.",
+   "type": "prop",
+   "screen": "[designed flow] · Best calls become training · Your best rep's calls · Pulls the moments · For everyone else",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Best calls, pulled moments, training for the team.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 47.51,
+   "end": 51.65,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "It can show which opening lines lead to longer conversations.",
+   "type": "prop",
+   "screen": "[designed table] · Which openings work?",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Openings compared by conversation length; example values.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 51.65,
+   "end": 54.11,
+   "chapter": "05 YOUR MOVE",
+   "said": "Your calling team doesn't need more calls.",
+   "type": "media",
+   "screen": "Your team doesn't need more calls.",
+   "assets": [
+    "media/v09/mk_23064.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "A calling team at work; \"more calls\" struck out.",
+   "caption": "The calls you already made",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 18,
+   "start": 54.11,
+   "end": 57.11,
+   "chapter": "05 YOUR MOVE",
+   "said": "It needs to hear the ones it's already made.",
+   "type": "media",
+   "screen": "Hear the ones already made.",
+   "assets": [
+    "media/v09/mk_21401.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Agent with a headset.",
+   "caption": "The calls you already have",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 19,
+   "start": 57.11,
+   "end": 64.96000000000001,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word calls, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Hear what your calls already say.",
+   "assets": [],
+   "src": "",
+   "note": "Closing card with the keyword button.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

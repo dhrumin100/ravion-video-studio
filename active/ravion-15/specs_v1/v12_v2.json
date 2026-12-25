@@ -1,0 +1,306 @@
+{
+ "id": "v12",
+ "title": "Edit one price, keep the design",
+ "beats": [
+  {
+   "at": "Every time your",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Price changes.",
+   "red": "changes.",
+   "mark": {
+    "type": "underline",
+    "text": "changes.",
+    "at": "changes"
+   },
+   "note": "Clean hook; underline on \"changes\""
+  },
+  {
+   "at": "your menu poster",
+   "type": "media",
+   "title": "Your menu needs\na designer again",
+   "red": "designer",
+   "media": "media/v12/cafe_menu.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Peter Miranda / CC0 via Wikimedia Commons",
+   "caption": "A real cafe menu board",
+   "note": "Real menu board, slow push-in"
+  },
+  {
+   "at": "but AI can",
+   "type": "headline",
+   "title": "Edit the part.\nLeave the rest.",
+   "red": "Leave the rest.",
+   "mark": {
+    "type": "circle",
+    "text": "the part.",
+    "at": "parts"
+   },
+   "sub": "Change only what you need.",
+   "subAt": "leave",
+   "note": "Clean turn; circle on \"the part\""
+  },
+  {
+   "at": "Google's new image",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "Google DeepMind",
+   "handle": "@GoogleDeepMind",
+   "avatar": "media/v12/gdm_avatar.jpg",
+   "date": "8 Dec 2026",
+   "text": "Nano Banana 3 is here. 🍌\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.",
+   "views": "7.9M",
+   "likes": "39K",
+   "media": "media/v12/nb3_layers.mp4",
+   "mediaKind": "video",
+   "credit": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+   "note": "The real launch post; its video pulls a picture apart into layers"
+  },
+  {
+   "at": "The background each",
+   "type": "news",
+   "title": "Split into layers",
+   "items": [
+    {
+     "outlet": "TechSpot",
+     "date": "Dec 2026",
+     "headline": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers",
+     "at": "background"
+    },
+    {
+     "outlet": "PetaPixel",
+     "date": "9 Dec 2026",
+     "headline": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
+     "at": "each object"
+    },
+    {
+     "outlet": "TweakTown",
+     "date": "9 Dec 2026",
+     "headline": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
+     "at": "even the text"
+    }
+   ],
+   "credit": "headlines: techspot.com, petapixel.com, tweaktown.com",
+   "note": "Headline lands on each of background, object, text"
+  },
+  {
+   "at": "So you can",
+   "type": "compare",
+   "title": "Change one price.\nKeep the design.",
+   "left": {
+    "label": "BEFORE",
+    "items": [
+     "Flat white  $4.50",
+     "Latte  $5.00",
+     "Muffin  $3.50"
+    ]
+   },
+   "right": {
+    "label": "AFTER",
+    "items": [
+     "Flat white  $4.80",
+     "Latte  $5.00",
+     "Muffin  $3.50"
+    ]
+   },
+   "leftAt": "change one price",
+   "rightAt": "cafe menu",
+   "red": "Keep the design.",
+   "note": "Illustrative menu: only the flat white price changes",
+   "tag": "03 IN YOUR BUSINESS"
+  },
+  {
+   "at": "without rebuilding",
+   "type": "proof",
+   "title": "Edit one thing",
+   "kind": "article",
+   "source": "Google",
+   "date": "8 Dec 2026",
+   "headline": "Nano Banana 3 brings precise creative control to your images",
+   "quote": "Pick out any object in an image and edit it while the rest of the scene stays intact.",
+   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "media": "media/v12/google_blog.png",
+   "mediaKind": "image",
+   "credit": "blog.google",
+   "focus": {
+    "x": 0.31,
+    "y": 0.625,
+    "w": 0.48,
+    "h": 0.1,
+    "at": "whole design"
+   },
+   "note": "Google's blog; red box on the edit-one-object sentence"
+  },
+  {
+   "at": "You can cut",
+   "type": "media",
+   "title": "Cut out your\nproduct",
+   "red": "product",
+   "media": "media/v12/product_white.jpg",
+   "mediaKind": "image",
+   "credit": "photo: StockSnap / CC0",
+   "caption": "A product on a clean background",
+   "note": "Product on white, push-in"
+  },
+  {
+   "at": "ready for your",
+   "type": "media",
+   "title": "Ready for your\nonline store",
+   "media": "media/v12/nb3_objects.mp4",
+   "mediaKind": "video",
+   "credit": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "caption": "Google demo: pick up and change one object",
+   "note": "Demo isolates single objects"
+  },
+  {
+   "at": "You can match",
+   "type": "media",
+   "title": "Match your\nbrand colours",
+   "red": "brand colours",
+   "media": "media/v12/nb3_recolor.mp4",
+   "mediaKind": "video",
+   "credit": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "caption": "Google demo: change colour by hex code",
+   "note": "Demo recolours a sleeve with a hex code"
+  },
+  {
+   "at": "And from one",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "One product photo.\nEvery version.",
+   "red": "Every version.",
+   "mark": {
+    "type": "underline",
+    "text": "Every version.",
+    "at": "every version"
+   },
+   "media": "media/v12/dropper.jpg",
+   "mediaKind": "image",
+   "credit": "photo: StockSnap / CC0",
+   "caption": "Start: one product photo",
+   "note": "The single source photo under the headline"
+  },
+  {
+   "at": "a square for",
+   "type": "cards",
+   "title": "Every size\nyou need",
+   "items": [
+    {
+     "label": "INSTAGRAM",
+     "text": "Square",
+     "at": "square"
+    },
+    {
+     "label": "WEBSITE",
+     "text": "Banner",
+     "at": "banner"
+    },
+    {
+     "label": "AMAZON",
+     "text": "White background",
+     "at": "white background",
+     "hot": true
+    }
+   ],
+   "media": "media/v12/flatlay_ig.jpg",
+   "mediaKind": "image",
+   "credit": "photo: StockSnap / CC0",
+   "caption": "A product flat lay, the Instagram kind",
+   "note": "Sizes arrive one by one over a flat lay"
+  },
+  {
+   "at": "It's not perfect",
+   "type": "headline",
+   "tag": "05 THE CATCH",
+   "title": "It's not perfect yet.",
+   "red": "not perfect",
+   "mark": {
+    "type": "circle",
+    "text": "not perfect",
+    "at": "perfect"
+   },
+   "note": "Clean turn; circle on \"not perfect\""
+  },
+  {
+   "at": "Testers found it",
+   "type": "proof",
+   "title": "What a tester found",
+   "kind": "article",
+   "source": "Andrew Dyuzhov, Overchat",
+   "date": "9 Dec 2026",
+   "headline": "Nano Banana 3 Layers: Split, Transparent PNG and SVG, Tested",
+   "quote": "the layers were clean ... but shadows and reflections were lost.",
+   "url": "overchat.ai/ai-hub/nano-banana-3-layers",
+   "media": "media/v12/overchat.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Shadows",
+     "at": "shadows"
+    },
+    {
+     "text": "Reflections",
+     "at": "reflections"
+    }
+   ],
+   "credit": "overchat.ai/ai-hub/nano-banana-3-layers",
+   "focus": {
+    "x": 0.19,
+    "y": 0.4,
+    "w": 0.47,
+    "h": 0.07,
+    "at": "shadows"
+   },
+   "note": "Red box on \"shadows and reflections were lost\""
+  },
+  {
+   "at": "So a person",
+   "type": "headline",
+   "title": "A person still\nchecks the final.",
+   "red": "person",
+   "mark": {
+    "type": "underline",
+    "text": "checks the final.",
+    "at": "checks"
+   },
+   "note": "Clean punchline"
+  },
+  {
+   "at": "But the designer's",
+   "type": "compare",
+   "tag": "06 YOUR MOVE",
+   "title": "One small change",
+   "left": {
+    "label": "BEFORE",
+    "items": [
+     "An afternoon",
+     "Rebuild the file"
+    ]
+   },
+   "right": {
+    "label": "WITH AI",
+    "items": [
+     "About five minutes",
+     "Edit, then check"
+    ]
+   },
+   "leftAt": "afternoon",
+   "rightAt": "five minute",
+   "media": "media/v12/text_edit.mp4",
+   "mediaKind": "video",
+   "credit": "video: Google, blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "caption": "Google demo: live text editing",
+   "note": "Before and after, with the live edit playing"
+  },
+  {
+   "at": "What design do",
+   "type": "cta",
+   "title": "What design do you\nkeep paying to\nchange?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card"
+  }
+ ]
+}

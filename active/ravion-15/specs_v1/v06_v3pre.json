@@ -1,0 +1,446 @@
+{
+ "id": "v06",
+ "title": "AI sorts your inbox",
+ "beats": [
+  {
+   "at": "Every message",
+   "type": "prop",
+   "prop": "inbox",
+   "tag": "01 THE PROBLEM",
+   "title": "Every message\nneeds sorting",
+   "red": "sorting",
+   "mark": {
+    "type": "underline",
+    "text": "sorting",
+    "at": "decide"
+   },
+   "chat": "Business inbox",
+   "items": [
+    {
+     "name": "Support email",
+     "last": "I'd like a refund",
+     "unread": 38,
+     "time": "9:02",
+     "at": "Every"
+    },
+    {
+     "name": "Website form",
+     "last": "Can you send a price?",
+     "unread": 17,
+     "time": "9:04",
+     "at": "message"
+    },
+    {
+     "name": "Live chat",
+     "last": "Where is my order?",
+     "unread": 24,
+     "time": "9:07",
+     "at": "business"
+    },
+    {
+     "name": "Social DMs",
+     "last": "You won a prize!!!",
+     "unread": 41,
+     "time": "9:11",
+     "at": "read"
+    }
+   ],
+   "totalSub": "waiting for a person",
+   "credit": "Illustration · example messages",
+   "note": "Designed: unread counts climb across four channels."
+  },
+  {
+   "at": "but AI can",
+   "type": "news",
+   "title": "This is shipping",
+   "items": [
+    {
+     "outlet": "Zendesk Help",
+     "date": "3 Jun 2026",
+     "headline": "Announcing Copilot intelligent triage for Professional plans and above",
+     "image": "media/v06/zendesk_announce.png",
+     "at": "AI"
+    }
+   ],
+   "credit": "source: Zendesk Help (support.zendesk.com)",
+   "note": "real announcement headline lands as the line starts"
+  },
+  {
+   "at": "before anyone",
+   "type": "media",
+   "title": "Sorted before\nanyone opens it",
+   "media": "media/v06/zd_demo_ticket_zoom.mp4",
+   "mediaKind": "video",
+   "credit": "source: Zendesk, youtube.com/watch?v=8dXC0NuiDs8",
+   "note": "Official Zendesk demo, zoomed to the ticket: topic and sentiment.",
+   "focus": {
+    "x": 0.03,
+    "y": 0.11,
+    "w": 0.5,
+    "h": 0.075,
+    "at": "anyone"
+   }
+  },
+  {
+   "at": "A refund request",
+   "type": "prop",
+   "prop": "table",
+   "tag": "02 THE SORTING",
+   "title": "Sorted on\narrival",
+   "red": "arrival",
+   "sheet": "Incoming",
+   "sheetSub": "Sorted by AI",
+   "cols": [
+    {
+     "name": "Message",
+     "w": 2
+    },
+    {
+     "name": "Goes to",
+     "chip": true,
+     "w": 1.1
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Newsletter",
+      "Archive"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "Refund request",
+      "Accounts"
+     ],
+     "at": "refund"
+    },
+    {
+     "cells": [
+      "New lead",
+      "Sales"
+     ],
+     "at": "new lead"
+    }
+   ],
+   "credit": "Illustration · example messages",
+   "note": "Designed: each message gets a destination chip as it is named."
+  },
+  {
+   "at": "an angry customer",
+   "type": "prop",
+   "prop": "notify",
+   "title": "A manager sees\nit first",
+   "red": "first",
+   "time": "9:14",
+   "items": [
+    {
+     "app": "Inbox",
+     "title": "Refund request",
+     "text": "Sent to Accounts",
+     "when": "2m",
+     "pre": true
+    },
+    {
+     "app": "Inbox",
+     "title": "New lead",
+     "text": "Sent to Sales",
+     "when": "1m",
+     "pre": true
+    },
+    {
+     "app": "Inbox · urgent",
+     "title": "Angry customer",
+     "text": "\"This is the third time.\"",
+     "hot": true,
+     "at": "angry"
+    }
+   ],
+   "side": [
+    {
+     "label": "Priority",
+     "text": "Top of the pile",
+     "at": "top"
+    },
+    {
+     "label": "Alert",
+     "text": "Manager first",
+     "at": "manager",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · example messages",
+   "note": "Designed: the urgent alert lands on the manager's lock screen."
+  },
+  {
+   "at": "Right now a",
+   "type": "media",
+   "fill": true,
+   "title": "Today, a person\nreads them all",
+   "red": "them all",
+   "media": "media/v06/mk_1781.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Hands working through messages."
+  },
+  {
+   "at": "the urgent stuff",
+   "type": "prop",
+   "prop": "table",
+   "title": "Urgent waits\nbehind spam",
+   "red": "spam",
+   "sheet": "One queue",
+   "sheetSub": "Oldest first",
+   "cols": [
+    {
+     "name": "Message",
+     "w": 2.2
+    },
+    {
+     "name": "Type",
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Weekly newsletter",
+      "News"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "You won a prize!!!",
+      "Spam"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "Order never arrived",
+      "Urgent"
+     ],
+     "at": "urgent",
+     "hot": true,
+     "flipAfter": 0
+    }
+   ],
+   "credit": "Illustration · example messages",
+   "note": "Designed: the urgent one sits last in line."
+  },
+  {
+   "at": "Now you're probably",
+   "type": "media",
+   "fill": true,
+   "tag": "03 THE CHECK",
+   "title": "What if it gets\none wrong?",
+   "red": "wrong",
+   "mark": {
+    "type": "circle",
+    "text": "wrong",
+    "at": "wrong"
+   },
+   "media": "media/v06/mk_46680.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "A team checking documents under the question."
+  },
+  {
+   "at": "It tells you",
+   "type": "proof",
+   "title": "It says how sure\nit is",
+   "kind": "doc",
+   "source": "Zendesk Help",
+   "date": "3 Dec 2026",
+   "headline": "Viewing intelligent triage classifications in tickets",
+   "quote": "Confidence is either High, Medium, or Low.",
+   "url": "support.zendesk.com/hc/en-us/articles/4685355428250",
+   "media": "media/v06/confidence_fields.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Topic, language, sentiment",
+     "at": "how sure"
+    }
+   ],
+   "credit": "source: Zendesk Help (support.zendesk.com)",
+   "focus": {
+    "x": 0.22,
+    "y": 0.34,
+    "w": 0.76,
+    "h": 0.1,
+    "at": "sure",
+    "style": "box"
+   },
+   "note": "real ticket fields, red box on Intent confidence: Medium"
+  },
+  {
+   "at": "If it's sure",
+   "type": "prop",
+   "prop": "table",
+   "title": "Sure: it moves.\nUnsure: you check.",
+   "red": "you check.",
+   "sheet": "Routing rule",
+   "sheetSub": "You set the bar",
+   "cols": [
+    {
+     "name": "Message",
+     "w": 1.5
+    },
+    {
+     "name": "AI is",
+     "chip": true
+    },
+    {
+     "name": "Next",
+     "chip": true,
+     "w": 1.4
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Refund",
+      "Sure",
+      "Auto-moved"
+     ],
+     "at": "sure"
+    },
+    {
+     "cells": [
+      "Unclear note",
+      "Not sure",
+      "Person checks"
+     ],
+     "at": "not",
+     "hot": true,
+     "flipAfter": 0
+    }
+   ],
+   "credit": "Illustration · example messages",
+   "note": "Designed: two paths as two rows."
+  },
+  {
+   "at": "and sorting is",
+   "type": "prop",
+   "prop": "flow",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "Sorting is just\nthe start",
+   "red": "the start",
+   "items": [
+    {
+     "label": "NOW",
+     "text": "Sort",
+     "at": "sorting"
+    },
+    {
+     "label": "NEXT",
+     "text": "Draft the reply",
+     "at": "just"
+    },
+    {
+     "label": "THEN",
+     "text": "Update the CRM",
+     "at": "start"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: three steps draw in."
+  },
+  {
+   "at": "It can draft",
+   "type": "media",
+   "title": "Replies drafted,\nyou approve",
+   "red": "you approve",
+   "media": "media/v06/auto_assist_zoom.png",
+   "mediaKind": "image",
+   "credit": "source: Zendesk Help (support.zendesk.com)",
+   "note": "Real Zendesk auto assist drafted reply with Edit / Approve, zoomed."
+  },
+  {
+   "at": "It can add",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Leads land\nin your CRM",
+   "red": "CRM",
+   "app": "Your CRM",
+   "badge": "Filled by AI",
+   "items": [
+    {
+     "label": "Name",
+     "text": "Sam Rivera",
+     "at": "new lead"
+    },
+    {
+     "label": "Company",
+     "text": "Harbor Studio",
+     "at": "CRM"
+    },
+    {
+     "label": "Need",
+     "text": "Quote for 20 units",
+     "at": "details"
+    },
+    {
+     "label": "Source",
+     "text": "Website form",
+     "at": "filled"
+    }
+   ],
+   "button": "Save lead",
+   "buttonAt": "in",
+   "done": "Lead added",
+   "credit": "Illustration · made-up contact",
+   "note": "Designed: the CRM record types itself."
+  },
+  {
+   "at": "It can spot",
+   "type": "stat",
+   "title": "Spot the pattern",
+   "value": "10x",
+   "label": "same complaint this week (example)",
+   "source": "Illustration",
+   "media": "media/v06/zd_demo_dashboard.mp4",
+   "mediaKind": "video",
+   "credit": "source: Zendesk, youtube.com/watch?v=8dXC0NuiDs8",
+   "note": "dashboard demo plays under the example number"
+  },
+  {
+   "at": "Your inbox stops",
+   "type": "prop",
+   "prop": "flow",
+   "title": "From a pile\nto a queue",
+   "red": "queue",
+   "items": [
+    {
+     "label": "BEFORE",
+     "text": "A pile: read it all",
+     "at": "pile"
+    },
+    {
+     "label": "AI",
+     "text": "Sorts on arrival",
+     "at": "and"
+    },
+    {
+     "label": "AFTER",
+     "text": "A queue: urgent first",
+     "at": "queue"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: pile, AI, queue."
+  },
+  {
+   "at": "Where do your",
+   "type": "cta",
+   "tag": "05 YOUR MOVE",
+   "title": "Where do your\nmessages\npile up?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "ending CTA"
+  }
+ ]
+}

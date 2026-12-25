@@ -1,0 +1,287 @@
+{
+ "id": "v08",
+ "title": "Leads you forgot",
+ "beats": [
+  {
+   "at": "Most businesses",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "You don't lose\nleads to rivals.",
+   "mark": {
+    "type": "strike",
+    "text": "rivals",
+    "at": "competitors"
+   },
+   "note": "Clean hook, strike on 'rivals'."
+  },
+  {
+   "at": "but they lose",
+   "type": "headline",
+   "title": "You lose them\nto forgetting.",
+   "red": "forgetting.",
+   "mark": {
+    "type": "circle",
+    "text": "forgetting",
+    "at": "forgetting"
+   },
+   "media": "media/v08/sticky_wall.jpg",
+   "mediaKind": "image",
+   "credit": "photo: ProjectManhattan / CC BY-SA 3.0, Wikimedia",
+   "caption": "Too many notes to remember",
+   "mediaAt": "forgetting",
+   "note": "Wall of sticky notes appears on 'forgetting'."
+  },
+  {
+   "at": "Someone asks",
+   "type": "rows",
+   "title": "One week of leads",
+   "items": [
+    {
+     "text": "Mon · Home loan",
+     "at": "home loan"
+    },
+    {
+     "text": "Tue · Property inquiry",
+     "at": "property"
+    },
+    {
+     "text": "Wed · Quote request",
+     "at": "quote"
+    }
+   ],
+   "media": "media/v08/property_sign.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Rick Obst / CC BY 4.0, Wikimedia",
+   "caption": "A property for sale",
+   "note": "Days fill in one by one over a For Sale sign."
+  },
+  {
+   "at": "By Friday",
+   "type": "stat",
+   "tag": "02 THE PROOF",
+   "title": "By Friday,\nwho replied?",
+   "value": "23%",
+   "label": "of firms never answered a web lead",
+   "source": "HBR, Mar 2011 · 2,241 US firms audited",
+   "media": "media/v08/office_desk.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Wikimedia Commons / public domain, 1977",
+   "caption": "A desk full of paper",
+   "note": "Big 23% over an office desk; date and US sample on screen."
+  },
+  {
+   "at": "AI can now watch",
+   "type": "proof",
+   "title": "Speed decides",
+   "kind": "article",
+   "source": "Harvard Business Review",
+   "date": "Mar 2011",
+   "headline": "The Short Life of Online Sales Leads",
+   "quote": "most companies are not responding nearly fast enough.",
+   "stat": {
+    "value": "~7x",
+    "label": "likelier to qualify: contact within 1h"
+   },
+   "url": "hbr.org/2011/03/the-short-life-of-online-sales-leads",
+   "media": "media/v08/hbr_top.png",
+   "mediaKind": "image",
+   "credit": "source: hbr.org",
+   "focus": {
+    "x": 0.045,
+    "y": 0.1,
+    "w": 0.73,
+    "h": 0.15,
+    "at": "every lead"
+   },
+   "items": [
+    {
+     "text": "1.25M US sales leads studied",
+     "at": "every lead"
+    }
+   ],
+   "note": "HBR headline boxed in red as 'every lead' is spoken."
+  },
+  {
+   "at": "If someone",
+   "type": "news",
+   "title": "Leads go\ncold",
+   "items": [
+    {
+     "outlet": "Harvard Business Review",
+     "date": "Mar 2011",
+     "headline": "The Short Life of Online Sales Leads",
+     "image": "media/v08/hbr_top.png",
+     "at": "If someone"
+    },
+    {
+     "outlet": "SmartCompany",
+     "date": "1 Jul 2011",
+     "headline": "Are you letting online leads go cold?",
+     "image": "media/v08/sc_headline.png",
+     "at": "three days"
+    }
+   ],
+   "credit": "hbr.org · smartcompany.com.au",
+   "note": "Two published headlines stack; dates (2011) stay visible."
+  },
+  {
+   "at": "it drafts",
+   "type": "chat",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "Draft ready\nfor you",
+   "items": [
+    {
+     "from": "Priya",
+     "text": "Can you tell me about a home loan?",
+     "tag": "3 DAYS AGO",
+     "at": "drafts"
+    },
+    {
+     "from": "AI draft",
+     "text": "Hi Priya, shall I share the home loan details?",
+     "tag": "YOU SEND",
+     "at": "polite follow"
+    }
+   ],
+   "media": "media/v08/phone_call.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Ildar Sagdejev / CC BY-SA 4.0, Wikimedia",
+   "caption": "You follow up",
+   "note": "Example bubbles; the human still presses send."
+  },
+  {
+   "at": "and it ranks",
+   "type": "rows",
+   "title": "Every morning,\nranked",
+   "items": [
+    {
+     "text": "Priya · home loan",
+     "at": "ranks"
+    },
+    {
+     "text": "Rahul · property visit",
+     "at": "your leads"
+    },
+    {
+     "text": "Meena · price quote",
+     "at": "morning"
+    }
+   ],
+   "note": "Example ranking, rows land in order."
+  },
+  {
+   "at": "so you call",
+   "type": "headline",
+   "title": "Call the hottest\nfirst.",
+   "red": "hottest",
+   "mark": {
+    "type": "underline",
+    "text": "hottest",
+    "at": "hottest"
+   },
+   "media": "media/v08/phone_call2.jpg",
+   "mediaKind": "image",
+   "credit": "photo: freestocks.org / CC0, Wikimedia",
+   "caption": "On the call",
+   "note": "Person on a call, push-in."
+  },
+  {
+   "at": "And for businesses",
+   "type": "media",
+   "title": "Loans and\nproperty deals",
+   "media": "media/v08/property_sign.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Rick Obst / CC BY 4.0, Wikimedia",
+   "caption": "Property deals need paperwork",
+   "note": "For Sale sign on 'property deals'."
+  },
+  {
+   "at": "It can track",
+   "type": "rows",
+   "title": "Documents still\nmissing",
+   "items": [
+    {
+     "text": "Priya · ID proof",
+     "at": "documents"
+    },
+    {
+     "text": "Priya · salary slips",
+     "at": "each customer"
+    },
+    {
+     "text": "Send a reminder",
+     "tag": "AUTOMATE",
+     "at": "remind"
+    }
+   ],
+   "media": "media/v08/office_desk.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Wikimedia Commons / public domain, 1977",
+   "caption": "Paperwork on a desk",
+   "note": "Checklist over a paper-covered desk; AUTOMATE stamp on 'remind'."
+  },
+  {
+   "at": "It can tell",
+   "type": "cards",
+   "title": "Stuck deals,\nand why",
+   "items": [
+    {
+     "label": "HOME LOAN",
+     "text": "No bank statement",
+     "at": "which deals"
+    },
+    {
+     "label": "PROPERTY",
+     "text": "No visit date",
+     "at": "stuck"
+    },
+    {
+     "label": "QUOTE",
+     "text": "Waiting for approval",
+     "at": "why",
+     "hot": true
+    }
+   ],
+   "note": "Three example deals with the reason each is stuck."
+  },
+  {
+   "at": "The lead was",
+   "type": "headline",
+   "tag": "04 YOUR MOVE",
+   "title": "The lead was\nnever lost.",
+   "red": "never lost.",
+   "mark": {
+    "type": "underline",
+    "text": "never lost",
+    "at": "never lost"
+   },
+   "note": "Clean punchline."
+  },
+  {
+   "at": "It was just",
+   "type": "chat",
+   "title": "Just waiting\nfor a reply",
+   "items": [
+    {
+     "from": "Customer",
+     "text": "Any update on my quote?",
+     "tag": "UNREAD",
+     "at": "inbox"
+    }
+   ],
+   "media": "media/v08/sticky_wall.jpg",
+   "mediaKind": "image",
+   "credit": "photo: ProjectManhattan / CC BY-SA 3.0, Wikimedia",
+   "caption": "Buried among everything else",
+   "note": "One unread message over the sticky wall."
+  },
+  {
+   "at": "How many leads",
+   "type": "cta",
+   "title": "How many leads\ndid you forget\nthis month?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending CTA, unchanged."
+  }
+ ]
+}

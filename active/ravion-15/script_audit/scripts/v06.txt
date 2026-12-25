@@ -1,0 +1,13 @@
+Every message your business gets has to be read by someone just to decide where it goes, but AI can do that sorting before anyone opens it.
+A refund request goes to accounts, a new lead goes straight to sales, an angry customer goes to the top of the pile, and a manager sees it first.
+Right now a person reads every single one so the urgent stuff waits in the same line as the spam.
+Now you're probably thinking, what if it gets one wrong?
+It tells you how sure it is.
+If it's sure, the message moves on its own.
+If it's not, a person checks, and sorting is just the start.
+It can draft the reply for each one, ready for you to approve.
+It can add every new lead to your CRM with their details filled in.
+It can spot when the same complaint comes in 10 times this week.
+Your inbox stops being a pile and becomes a queue.
+Where do your messages pile up?
+Comment it, and we'll DM you a link.

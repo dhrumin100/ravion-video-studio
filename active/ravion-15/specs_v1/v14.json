@@ -1,0 +1,212 @@
+{
+ "id": "v14",
+ "title": "AI still needs a manager",
+ "beats": [
+  {
+   "at": "AI can now",
+   "type": "proof",
+   "kind": "article",
+   "tag": "01 THE SHIFT",
+   "title": "AI works for hours",
+   "source": "Anthropic",
+   "date": "21 Dec 2026",
+   "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "quote": "It also kept its momentum for 24 hours from a single prompt on high-end creative work.",
+   "url": "anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "items": [
+    {
+     "text": "A tester's report, quoted by Anthropic",
+     "at": "overnight"
+    }
+   ]
+  },
+  {
+   "at": "but the people",
+   "type": "proof",
+   "kind": "article",
+   "source": "Fortune (commentary)",
+   "date": "4 Aug 2026",
+   "headline": "Your AI agent can be a teammate. But it still needs a boss",
+   "quote": "the human role becomes more managerial, not less important.",
+   "url": "fortune.com/2026/08/04/your-ai-agent-needs-a-boss-is-a-teammate/",
+   "media": "media/v14/fortune.png",
+   "mediaKind": "image"
+  },
+  {
+   "at": "It still needs",
+   "type": "headline",
+   "title": "It still needs\na manager.",
+   "red": "a manager.",
+   "mark": {
+    "type": "circle",
+    "text": "manager",
+    "at": "manager"
+   }
+  },
+  {
+   "at": "Here's what that",
+   "type": "headline",
+   "title": "What that means\nfor your business.",
+   "tag": "02 IN YOUR BUSINESS"
+  },
+  {
+   "at": "AI is great",
+   "type": "headline",
+   "title": "Great at jobs with\na clear finish line.",
+   "red": "clear finish line.",
+   "mark": {
+    "type": "underline",
+    "text": "finish line",
+    "at": "finish line"
+   }
+  },
+  {
+   "at": "Research 20 competitors",
+   "type": "prompt",
+   "title": "Jobs like these",
+   "lines": [
+    {
+     "text": "Research 20 competitors",
+     "at": "Research"
+    },
+    {
+     "text": "Turn last month's bills into a report",
+     "at": "turn last"
+    },
+    {
+     "text": "Draft follow-ups for every quiet lead",
+     "at": "Draft"
+    }
+   ]
+  },
+  {
+   "at": "but it needs",
+   "type": "rows",
+   "tag": "03 THE MANAGER",
+   "title": "It needs three\nthings from you",
+   "items": [
+    {
+     "text": "What done looks like",
+     "at": "What done",
+     "tag": ""
+    },
+    {
+     "text": "What it's allowed to touch",
+     "at": "allowed",
+     "tag": ""
+    },
+    {
+     "text": "When to stop and ask you",
+     "at": "stop and ask",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "at": "get that wrong",
+   "type": "headline",
+   "title": "Get it wrong and\nyou wake up\nto a mess.",
+   "red": "a mess.",
+   "mark": {
+    "type": "circle",
+    "text": "mess",
+    "at": "mess"
+   }
+  },
+  {
+   "at": "in one test",
+   "type": "proof",
+   "kind": "article",
+   "tag": "04 THE PROOF",
+   "source": "Kingy AI test",
+   "date": "12 Dec 2026",
+   "headline": "GPT-6.3 Astra called 30 jobs complete. We checked every file",
+   "quote": "Browser approval failed, so Enter behavior and visual layout at 320px remain unverified.",
+   "url": "kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/",
+   "media": "media/v14/test.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Marked COMPLETE",
+     "at": "marked"
+    },
+    {
+     "text": "Same reply: part unverified",
+     "at": "admitted"
+    },
+    {
+     "text": "Testers' later checks passed",
+     "at": "checked"
+    }
+   ]
+  },
+  {
+   "at": "Get it right",
+   "type": "headline",
+   "title": "Get it right: help\nthat works while\nyou sleep.",
+   "tag": "05 YOUR MOVE",
+   "red": "while\nyou sleep.",
+   "subAt": "sleep"
+  },
+  {
+   "at": "It researches and",
+   "type": "rows",
+   "title": "The night shift",
+   "items": [
+    {
+     "text": "Research",
+     "at": "researches",
+     "tag": "AI"
+    },
+    {
+     "text": "Draft",
+     "at": "drafts",
+     "tag": "AI"
+    },
+    {
+     "text": "Pay: only with your yes",
+     "at": "pays",
+     "tag": ""
+    },
+    {
+     "text": "Send: only with your yes",
+     "at": "sends",
+     "tag": ""
+    },
+    {
+     "text": "Delete: only with your yes",
+     "at": "deletes",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "at": "The question isn't",
+   "type": "headline",
+   "title": "The question isn't\nwhether AI can.",
+   "mark": {
+    "type": "strike",
+    "text": "whether AI can",
+    "at": "whether"
+   }
+  },
+  {
+   "at": "It's which work",
+   "type": "headline",
+   "title": "Which work you\nhand it, and how\nyou check it.",
+   "red": "you check it.",
+   "mark": {
+    "type": "underline",
+    "text": "you check it",
+    "at": "check"
+   }
+  },
+  {
+   "at": "A free",
+   "type": "cta",
+   "title": "What should you\nhand to AI?",
+   "button": "Book a free audit",
+   "sub": "Ravion Lab maps it out for your business."
+  }
+ ]
+}

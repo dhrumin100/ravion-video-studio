@@ -1,0 +1,293 @@
+{
+ "id": "v07",
+ "title": "Supplier photos into one catalog",
+ "beats": [
+  {
+   "at": "If you resell",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Hundreds of\nsupplier photos",
+   "red": "supplier photos",
+   "sub": "Every day. On WhatsApp.",
+   "subAt": "a day",
+   "note": "Clean hook. Red words, sub lands on 'a day'."
+  },
+  {
+   "at": "but most",
+   "type": "headline",
+   "title": "Most just\nscroll past.",
+   "red": "scroll past.",
+   "mark": {
+    "type": "underline",
+    "text": "scroll past",
+    "at": "scroll past"
+   },
+   "sub": "And disappear.",
+   "subAt": "disappear",
+   "media": "media/v07/phone_hand.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Océanos y dados / CC0 via Wikimedia",
+   "caption": "A thumb on a phone",
+   "mediaAt": "of them",
+   "note": "Photo of a thumb on a phone, slow push-in; underline on 'scroll past'."
+  },
+  {
+   "at": "The new Kirti",
+   "type": "media",
+   "title": "The new\nkurti range",
+   "media": "media/v07/kurti.jpg",
+   "mediaKind": "image",
+   "credit": "photo: RubyGoes / CC BY 2.0 via Flickr",
+   "caption": "A new kurti, tag on",
+   "note": "Big product photo, push-in on the neckline and tag."
+  },
+  {
+   "at": "the shoe sizes",
+   "type": "media",
+   "title": "Shoe sizes\nback in stock",
+   "media": "media/v07/shoe_stall.jpg",
+   "mediaKind": "image",
+   "credit": "photo: PattayaPatrol / CC BY-SA via Wikimedia",
+   "caption": "Shoes on a market stall",
+   "note": "Stall wall of shoes, push-in."
+  },
+  {
+   "at": "the price change",
+   "type": "media",
+   "title": "A price change,\nin a voice note",
+   "media": "media/v07/stock_stacks.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Ninara / CC BY 2.0 via Wikimedia Commons",
+   "caption": "Stock in a Jaipur clothing shop",
+   "note": "Stacks of stock: the one price change is lost among them."
+  },
+  {
+   "at": "Someone has to",
+   "type": "rows",
+   "title": "Someone has to\ndo this",
+   "items": [
+    {
+     "text": "Go through every group",
+     "at": "go through"
+    },
+    {
+     "text": "Save the photos",
+     "at": "save the photos"
+    },
+    {
+     "text": "Type into a catalog",
+     "at": "type the details"
+    }
+   ],
+   "media": "media/v07/shop_jaipur.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Ninara / CC BY 2.0 via Wikimedia Commons",
+   "caption": "A clothing shop in Jaipur",
+   "note": "Rows stack over a busy shop photo."
+  },
+  {
+   "at": "Or more likely",
+   "type": "headline",
+   "title": "Or more likely,\nnobody does.",
+   "red": "nobody does.",
+   "mark": {
+    "type": "circle",
+    "text": "nobody",
+    "at": "nobody"
+   },
+   "note": "Clean turn, hand-drawn circle."
+  },
+  {
+   "at": "AI can now",
+   "type": "proof",
+   "tag": "02 THE PROOF",
+   "title": "AI can read images",
+   "kind": "doc",
+   "source": "Google AI for Developers",
+   "date": "Read 22 Dec 2026",
+   "headline": "Image understanding",
+   "quote": "image captioning, classification, and visual question answering",
+   "url": "ai.google.dev/gemini-api/docs/image-understanding",
+   "media": "media/v07/gemini_docs.png",
+   "mediaKind": "image",
+   "credit": "source: ai.google.dev",
+   "focus": {
+    "x": 0.09,
+    "y": 0.37,
+    "w": 0.82,
+    "h": 0.065,
+    "at": "each photo"
+   },
+   "note": "Google's own docs page; red box on the 'image captioning, classification' line."
+  },
+  {
+   "at": "and pull out",
+   "type": "rows",
+   "title": "Read from\none photo",
+   "items": [
+    {
+     "text": "Product · kurti set",
+     "at": "product"
+    },
+    {
+     "text": "Price · ₹450",
+     "at": "price"
+    },
+    {
+     "text": "Sizes · M L XL",
+     "at": "sizes"
+    },
+    {
+     "text": "Colour · red",
+     "at": "colors"
+    }
+   ],
+   "media": "media/v07/kurti.jpg",
+   "mediaKind": "image",
+   "credit": "photo: RubyGoes / CC BY 2.0 via Flickr",
+   "caption": "Example values",
+   "note": "Same kurti photo; fields fill in one by one as spoken."
+  },
+  {
+   "at": "Then it adds",
+   "type": "media",
+   "title": "One clean\ncatalog.",
+   "media": "media/v07/meta_onboarding.jpg",
+   "mediaKind": "image",
+   "credit": "image: Meta Newsroom, about.fb.com",
+   "caption": "WhatsApp's own catalog screen (Meta)",
+   "focus": {
+    "x": 0.56,
+    "y": 0.495,
+    "w": 0.2,
+    "h": 0.055,
+    "at": "clean catalog"
+   },
+   "note": "Meta's product image; red box on 'WhatsApp catalog, 34 items'."
+  },
+  {
+   "at": "automatically",
+   "type": "news",
+   "title": "WhatsApp has\nAI too",
+   "items": [
+    {
+     "outlet": "Meta Newsroom",
+     "date": "14 May 2026",
+     "headline": "Introducing Business AI on WhatsApp for Small Businesses in India",
+     "image": "media/v07/meta_top.png",
+     "at": "automatically"
+    },
+    {
+     "outlet": "Deccan Herald",
+     "date": "7 Jul 2026",
+     "headline": "WhatsApp gets gen AI-powered Meta Business Agent for small enterprise owners in India",
+     "image": "media/v07/dh_headline.png",
+     "at": "go further"
+    }
+   ],
+   "credit": "about.fb.com · deccanherald.com",
+   "note": "Two real headlines land as a fanned stack."
+  },
+  {
+   "at": "It can remove",
+   "type": "cards",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "3 suppliers,\nsame item",
+   "items": [
+    {
+     "label": "3 SUPPLIERS",
+     "text": "Same kurti, 3 posts",
+     "at": "duplicates"
+    },
+    {
+     "label": "YOUR CATALOG",
+     "text": "1 listing",
+     "at": "same item",
+     "hot": true
+    }
+   ],
+   "media": "media/v07/racks_jaipur.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Ninara / CC BY 2.0 via Wikimedia Commons",
+   "caption": "Look-alike stock, Jaipur",
+   "note": "Rows of near-identical fabric; 3 posts collapse to 1 card."
+  },
+  {
+   "at": "It can mark",
+   "type": "chat",
+   "title": "Sold out?\nMarked.",
+   "items": [
+    {
+     "from": "Supplier",
+     "text": "Blue kurti is sold out.",
+     "at": "sold out"
+    },
+    {
+     "from": "AI",
+     "text": "Updated your catalog.",
+     "tag": "SOLD OUT",
+     "at": "supplier says so"
+    }
+   ],
+   "media": "media/v07/clothes_rack.jpg",
+   "mediaKind": "image",
+   "credit": "photo: AHLN / CC BY 2.0 via Flickr",
+   "caption": "A clothing rack",
+   "note": "Supplier message, then the SOLD OUT stamp over a rack photo."
+  },
+  {
+   "at": "And it can post",
+   "type": "chat",
+   "title": "Posted to your\ncustomer group",
+   "items": [
+    {
+     "from": "Your shop",
+     "text": "New arrival: kurti set, M L XL",
+     "at": "new arrivals"
+    },
+    {
+     "from": "Your shop",
+     "text": "Price: ₹599",
+     "tag": "NEW",
+     "at": "customers group"
+    }
+   ],
+   "media": "media/v07/whatsapp_icon.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Brett Jordan / CC BY 2.0 via Flickr",
+   "caption": "WhatsApp",
+   "note": "Outgoing bubbles over the WhatsApp icon."
+  },
+  {
+   "at": "with your prices",
+   "type": "stat",
+   "title": "Your prices,\nnot theirs",
+   "from": "₹450",
+   "value": "₹599",
+   "label": "Example: supplier price vs yours",
+   "source": "Illustration only",
+   "note": "Supplier price struck, your price big. Marked as illustration."
+  },
+  {
+   "at": "You stop",
+   "type": "headline",
+   "tag": "04 YOUR MOVE",
+   "title": "Stop scrolling.\nStart selling.",
+   "red": "Start selling.",
+   "mark": {
+    "type": "strike",
+    "text": "scrolling",
+    "at": "scrolling"
+   },
+   "note": "Clean punchline, strike on 'scrolling'."
+  },
+  {
+   "at": "What do your",
+   "type": "cta",
+   "title": "What do suppliers\nsend that nobody\norganizes?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending CTA, unchanged."
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "id": "v03",
+ "title": "Your CCTV can finally report",
+ "beats": [
+  {
+   "at": "Your shop's camera",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Your camera records\nevery hour",
+   "red": "every hour",
+   "sub": "You're open. It's recording.",
+   "subAt": "you're open",
+   "media": "media/v03/cctv-ceiling.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Alex Knight / CC0 via Wikimedia Commons",
+   "note": "real camera fills the lower frame, slow push-in under the hook"
+  },
+  {
+   "at": "but nobody watches",
+   "type": "headline",
+   "title": "Nobody watches\na single minute",
+   "red": "single minute",
+   "mark": {
+    "type": "circle",
+    "text": "single minute",
+    "at": "single minute"
+   },
+   "note": "clean headline, red circle draws on \"single minute\""
+  },
+  {
+   "at": "That used to",
+   "type": "compare",
+   "title": "It used to make sense",
+   "left": {
+    "label": "COST",
+    "items": [
+     "Pay a person",
+     "To watch footage"
+    ]
+   },
+   "right": {
+    "label": "VALUE",
+    "items": [
+     "A few problems",
+     "Found now and then"
+    ]
+   },
+   "leftAt": "Paying someone",
+   "rightAt": "problems they'd find",
+   "media": "media/v03/cctv-dome.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Michela Simoncini / CC BY 2.0 via Wikimedia Commons",
+   "note": "cost vs value columns land on their words over a dome camera",
+   "caption": "Footage piling up"
+  },
+  {
+   "at": "But AI can",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "avatar": "media/v03/openai.jpg",
+   "date": "11 Dec 2026",
+   "text": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.",
+   "views": "366K",
+   "likes": "2.3K",
+   "url": "https://x.com/OpenAI/status/2131479599213351401",
+   "media": "media/v03/astra-launch.mp4",
+   "mediaKind": "image",
+   "credit": "video: @OpenAI on X",
+   "note": "the real launch post with its own video playing"
+  },
+  {
+   "at": "and it got",
+   "type": "news",
+   "title": "And it got cheaper",
+   "items": [
+    {
+     "outlet": "Unite.AI",
+     "date": "11 Dec 2026",
+     "headline": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception",
+     "image": "media/v03/unite-top.png",
+     "at": "it got"
+    },
+    {
+     "outlet": "CineD",
+     "date": "13 Dec 2026",
+     "headline": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+     "image": "media/v03/cined.png",
+     "at": "cheap"
+    }
+   ],
+   "credit": "screenshots: unite.ai, cined.com",
+   "note": "two headlines land as a fanned stack on \"cheap\""
+  },
+  {
+   "at": "OpenAI says",
+   "type": "stat",
+   "title": "One answer about an\nhour-long video",
+   "from": "$5.11",
+   "value": "$0.26",
+   "label": "Estimated cost per answer",
+   "source": "OpenAI's LVBench figures, Dec 2026",
+   "note": "old price struck out, $0.26 counts in"
+  },
+  {
+   "at": "dropped from",
+   "type": "media",
+   "title": "As reported",
+   "focus": {
+    "x": 0.595,
+    "y": 0.49,
+    "w": 0.14,
+    "h": 0.07,
+    "at": "$5"
+   },
+   "media": "media/v03/unite-key.png",
+   "mediaKind": "image",
+   "credit": "screenshot: unite.ai",
+   "note": "article Key Points line, red box on $5.11 to $0.26 as it is spoken",
+   "caption": "Unite.AI, 11 Dec 2026"
+  },
+  {
+   "at": "so your CCTV",
+   "type": "headline",
+   "title": "So your CCTV\ncould tell you",
+   "red": "tell you",
+   "media": "media/v03/cctv-ceiling.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Alex Knight / CC0 via Wikimedia Commons",
+   "note": "back to the camera: it is now the one reporting",
+   "caption": "Your camera"
+  },
+  {
+   "at": "the hour the",
+   "type": "cards",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "What it could\ntell you",
+   "items": [
+    {
+     "label": "THE QUEUE",
+     "text": "When it got too long",
+     "at": "queue got",
+     "hot": true
+    },
+    {
+     "label": "THE DOOR",
+     "text": "When people left",
+     "at": "walked out"
+    }
+   ],
+   "media": "media/v03/checkout-queue.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Kurt Kaiser / CC0 via Wikimedia Commons",
+   "note": "real checkout line under the two cards",
+   "caption": "Checkout line"
+  },
+  {
+   "at": "The shelf everyone",
+   "type": "compare",
+   "title": "The shelf",
+   "left": {
+    "label": "STOPS",
+    "items": [
+     "Everyone looks"
+    ]
+   },
+   "right": {
+    "label": "SALES",
+    "items": [
+     "Nobody buys"
+    ]
+   },
+   "leftAt": "everyone stops",
+   "rightAt": "nobody buys",
+   "media": "media/v03/aisle-shoppers.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Kolforn / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "shoppers at a shelf; columns land on their words",
+   "caption": "Shoppers in an aisle"
+  },
+  {
+   "at": "The counter where",
+   "type": "compare",
+   "title": "The counter",
+   "left": {
+    "label": "STAFF",
+    "items": [
+     "Standing, waiting"
+    ]
+   },
+   "right": {
+    "label": "CUSTOMERS",
+    "items": [
+     "Waiting elsewhere"
+    ]
+   },
+   "leftAt": "staff stand",
+   "rightAt": "customers wait",
+   "media": "media/v03/counter-staff.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Antonio Rubio / CC BY 2.0 via Wikimedia Commons",
+   "note": "a quiet counter with one staff member",
+   "caption": "A quiet counter"
+  },
+  {
+   "at": "and it's not",
+   "type": "headline",
+   "title": "And it's not\njust shops",
+   "red": "not",
+   "note": "clean turn headline"
+  },
+  {
+   "at": "The production line",
+   "type": "media",
+   "title": "The line: which step\nis slowing it",
+   "media": "media/v03/production-line.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Encik Tekateki / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "real assembly table, slow push-in",
+   "caption": "Production line"
+  },
+  {
+   "at": "The loading dock",
+   "type": "media",
+   "title": "The loading dock",
+   "media": "media/v03/loading-dock.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Robert Yarnall Richie / no known restrictions, Wikimedia Commons",
+   "note": "trucks backed into a warehouse dock (archive photo)",
+   "caption": "Warehouse dock, archive photo"
+  },
+  {
+   "at": "a recording of",
+   "type": "media",
+   "title": "Your best\nsalesperson",
+   "media": "media/v03/sales-counter.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Mom the Barbarian / CC BY 2.0 via Wikimedia Commons",
+   "note": "salesperson serving customers across the counter",
+   "caption": "Serving a customer"
+  },
+  {
+   "at": "turned into training",
+   "type": "headline",
+   "title": "Your best seller\nbecomes training",
+   "red": "training",
+   "sub": "For everyone else on the team",
+   "subAt": "everyone else",
+   "media": "media/v03/sales-counter.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Mom the Barbarian / CC BY 2.0 via Wikimedia Commons",
+   "note": "stay on the same seller, headline swaps to training"
+  },
+  {
+   "at": "The footage you",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "You already paid\nto store it",
+   "red": "already paid",
+   "mark": {
+    "type": "underline",
+    "text": "already paid",
+    "at": "paid a store"
+   },
+   "media": "media/v03/cctv-dome.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Michela Simoncini / CC BY 2.0 via Wikimedia Commons",
+   "note": "camera returns; underline draws on \"already paid\""
+  },
+  {
+   "at": "could become",
+   "type": "headline",
+   "title": "It can become\nthe report\nyou never had",
+   "red": "the report",
+   "mark": {
+    "type": "circle",
+    "text": "the report",
+    "at": "report you"
+   },
+   "note": "clean punchline, red circle on \"the report\""
+  },
+  {
+   "at": "never had",
+   "type": "brand",
+   "note": "Ravion Lab end card"
+  }
+ ]
+}

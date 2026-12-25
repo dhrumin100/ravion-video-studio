@@ -1,0 +1,9 @@
+{
+  "name": "ravion-15",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts"
+  }
+}

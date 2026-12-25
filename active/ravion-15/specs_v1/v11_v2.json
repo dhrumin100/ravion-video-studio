@@ -1,0 +1,310 @@
+{
+ "id": "v11",
+ "title": "AI can find your next clients",
+ "beats": [
+  {
+   "at": "Finding new clients",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Finding clients is\na full-time job.",
+   "red": "full-time job.",
+   "mark": {
+    "type": "underline",
+    "text": "full-time job.",
+    "at": "job"
+   },
+   "note": "Clean hook; underline draws on \"job\""
+  },
+  {
+   "at": "but most small",
+   "type": "headline",
+   "title": "Most small teams\nhave no one for it.",
+   "red": "no one",
+   "mark": {
+    "type": "circle",
+    "text": "no one",
+    "at": "anyone"
+   },
+   "sub": "So it falls on you.",
+   "subAt": "do it",
+   "media": "media/v11/storefront.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Tyler A. McNeil / CC BY-SA 4.0 via Wikimedia Commons",
+   "caption": "A small-town storefront",
+   "note": "Real small storefronts under the headline, slow push-in"
+  },
+  {
+   "at": "Here's what it",
+   "type": "rows",
+   "title": "What it looks like",
+   "items": [
+    {
+     "text": "Search for businesses",
+     "at": "You search"
+    },
+    {
+     "text": "Read their websites",
+     "at": "read their websites"
+    }
+   ],
+   "note": "Two manual chores arrive one by one (clean list)"
+  },
+  {
+   "at": "You write the",
+   "type": "media",
+   "title": "The same email.\n50 times.",
+   "red": "50 times.",
+   "media": "media/v11/typing.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Simon Hattinga Verschure / CC0 via Wikimedia Commons",
+   "caption": "Writing it again, by hand",
+   "note": "Hands typing, push-in while \"50 times\" is said"
+  },
+  {
+   "at": "Then you forget",
+   "type": "headline",
+   "title": "Then you forget\nwho you emailed.",
+   "red": "forget",
+   "mark": {
+    "type": "strike",
+    "text": "who you emailed.",
+    "at": "emailed"
+   },
+   "note": "Strike through \"who you emailed\""
+  },
+  {
+   "at": "AI can now",
+   "type": "news",
+   "tag": "02 THE PROOF",
+   "title": "AI sales agents are here",
+   "items": [
+    {
+     "outlet": "HubSpot",
+     "date": "14 Apr 2026",
+     "headline": "HubSpot puts Growth Context to work with new HubSpot AEO, Smart Deal Progression, AI agents, and 100+ updates",
+     "image": "media/v11/news_hubspot.png",
+     "at": "AI can now"
+    },
+    {
+     "outlet": "Apollo",
+     "date": "15 Sep 2026",
+     "headline": "Apollo Named Flagship Data Partner for Hunter, Salesforce's New Outbound Sales Agent",
+     "image": "media/v11/news_apollo.png",
+     "at": "do most"
+    },
+    {
+     "outlet": "DestinationCRM",
+     "date": "16 Oct 2026",
+     "headline": "Salesforce Introduces Hunter, a Sales Agent",
+     "image": "media/v11/news_salesforce.png",
+     "at": "find businesses"
+    }
+   ],
+   "credit": "headlines: hubspot.com, apollo.io, destinationcrm.com",
+   "note": "Three real headlines fan in as a stack"
+  },
+  {
+   "at": "match your",
+   "type": "proof",
+   "title": "It finds matching\nbusinesses",
+   "kind": "doc",
+   "source": "HubSpot",
+   "date": "Checked 22 Dec 2026",
+   "headline": "Prospecting Agent",
+   "quote": "researches accounts, finds the right contacts, and drafts personalized outreach",
+   "url": "hubspot.com/products/sales/ai-prospecting-agent",
+   "media": "media/v11/hubspot.png",
+   "mediaKind": "image",
+   "credit": "hubspot.com product page",
+   "focus": {
+    "x": 0.01,
+    "y": 0.455,
+    "w": 0.47,
+    "h": 0.21,
+    "at": "ideal customer"
+   },
+   "note": "Official product page; red box on what the agent does"
+  },
+  {
+   "at": "It can research",
+   "type": "rows",
+   "title": "It researches\neach one",
+   "items": [
+    {
+     "text": "Their website",
+     "tag": "AI",
+     "at": "website"
+    },
+    {
+     "text": "Their reviews",
+     "tag": "AI",
+     "at": "reviews"
+    },
+    {
+     "text": "Their recent news",
+     "tag": "AI",
+     "at": "recent news"
+    }
+   ],
+   "tag": "03 HOW IT WORKS",
+   "media": "media/v11/hs_research.mp4",
+   "mediaKind": "video",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "caption": "Agent research: recent company news",
+   "note": "Product footage of the research panel; rows stamp AI on website, reviews, news"
+  },
+  {
+   "at": "Then it writes",
+   "type": "media",
+   "title": "Then it writes\nthe first message",
+   "media": "media/v11/hs_email.mp4",
+   "mediaKind": "video",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "caption": "Drafted outreach email (HubSpot demo)",
+   "note": "Demo of the drafted email"
+  },
+  {
+   "at": "mentions something real",
+   "type": "media",
+   "title": "With a real detail",
+   "red": "real detail",
+   "media": "media/v11/hs_rationale.mp4",
+   "mediaKind": "video",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "caption": "\"How this email was composed\"",
+   "note": "Demo panel showing which research the draft used"
+  },
+  {
+   "at": "not a generic",
+   "type": "chat",
+   "title": "Not a template",
+   "items": [
+    {
+     "from": "Draft (example)",
+     "text": "Saw your new second location. Congrats.",
+     "tag": "REAL",
+     "at": "not a"
+    },
+    {
+     "from": "Template",
+     "text": "Dear Sir/Madam, we offer services...",
+     "tag": "GENERIC",
+     "at": "generic template"
+    }
+   ],
+   "note": "Labelled example: real detail against generic template"
+  },
+  {
+   "at": "You read it",
+   "type": "media",
+   "title": "You read it.\nYou hit send.",
+   "red": "You hit send.",
+   "media": "media/v11/hs_review.mp4",
+   "mediaKind": "video",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "caption": "Review the draft before it goes",
+   "note": "Draft email open for review"
+  },
+  {
+   "at": "and it keeps",
+   "type": "media",
+   "tag": "04 AFTER YOU SEND",
+   "title": "It keeps going",
+   "media": "media/v11/hs_accounts.mp4",
+   "mediaKind": "video",
+   "caption": "HubSpot Prospecting Agent: agent home and accounts",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Product footage of the agent dashboard and account list"
+  },
+  {
+   "at": "who replied",
+   "type": "rows",
+   "title": "Replies and\nfollow-ups",
+   "items": [
+    {
+     "text": "Track who replied",
+     "tag": "AI",
+     "at": "replied"
+    },
+    {
+     "text": "Draft the follow-up",
+     "tag": "AI",
+     "at": "draft the"
+    }
+   ],
+   "media": "media/v11/hs_inbox.mp4",
+   "mediaKind": "video",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "caption": "The email as it lands in the prospect's inbox",
+   "note": "Demo phone inbox behind the two follow-up jobs"
+  },
+  {
+   "at": "It can book",
+   "type": "media",
+   "title": "Book the call into\nyour calendar",
+   "red": "your calendar",
+   "media": "media/v11/calendar.jpg",
+   "mediaKind": "image",
+   "credit": "photo: StockSnap / CC0",
+   "caption": "Illustration: a week in your calendar",
+   "note": "Planner photo, push-in on the week"
+  },
+  {
+   "at": "This isn't spam",
+   "type": "headline",
+   "tag": "05 YOUR MOVE",
+   "title": "This isn't spam.",
+   "red": "spam.",
+   "mark": {
+    "type": "strike",
+    "text": "spam.",
+    "at": "spam"
+   },
+   "note": "Strike through \"spam\" (clean turn)"
+  },
+  {
+   "at": "It's a research",
+   "type": "proof",
+   "title": "Relevance gets replies",
+   "kind": "article",
+   "source": "Hunter.io (email-finder company)",
+   "date": "2026 report",
+   "headline": "State of Email Outreach 2026 Report",
+   "quote": "Emails with two custom attributes see a +56% higher reply rate than non-personalized emails",
+   "stat": {
+    "value": "+56%",
+    "label": "reply rate"
+   },
+   "url": "hunter.io/the-state-of-cold-email",
+   "media": "media/v11/hunter_56.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "The right person",
+     "at": "right person"
+    },
+    {
+     "text": "Sent by you",
+     "at": "sent by"
+    }
+   ],
+   "credit": "hunter.io/the-state-of-cold-email",
+   "focus": {
+    "x": 0.345,
+    "y": 0.755,
+    "w": 0.22,
+    "h": 0.13,
+    "at": "right person"
+   },
+   "note": "Red box on \"+56% higher reply rate\" (personalised vs non-personalised)"
+  },
+  {
+   "at": "Who would you",
+   "type": "cta",
+   "title": "Who would you love\nto have as a client?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card"
+  }
+ ]
+}

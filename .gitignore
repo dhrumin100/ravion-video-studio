@@ -1,0 +1,48 @@
+# Allowlist: this folder is ~25 GB of media. Only the scripts, code and docs for the
+# Ravion Lab video work go to GitHub. Media, renders, venvs and anything secret stay on the laptop.
+/*
+!/.gitignore
+!/CLOUD_README.md
+!/active/
+/active/*
+!/active/ravion-15/
+!/active/ravion-xmas/
+!/active/cloud-handoff/
+!/active/ravion-lead-agents/
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# environments and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+out/
+.remotion/
+
+# media and heavy outputs
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.zip
+*.psd
+/active/ravion-15/renders*/
+/active/ravion-15/audio*/
+/active/ravion-15/pickups_in/
+/active/ravion-15/edit/public/media/
+/active/ravion-xmas/santa/v2/clips/
+/active/ravion-xmas/santa/v2/keys_prev/
+/active/ravion-xmas/santa/v2/review/
+/active/cloud-handoff/christmas/santas-inbox/clips/

@@ -1,0 +1,283 @@
+{
+ "id": "v14",
+ "title": "AI still needs a manager",
+ "beats": [
+  {
+   "at": "AI can now",
+   "type": "proof",
+   "kind": "article",
+   "tag": "01 THE SHIFT",
+   "title": "AI works for hours",
+   "source": "Anthropic",
+   "date": "21 Dec 2026",
+   "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "quote": "It also kept its momentum for 24 hours from a single prompt on high-end creative work.",
+   "url": "anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "items": [],
+   "media": "media/v14/anthropic.mp4",
+   "mediaKind": "video",
+   "credit": "anthropic.com (official announcement video)",
+   "note": "Anthropic announcement card with its official video and the 24-hour tester quote."
+  },
+  {
+   "at": "even overnight",
+   "type": "media",
+   "title": "Even overnight",
+   "media": "media/v14/night.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Thomas Quine / CC BY 2.0 via Wikimedia Commons",
+   "note": "Lit office block at night, slow push-in."
+  },
+  {
+   "at": "but the people",
+   "type": "proof",
+   "kind": "article",
+   "source": "Fortune (commentary)",
+   "date": "4 Aug 2026",
+   "headline": "Your AI agent can be a teammate. But it still needs a boss",
+   "quote": "the human role becomes more managerial, not less important.",
+   "url": "fortune.com/2026/08/04/your-ai-agent-needs-a-boss-is-a-teammate/",
+   "media": "media/v14/fortune.png",
+   "mediaKind": "image",
+   "credit": "fortune.com (commentary)",
+   "note": "Real Fortune headline: it still needs a boss."
+  },
+  {
+   "at": "It still needs",
+   "type": "headline",
+   "title": "It still needs\na manager.",
+   "red": "a manager.",
+   "mark": {
+    "type": "circle",
+    "text": "manager",
+    "at": "manager"
+   },
+   "note": "Turn headline, red circle on \"manager\"."
+  },
+  {
+   "at": "Here's what that",
+   "type": "news",
+   "tag": "02 IN YOUR BUSINESS",
+   "title": "Agents now run\nfor longer",
+   "items": [
+    {
+     "outlet": "METR",
+     "date": "20 Nov 2026",
+     "headline": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+     "image": "media/v14/metr.png",
+     "at": "Here's"
+    },
+    {
+     "outlet": "Unite.AI",
+     "date": "30 Nov 2026",
+     "headline": "Prefect Buys ThruWire to Add Checkpoints for Long-Running AI Agents",
+     "image": "media/v14/news-prefect.png",
+     "at": "business"
+    }
+   ],
+   "credit": "metr.org · unite.ai",
+   "note": "Two real headlines about long-running agents stack up."
+  },
+  {
+   "at": "AI is great",
+   "type": "headline",
+   "title": "Great at jobs with\na clear finish line.",
+   "red": "clear finish line.",
+   "mark": {
+    "type": "underline",
+    "text": "finish line",
+    "at": "finish line"
+   },
+   "media": "media/v14/checklist.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Matt Ragland / free use, Wikimedia Commons",
+   "note": "Ticked task list in a notebook = a clear finish line."
+  },
+  {
+   "at": "Research 20 competitors",
+   "type": "prompt",
+   "title": "Jobs like these",
+   "lines": [
+    {
+     "text": "Research 20 competitors",
+     "at": "Research"
+    },
+    {
+     "text": "Turn last month's bills into a report",
+     "at": "turn last"
+    },
+    {
+     "text": "Draft follow-ups for every quiet lead",
+     "at": "Draft"
+    }
+   ],
+   "media": "media/v14/report.jpg",
+   "mediaKind": "image",
+   "credit": "photo: European Commission / CC BY 4.0 via Wikimedia Commons",
+   "note": "Three jobs type out above a real spreadsheet report."
+  },
+  {
+   "at": "but it needs",
+   "type": "rows",
+   "tag": "03 THE MANAGER",
+   "title": "It needs three\nthings from you",
+   "items": [
+    {
+     "text": "What done looks like",
+     "at": "What done",
+     "tag": ""
+    },
+    {
+     "text": "What it's allowed to touch",
+     "at": "allowed",
+     "tag": ""
+    },
+    {
+     "text": "When to stop and ask you",
+     "at": "stop and ask",
+     "tag": ""
+    }
+   ],
+   "media": "media/v14/review.jpg",
+   "mediaKind": "image",
+   "credit": "photo: F. Florin, A. Arcos / CC BY-SA 3.0, Commons",
+   "note": "Three rules stamp in over a team reviewing a plan."
+  },
+  {
+   "at": "get that wrong",
+   "type": "news",
+   "title": "Get it wrong and\nyou wake up\nto a mess.",
+   "red": "a mess.",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "date": "21 Dec 2026",
+     "headline": "AI in 2026: When agents went off script",
+     "image": "media/v14/news-hindu.png",
+     "at": "wrong"
+    }
+   ],
+   "credit": "thehindu.com",
+   "note": "Punchline with a real headline about agents going off script."
+  },
+  {
+   "at": "in one test",
+   "type": "proof",
+   "kind": "article",
+   "tag": "04 THE PROOF",
+   "source": "Kingy AI test",
+   "date": "12 Dec 2026",
+   "headline": "GPT-6.3 Astra called 30 jobs complete. We checked every file",
+   "quote": "Browser approval failed, so Enter behavior and visual layout at 320px remain unverified.",
+   "url": "kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/",
+   "media": "media/v14/test.png",
+   "mediaKind": "image",
+   "items": [],
+   "credit": "kingy.ai (Curtis Pyke)",
+   "focus": {
+    "x": 0.42,
+    "y": 0.74,
+    "w": 0.15,
+    "h": 0.13,
+    "at": "complete"
+   },
+   "note": "Test article; red box on the COMPLETE tag."
+  },
+  {
+   "at": "in the same",
+   "type": "media",
+   "title": "Same reply:\n\"unverified\"",
+   "media": "media/v14/test.png",
+   "mediaKind": "image",
+   "credit": "kingy.ai (Curtis Pyke)",
+   "focus": {
+    "x": 0.02,
+    "y": 0.87,
+    "w": 0.87,
+    "h": 0.1,
+    "at": "admitted"
+   },
+   "caption": "All 30 jobs passed testers' later checks",
+   "note": "Zoom stays on the article; red box on the \"remain unverified\" line."
+  },
+  {
+   "at": "Get it right",
+   "type": "headline",
+   "title": "Get it right: help\nthat works while\nyou sleep.",
+   "tag": "05 YOUR MOVE",
+   "red": "while\nyou sleep.",
+   "subAt": "sleep",
+   "media": "media/v14/night.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Thomas Quine / CC BY 2.0 via Wikimedia Commons",
+   "note": "Night office returns: help that works while you sleep."
+  },
+  {
+   "at": "It researches and",
+   "type": "rows",
+   "title": "The night shift",
+   "items": [
+    {
+     "text": "Research",
+     "at": "researches",
+     "tag": "AI"
+    },
+    {
+     "text": "Draft",
+     "at": "drafts",
+     "tag": "AI"
+    },
+    {
+     "text": "Pay: only with your yes",
+     "at": "pays",
+     "tag": ""
+    },
+    {
+     "text": "Send: only with your yes",
+     "at": "sends",
+     "tag": ""
+    },
+    {
+     "text": "Delete: only with your yes",
+     "at": "deletes",
+     "tag": ""
+    }
+   ],
+   "media": "media/v14/flipchart.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Bill Branson / public domain, Commons",
+   "note": "AI does research and drafts; pay, send, delete wait for your yes."
+  },
+  {
+   "at": "The question isn't",
+   "type": "headline",
+   "title": "The question isn't\nwhether AI can.",
+   "mark": {
+    "type": "strike",
+    "text": "whether AI can",
+    "at": "whether"
+   },
+   "note": "Strike through \"whether AI can\"."
+  },
+  {
+   "at": "It's which work",
+   "type": "headline",
+   "title": "Which work you\nhand it, and how\nyou check it.",
+   "red": "you check it.",
+   "mark": {
+    "type": "underline",
+    "text": "you check it",
+    "at": "check"
+   },
+   "note": "Punchline headline, underline on \"you check it\"."
+  },
+  {
+   "at": "A free",
+   "type": "cta",
+   "title": "What should you\nhand to AI?",
+   "button": "Book a free audit",
+   "sub": "Ravion Lab maps it out for your business.",
+   "note": "CTA button press."
+  }
+ ]
+}

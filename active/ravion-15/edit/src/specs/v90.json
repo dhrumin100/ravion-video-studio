@@ -1,0 +1,117 @@
+{
+  "id": "v90",
+  "title": "Santa's AI elves: a plain bakery becomes a Christmas movie",
+  "music": "sfx/music_xmas.wav",
+  "beats": [
+    {
+      "at": "Four AI elves",
+      "type": "media",
+      "full": true,
+      "tag": "SANTA'S AI ELVES",
+      "title": "4 AI elves.\n1 plain bakery.",
+      "red": "4 AI elves.",
+      "media": "media/v90/before.png",
+      "mediaKind": "image",
+      "caption": "Demo shop (AI-made photo)",
+      "credit": "Ravion Lab · Gemini 3 Pro Image",
+      "note": "The grey, peeling 'before' bakery fills the frame."
+    },
+    {
+      "at": "We built them",
+      "type": "cards",
+      "title": "One job each",
+      "red": "One job",
+      "items": [
+        {"label": "ELF 01", "text": "Scout", "at": "Each"},
+        {"label": "ELF 02", "text": "Writer", "at": "elf gets"},
+        {"label": "ELF 03", "text": "Artist", "at": "one"},
+        {"label": "ELF 04", "text": "Director", "at": "job", "hot": true}
+      ],
+      "note": "The four elves stamp in as cards."
+    },
+    {
+      "at": "The Scout reads",
+      "type": "chat",
+      "tag": "01 SCOUT",
+      "title": "The Scout\nreads the photo",
+      "red": "reads the photo",
+      "items": [
+        {"from": "Scout elf · Gemini 3.1 Pro", "text": "An old bakery with bread in the window and a bicycle outside.", "tag": "SCOUT", "at": "old bakery"}
+      ],
+      "media": "media/v90/before.png",
+      "mediaKind": "image",
+      "credit": "Real output from our run, 24 Dec 2026",
+      "note": "The Scout's real note appears over the before photo."
+    },
+    {
+      "at": "The Writer turns",
+      "type": "prompt",
+      "tag": "02 WRITER",
+      "title": "A 10-second\nChristmas story",
+      "red": "Christmas story",
+      "lines": [
+        {"text": "Christmas Eve at the Bakery", "at": "ten-second"},
+        {"text": "Warm light spills onto the snowy pavement", "at": "Christmas story"},
+        {"text": "as the old bakery prepares its final loaves.", "at": "story"}
+      ],
+      "credit": "Real output from our run · Gemini 3.1 Pro",
+      "note": "The Writer's real title and story type out."
+    },
+    {
+      "at": "The Artist repaints",
+      "type": "media",
+      "full": true,
+      "tag": "03 ARTIST",
+      "title": "Same shop.\nChristmas Eve.",
+      "red": "Christmas Eve.",
+      "media": "media/v90/wipe.mp4",
+      "mediaKind": "video",
+      "credit": "Real output · Gemini 3 Pro Image",
+      "note": "Wipe from the plain photo to the Artist's Christmas version."
+    },
+    {
+      "at": "the Director makes",
+      "type": "media",
+      "full": true,
+      "tag": "04 DIRECTOR",
+      "title": "Action.",
+      "red": "Action.",
+      "media": "media/v90/movie.mp4",
+      "mediaKind": "video",
+      "credit": "Real output · Veo 3.1",
+      "note": "The 8 s movie plays full frame; the voice pauses so it can breathe."
+    },
+    {
+      "at": "minutes",
+      "type": "stat",
+      "tag": "THE COST",
+      "value": "$3",
+      "label": "4 elves · 5 minutes · 0 designers",
+      "source": "Our run, 24 Dec 2026 (est. at list price)",
+      "note": "Real time and cost from run.json."
+    },
+    {
+      "at": "One elf, one job",
+      "type": "rows",
+      "tag": "HOW WE BUILD",
+      "title": "One elf, one job",
+      "red": "one job",
+      "items": [
+        {"text": "Scout reads the photo", "tag": "AI", "at": "One elf"},
+        {"text": "Writer writes the story", "tag": "AI", "at": "one job"},
+        {"text": "Artist paints the shop", "tag": "AI", "at": "how we build"},
+        {"text": "Director makes the movie", "tag": "AI", "at": "every agent"}
+      ],
+      "note": "The pipeline as numbered rows."
+    },
+    {
+      "at": "Comment the word",
+      "type": "cta",
+      "tag": "YOUR MOVE",
+      "title": "Want your shop\nnext?",
+      "button": "Comment XMAS",
+      "sub": "Free for the first 25 shops.",
+      "note": "Closing card with the keyword button."
+    }
+  ]
+}

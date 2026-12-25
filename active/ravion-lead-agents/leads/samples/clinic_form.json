@@ -1,0 +1,10 @@
+{
+  "_note": "Fictional sample lead for testing. example.com is a placeholder site, so the agent should mark most facts unknown.",
+  "channel": "website_form",
+  "received_at": "2026-12-24T18:40:00+05:30",
+  "contact_name": "Dr. Arjun Mehta",
+  "business_name": "Smile Studio Dental",
+  "email": "arjun@example.com",
+  "website": "https://example.com",
+  "message": "We miss a lot of calls after 7pm and on Sundays, and patients forget appointments. We have 3 dentists and 2 front desk staff. Interested in the free audit."
+}

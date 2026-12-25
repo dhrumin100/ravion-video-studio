@@ -1,0 +1,493 @@
+{
+ "id": "v11",
+ "title": "AI can find your next clients",
+ "beats": [
+  {
+   "at": "Finding new clients",
+   "type": "media",
+   "fill": true,
+   "tag": "01 THE PROBLEM",
+   "title": "Finding clients is\na full-time job.",
+   "red": "full-time job.",
+   "mark": {
+    "type": "underline",
+    "text": "full-time job.",
+    "at": "job"
+   },
+   "media": "media/v11/mk_308.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "HD clip: working a spreadsheet by a window"
+  },
+  {
+   "at": "but most small",
+   "type": "media",
+   "full": true,
+   "title": "Most small teams\nhave no one for it.",
+   "red": "no one",
+   "mark": {
+    "type": "circle",
+    "text": "no one",
+    "at": "anyone"
+   },
+   "media": "media/v11/mk_43270.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Full-frame: an owner handling it from a phone"
+  },
+  {
+   "at": "Here's what it",
+   "type": "prop",
+   "prop": "screen",
+   "title": "What it looks like",
+   "app": "Browser",
+   "badge": "By hand",
+   "items": [
+    {
+     "label": "Search",
+     "text": "cafés that need catering",
+     "at": "You search"
+    },
+    {
+     "label": "Website 1",
+     "text": "harborstreetcafe.example",
+     "at": "might need"
+    },
+    {
+     "label": "Website 2",
+     "text": "lakeviewstudio.example",
+     "at": "read their"
+    },
+    {
+     "label": "Website 3",
+     "text": "northsidegym.example",
+     "at": "websites"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "The cursor does the two manual chores one by one"
+  },
+  {
+   "at": "You write the",
+   "type": "media",
+   "full": true,
+   "title": "The same email.\n50 times.",
+   "red": "50 times.",
+   "media": "media/v11/mk_41183.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Full-frame hands typing an email"
+  },
+  {
+   "at": "Then you forget",
+   "type": "prop",
+   "prop": "phone",
+   "title": "Then you forget\nwho you emailed.",
+   "red": "forget",
+   "mark": {
+    "type": "strike",
+    "text": "who you emailed.",
+    "at": "emailed"
+   },
+   "chat": "Sent mail",
+   "chatSub": "This month",
+   "items": [
+    {
+     "kind": "text",
+     "out": true,
+     "text": "Hi, we help businesses like yours…",
+     "time": "Mon",
+     "pre": true
+    },
+    {
+     "kind": "text",
+     "out": true,
+     "text": "Hi, we help businesses like yours…",
+     "time": "Tue",
+     "pre": true
+    },
+    {
+     "kind": "text",
+     "out": true,
+     "text": "Hi, we help businesses like yours…",
+     "time": "Thu",
+     "at": "forget"
+    }
+   ],
+   "side": [
+    {
+     "label": "WAIT",
+     "text": "Did I email them?",
+     "hot": true,
+     "at": "who"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Identical sent emails stack up"
+  },
+  {
+   "at": "AI can now",
+   "type": "news",
+   "tag": "02 THE PROOF",
+   "title": "AI sales agents are here",
+   "items": [
+    {
+     "outlet": "HubSpot",
+     "date": "14 Apr 2026",
+     "headline": "HubSpot puts Growth Context to work with new HubSpot AEO, Smart Deal Progression, AI agents, and 100+ updates",
+     "image": "media/v11/news_hubspot.png",
+     "at": "AI can now"
+    },
+    {
+     "outlet": "Apollo",
+     "date": "15 Sep 2026",
+     "headline": "Apollo Named Flagship Data Partner for Hunter, Salesforce's New Outbound Sales Agent",
+     "image": "media/v11/news_apollo.png",
+     "at": "do most"
+    },
+    {
+     "outlet": "DestinationCRM",
+     "date": "16 Oct 2026",
+     "headline": "Salesforce Introduces Hunter, a Sales Agent",
+     "image": "media/v11/news_salesforce.png",
+     "at": "find businesses"
+    }
+   ],
+   "credit": "headlines: hubspot.com, apollo.io, destinationcrm.com",
+   "note": "Three real headlines fan in as a stack"
+  },
+  {
+   "at": "businesses that match",
+   "type": "prop",
+   "prop": "table",
+   "title": "It finds matching\nbusinesses",
+   "red": "matching",
+   "sheet": "Prospect list",
+   "sheetSub": "Example",
+   "cols": [
+    {
+     "name": "Business",
+     "w": 1.8
+    },
+    {
+     "name": "Type",
+     "w": 1.2
+    },
+    {
+     "name": "Fit score",
+     "w": 0.9,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Harbor Café",
+      "Food",
+      "92"
+     ],
+     "at": "businesses",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Lakeview Studio",
+      "Design",
+      "87"
+     ],
+     "at": "match"
+    },
+    {
+     "cells": [
+      "Greenfield & Co",
+      "Office",
+      "81"
+     ],
+     "at": "ideal"
+    },
+    {
+     "cells": [
+      "Northside Gym",
+      "Fitness",
+      "76"
+     ],
+     "at": "customer"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Prospect list fills with fit scores"
+  },
+  {
+   "at": "It can research",
+   "type": "prop",
+   "prop": "extract",
+   "tag": "03 HOW IT WORKS",
+   "title": "It researches\neach one",
+   "red": "each one",
+   "image": "media/v11/p_site.png",
+   "imagePos": "top",
+   "imageLabel": "Example website",
+   "items": [
+    {
+     "label": "BUSINESS",
+     "text": "Street café",
+     "at": "research"
+    },
+    {
+     "label": "OFFERS",
+     "text": "Catering",
+     "at": "one"
+    },
+    {
+     "label": "CHANGE",
+     "text": "2nd location",
+     "at": "from",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · example website, coffee photo from a Mixkit clip",
+   "note": "Website scanned into three facts"
+  },
+  {
+   "at": "their reviews",
+   "type": "media",
+   "title": "Reviews and\nrecent news",
+   "red": "recent news",
+   "media": "media/v11/hs_research_crop.mp4",
+   "mediaKind": "video",
+   "caption": "HubSpot demo: agent research panel",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Real product footage of recent company news"
+  },
+  {
+   "at": "Then it writes",
+   "type": "proof",
+   "title": "Then it writes\nthe first message",
+   "kind": "doc",
+   "source": "HubSpot",
+   "date": "Checked 22 Dec 2026",
+   "headline": "Prospecting Agent",
+   "quote": "researches accounts, finds the right contacts, and drafts personalized outreach",
+   "url": "hubspot.com/products/sales/ai-prospecting-agent",
+   "media": "media/v11/hubspot.png",
+   "mediaKind": "image",
+   "credit": "hubspot.com product page",
+   "focus": {
+    "x": 0.01,
+    "y": 0.455,
+    "w": 0.47,
+    "h": 0.21,
+    "at": "writes"
+   },
+   "note": "Official product page: drafts personalized outreach"
+  },
+  {
+   "at": "mentions something real",
+   "type": "media",
+   "title": "With a real detail",
+   "red": "real detail",
+   "media": "media/v11/hs_email_crop.mp4",
+   "mediaKind": "video",
+   "caption": "Drafted outreach email (HubSpot demo)",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Demo draft that opens on a funding round"
+  },
+  {
+   "at": "not a generic",
+   "type": "prop",
+   "prop": "phone",
+   "title": "Not a generic\ntemplate",
+   "red": "generic",
+   "chat": "Drafts",
+   "chatSub": "To: Harbor Café",
+   "items": [
+    {
+     "kind": "text",
+     "from": "Template",
+     "text": "Dear Sir/Madam, we offer services…",
+     "pre": true
+    },
+    {
+     "kind": "text",
+     "out": true,
+     "from": "Personal draft",
+     "text": "Saw your second location just opened. Congrats!",
+     "hot": true,
+     "at": "generic"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Template against a personal draft"
+  },
+  {
+   "at": "You read it",
+   "type": "media",
+   "title": "You read it.\nYou hit send.",
+   "red": "You hit send.",
+   "media": "media/v11/hs_review_crop.mp4",
+   "mediaKind": "video",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "caption": "Review the draft before it goes",
+   "note": "Draft email open for review"
+  },
+  {
+   "at": "and it keeps",
+   "type": "media",
+   "tag": "04 AFTER YOU SEND",
+   "title": "It keeps going",
+   "media": "media/v11/hs_accounts_crop.mp4",
+   "mediaKind": "video",
+   "caption": "HubSpot Prospecting Agent: agent home and accounts",
+   "credit": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Product footage of the agent dashboard and account list"
+  },
+  {
+   "at": "who replied",
+   "type": "prop",
+   "prop": "table",
+   "title": "Tracks replies,\ndrafts follow-ups",
+   "red": "follow-ups",
+   "sheet": "Outreach",
+   "sheetSub": "Example",
+   "cols": [
+    {
+     "name": "Business",
+     "w": 1.7
+    },
+    {
+     "name": "Replied",
+     "w": 1,
+     "chip": true
+    },
+    {
+     "name": "Follow-up",
+     "w": 1
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Harbor Café",
+      "Yes",
+      "—"
+     ],
+     "at": "replied"
+    },
+    {
+     "cells": [
+      "Lakeview Studio",
+      "No",
+      "—→Drafted"
+     ],
+     "at": "who didn't",
+     "flipAfter": 1.6,
+     "hot": true
+    },
+    {
+     "cells": [
+      "Greenfield & Co",
+      "No",
+      "—→Drafted"
+     ],
+     "at": "didn't",
+     "flipAfter": 1.8,
+     "hot": true
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Reply status lands, then follow-ups flip to Drafted"
+  },
+  {
+   "at": "It can book",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Book the call into\nyour calendar",
+   "red": "your calendar",
+   "app": "Calendar",
+   "badge": "Example",
+   "items": [
+    {
+     "label": "Meeting",
+     "text": "Intro call · Harbor Café",
+     "at": "book"
+    },
+    {
+     "label": "When",
+     "text": "Tuesday, 10:00",
+     "at": "call"
+    },
+    {
+     "label": "Invite",
+     "text": "owner@harborstreetcafe.example",
+     "at": "straight"
+    }
+   ],
+   "button": "Add to calendar",
+   "buttonAt": "calendar",
+   "done": "Booked",
+   "credit": "Illustration",
+   "note": "Booking form fills and confirms"
+  },
+  {
+   "at": "This isn't spam",
+   "type": "media",
+   "tag": "05 YOUR MOVE",
+   "title": "This isn't spam.",
+   "red": "spam.",
+   "mark": {
+    "type": "strike",
+    "text": "spam.",
+    "at": "spam"
+   },
+   "note": "Full-frame: someone smiling at a message; \"spam\" struck out",
+   "full": true,
+   "media": "media/v11/mk_41174.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)"
+  },
+  {
+   "at": "It's a research",
+   "type": "proof",
+   "title": "Relevance gets replies",
+   "kind": "article",
+   "source": "Hunter.io (email-finder company)",
+   "date": "2026 report",
+   "headline": "State of Email Outreach 2026 Report",
+   "quote": "Emails with two custom attributes see a +56% higher reply rate than non-personalized emails",
+   "stat": {
+    "value": "+56%",
+    "label": "reply rate"
+   },
+   "url": "hunter.io/the-state-of-cold-email",
+   "media": "media/v11/hunter_56.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "The right person",
+     "at": "right person"
+    },
+    {
+     "text": "Sent by you",
+     "at": "sent by"
+    }
+   ],
+   "credit": "hunter.io/the-state-of-cold-email",
+   "focus": {
+    "x": 0.345,
+    "y": 0.755,
+    "w": 0.22,
+    "h": 0.13,
+    "at": "right person"
+   },
+   "note": "Red box on \"+56% higher reply rate\" (personalised vs non-personalised)"
+  },
+  {
+   "at": "Who would you",
+   "type": "cta",
+   "title": "Who would you love\nto have as a client?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card"
+  }
+ ]
+}

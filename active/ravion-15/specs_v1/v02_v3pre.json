@@ -1,0 +1,409 @@
+{
+ "id": "v02",
+ "title": "AI can hear a breakdown coming",
+ "beats": [
+  {
+   "at": "Your machine makes",
+   "type": "prop",
+   "prop": "wave",
+   "title": "A strange noise,\nfor weeks",
+   "tag": "01 THE PROBLEM",
+   "red": "for weeks",
+   "mark": {
+    "type": "underline",
+    "text": "for weeks",
+    "at": "weeks"
+   },
+   "source": "Machine · microphone",
+   "idle": "Running",
+   "alert": "New noise",
+   "items": [
+    {
+     "label": "Week 1",
+     "text": "A strange new rattle",
+     "at": "strange",
+     "hot": true,
+     "mark": "Rattle"
+    },
+    {
+     "label": "Week 3",
+     "text": "Still running. Louder.",
+     "at": "weeks"
+    },
+    {
+     "label": "Then",
+     "text": "It breaks.",
+     "at": "breaks"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: live audio from a machine; the signal turns red on the noise."
+  },
+  {
+   "at": "but nobody's",
+   "type": "media",
+   "fill": true,
+   "title": "Nobody is really\nlistening",
+   "media": "media/v02/mk_2250.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A machine left running",
+   "note": "HD close-up of a machine running with no one there; circle on \"listening\".",
+   "red": "listening",
+   "mark": {
+    "type": "circle",
+    "text": "listening",
+    "at": "listening"
+   }
+  },
+  {
+   "at": "AI can now",
+   "type": "news",
+   "title": "AI can now hear\nthe difference",
+   "items": [
+    {
+     "outlet": "CarExpert",
+     "date": "14 Dec 2026",
+     "headline": "Mechanics \"not safe from AI\" as ChatGPT correctly identifies car faults",
+     "at": "AI"
+    },
+    {
+     "outlet": "Clash Report",
+     "date": "14 Dec 2026",
+     "headline": "Researcher Says OpenAI’s Astra Diagnosed 5 of 6 Broken Cars by Sound",
+     "image": "media/v02/news_clash.png",
+     "at": "hear"
+    }
+   ],
+   "note": "CarExpert headline lands, then the Clash Report screenshot on top on \"hear\"."
+  },
+  {
+   "at": "Someone gave",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "atareh",
+   "handle": "@atareh",
+   "avatar": "media/v02/avatar.jpg",
+   "date": "13 Dec 2026",
+   "text": "… I gave Astra 6.3 audio from a car and asked it to diagnose what was wrong with just the audio … I did this with 5 others, and it diagnosed 4/5 correctly …",
+   "views": "5.8M",
+   "likes": "18K",
+   "url": "x.com/atareh/status/2132229301802295714",
+   "media": "media/v02/listen.mp4",
+   "mediaKind": "video",
+   "credit": "source: x.com/atareh",
+   "caption": "",
+   "note": "The original post rebuilt, demo clip playing."
+  },
+  {
+   "at": "with the sound",
+   "type": "prop",
+   "prop": "wave",
+   "title": "What it was given",
+   "source": "Broken car · recording",
+   "idle": "Playing",
+   "alert": "Audio only",
+   "items": [
+    {
+     "label": "Given",
+     "text": "Sound only",
+     "at": "sound only",
+     "hot": true,
+     "mark": "Sound"
+    },
+    {
+     "label": "Not given",
+     "text": "No picture",
+     "at": "no picture"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: the recording playing; sound only, no picture."
+  },
+  {
+   "at": "and it named",
+   "type": "proof",
+   "title": "5 of 6 faults named",
+   "kind": "video",
+   "source": "@atareh on X",
+   "date": "13 Dec 2026",
+   "headline": "Blind test: what it heard vs the actual fault",
+   "quote": "it diagnosed 4/5 correctly",
+   "url": "x.com/atareh/status/2132229301802295714",
+   "media": "media/v02/score.mp4",
+   "mediaKind": "video",
+   "items": [
+    {
+     "text": "1 first test + 4 of 5 more",
+     "at": "five of them"
+    }
+   ],
+   "note": "Score table from the test plays: what it heard vs the actual fault."
+  },
+  {
+   "at": "Now think about",
+   "type": "media",
+   "fill": true,
+   "title": "Now think about\nyour business",
+   "media": "media/v02/mk_17675.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Machinery at work",
+   "note": "HD clip of production machinery.",
+   "tag": "03 IN YOUR BUSINESS",
+   "red": "your business"
+  },
+  {
+   "at": "a small microphone",
+   "type": "prop",
+   "prop": "flow",
+   "title": "One small\nmicrophone",
+   "red": "microphone",
+   "items": [
+    {
+     "label": "Microphone",
+     "text": "By the compressor",
+     "at": "microphone"
+    },
+    {
+     "label": "AI",
+     "text": "Learns its normal sound",
+     "at": "compressor"
+    },
+    {
+     "label": "Alert",
+     "text": "Rhythm changed",
+     "at": "and alert"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: microphone to AI to alert."
+  },
+  {
+   "at": "its rhythm changes",
+   "type": "proof",
+   "title": "Already studied",
+   "kind": "article",
+   "source": "Fraunhofer IKTS",
+   "date": "CompWatch project",
+   "headline": "CompWatch – Automatic monitoring of compressors for highly efficient maintenance",
+   "quote": "The aim is the early detection of possible failures",
+   "url": "ikts.fraunhofer.de (CompWatch)",
+   "media": "media/v02/ikts_crop.png",
+   "mediaKind": "image",
+   "focus": {
+    "x": 0.52,
+    "y": 0.91,
+    "w": 0.47,
+    "h": 0.08,
+    "at": "rhythm"
+   },
+   "note": "Fraunhofer page with acoustic sensors; scroll to the \"early detection\" line."
+  },
+  {
+   "at": "A note to",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Before the line\nstops",
+   "red": "stops",
+   "time": "6:40",
+   "items": [
+    {
+     "app": "Machine monitor",
+     "title": "Compressor",
+     "text": "Sounds different today",
+     "at": "note",
+     "hot": true
+    },
+    {
+     "app": "Machine monitor",
+     "title": "Please check it",
+     "text": "Line is still running",
+     "at": "technician"
+    },
+    {
+     "app": "Calendar",
+     "title": "Service booked",
+     "text": "Today, 12:30",
+     "at": "not after"
+    }
+   ],
+   "side": [
+    {
+     "label": "Warning",
+     "text": "Before the stop",
+     "at": "before",
+     "hot": true
+    },
+    {
+     "label": "Not",
+     "text": "After it",
+     "at": "not after"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: an example alert reaches the technician."
+  },
+  {
+   "at": "and it's not",
+   "type": "media",
+   "fill": true,
+   "title": "Not just\nfactories",
+   "media": "media/v02/mk_14631.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A plant from above",
+   "note": "Aerial HD clip of a plant; strike through \"factories\".",
+   "red": "factories",
+   "mark": {
+    "type": "strike",
+    "text": "factories",
+    "at": "factories"
+   }
+  },
+  {
+   "at": "The cold room",
+   "type": "media",
+   "fill": true,
+   "title": "The cold room\nin a restaurant",
+   "media": "media/v02/mk_40518.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Inside a fridge",
+   "note": "HD view from inside a fridge as the door opens.",
+   "red": "cold room"
+  },
+  {
+   "at": "the delivery van",
+   "type": "prop",
+   "prop": "wave",
+   "title": "The van making\nthat noise again",
+   "red": "that noise",
+   "source": "Delivery van · microphone",
+   "idle": "On the road",
+   "alert": "That noise again",
+   "items": [
+    {
+     "label": "Morning",
+     "text": "Delivery round starts",
+     "at": "delivery van"
+    },
+    {
+     "label": "10:40",
+     "text": "The rattle is back",
+     "at": "noise",
+     "hot": true,
+     "mark": "Rattle"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: the van microphone catches the rattle again."
+  },
+  {
+   "at": "The coffee machine",
+   "type": "media",
+   "full": true,
+   "title": "The coffee machine\nyour cafe runs on",
+   "media": "media/v02/mk_41865.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "",
+   "note": "Full-frame vertical HD clip of an espresso pour.",
+   "red": "coffee machine",
+   "mark": {
+    "type": "circle",
+    "text": "coffee machine",
+    "at": "coffee machine"
+   }
+  },
+  {
+   "at": "It won't replace",
+   "type": "media",
+   "fill": true,
+   "title": "It won't replace\nyour technician",
+   "media": "media/v02/mk_4716.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "The technician still fixes it",
+   "note": "HD clip of a technician working on an engine.",
+   "tag": "04 WHAT IT UNLOCKS",
+   "red": "technician"
+  },
+  {
+   "at": "It just tells",
+   "type": "headline",
+   "title": "It tells them\nwhere to look\nearlier",
+   "red": "earlier",
+   "mark": {
+    "type": "underline",
+    "text": "earlier",
+    "at": "earlier"
+   },
+   "media": "media/v02/ikts_sensors.png",
+   "mediaKind": "image",
+   "credit": "source: ikts.fraunhofer.de (© Fraunhofer IKTS)",
+   "caption": "Sensor positions on a compressor",
+   "note": "Labelled sensors show \"where to look\"."
+  },
+  {
+   "at": "Most breakdowns",
+   "type": "prop",
+   "prop": "table",
+   "title": "Breakdowns often\nmake a noise first",
+   "tag": "05 YOUR MOVE",
+   "red": "noise first",
+   "sheet": "Listening · 4 machines",
+   "sheetSub": "Example",
+   "cols": [
+    "Machine",
+    {
+     "name": "Status",
+     "chip": true,
+     "w": 0.6
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Compressor",
+      "OK→At risk"
+     ],
+     "at": "Most",
+     "hot": true,
+     "flipAfter": 1.3
+    },
+    {
+     "cells": [
+      "Cold room fridge",
+      "OK"
+     ],
+     "at": "breakdowns"
+    },
+    {
+     "cells": [
+      "Delivery van",
+      "OK→At risk"
+     ],
+     "at": "make",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Coffee machine",
+      "OK"
+     ],
+     "at": "noise"
+    }
+   ],
+   "credit": "Illustration",
+   "note": "Designed: four machines being listened to; the noisy ones flip to at risk."
+  },
+  {
+   "at": "Now something can",
+   "type": "brand",
+   "sub": "Now something can hear it.",
+   "note": "Ravion Lab end card."
+  }
+ ]
+}

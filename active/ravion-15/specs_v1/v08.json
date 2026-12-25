@@ -1,0 +1,35 @@
+{
+ "id": "v08",
+ "title": "Leads you forgot",
+ "beats": [
+  {"at":"Most businesses","type":"headline","tag":"01 THE PROBLEM","title":"You don't lose\nleads to rivals.","mark":{"type":"strike","text":"rivals","at":"competitors"}},
+  {"at":"but they lose","type":"headline","title":"You lose them\nto forgetting.","red":"forgetting.","mark":{"type":"circle","text":"forgetting","at":"forgetting"}},
+  {"at":"Someone asks","type":"cards","title":"One week of leads","items":[
+   {"label":"MONDAY","text":"Home loan","at":"home loan"},
+   {"label":"TUESDAY","text":"Property inquiry","at":"property"},
+   {"label":"WEDNESDAY","text":"Quote request","at":"quote"}]},
+  {"at":"By Friday","type":"stat","tag":"02 THE PROOF","title":"By Friday,\nwho replied?","value":"23%","label":"of firms never answered a web lead","source":"HBR, Mar 2011 · 2,241 US firms audited"},
+  {"at":"AI can now watch","type":"proof","title":"Speed decides","kind":"article","source":"Harvard Business Review","date":"Mar 2011","headline":"The Short Life of Online Sales Leads","quote":"most companies are not responding nearly fast enough.","stat":{"value":"~7x","label":"likelier to qualify: contact within 1h"},"url":"hbr.org/2011/03/the-short-life-of-online-sales-leads","media":"media/v08/hbr_top.png","mediaKind":"image","items":[{"text":"1.25M US sales leads studied","at":"every lead"}]},
+  {"at":"it drafts","type":"chat","tag":"03 IN YOUR BUSINESS","title":"No reply in 3 days?\nDraft ready.","items":[
+   {"from":"Priya","text":"Can you tell me about a home loan?","tag":"3 DAYS AGO","at":"drafts"},
+   {"from":"AI draft","text":"Hi Priya, shall I share the home loan details?","tag":"YOU SEND","at":"polite follow"}]},
+  {"at":"and it ranks","type":"rows","title":"Every morning,\nranked","items":[
+   {"text":"Priya · home loan","at":"ranks"},
+   {"text":"Rahul · property visit","at":"your leads"},
+   {"text":"Meena · price quote","at":"morning"}]},
+  {"at":"so you call","type":"headline","title":"Call the hottest\nfirst.","red":"hottest","mark":{"type":"underline","text":"hottest","at":"hottest"}},
+  {"at":"And for businesses","type":"headline","title":"Paperwork?\nIt does more.","sub":"Loans. Property deals.","subAt":"loans","mark":{"type":"underline","text":"more","at":"even more"}},
+  {"at":"It can track","type":"rows","title":"Documents still\nmissing","items":[
+   {"text":"Priya · ID proof","at":"documents"},
+   {"text":"Priya · salary slips","at":"each customer"},
+   {"text":"Send a reminder","tag":"AUTOMATE","at":"remind"}]},
+  {"at":"It can tell","type":"cards","title":"Stuck deals,\nand why","items":[
+   {"label":"HOME LOAN","text":"No bank statement","at":"which deals"},
+   {"label":"PROPERTY","text":"No visit date","at":"stuck"},
+   {"label":"QUOTE","text":"Waiting for approval","at":"why","hot":true}]},
+  {"at":"The lead was","type":"headline","tag":"04 YOUR MOVE","title":"The lead was\nnever lost.","red":"never lost.","mark":{"type":"underline","text":"never lost","at":"never lost"}},
+  {"at":"It was just","type":"chat","title":"Just waiting\nfor a reply","items":[
+   {"from":"Customer","text":"Any update on my quote?","tag":"UNREAD","at":"inbox"}]},
+  {"at":"How many leads","type":"cta","title":"How many leads\ndid you forget\nthis month?","button":"Comment it","sub":"We'll DM you a link."}
+ ]
+}

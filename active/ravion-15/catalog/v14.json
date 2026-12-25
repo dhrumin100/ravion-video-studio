@@ -1,0 +1,248 @@
+{
+ "id": "v14",
+ "title": "AI still needs a manager",
+ "total": 67.76,
+ "pct": 93,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 2.42,
+   "chapter": "01 THE SHIFT",
+   "said": "You can leave AI working overnight now.",
+   "type": "proof",
+   "screen": "Leave AI working overnight. · Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "assets": [
+    "media/v14/anthropic.mp4"
+   ],
+   "src": "anthropic.com/claude-opus-5-6-and-sonnet-5-6 · anthropic.com (official announcement video) · Anthropic",
+   "note": "Anthropic announcement card with its official video and the 24-hour tester quote.",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 2.42,
+   "end": 4.27,
+   "chapter": "01 THE SHIFT",
+   "said": "But it still needs a manager.",
+   "type": "proof",
+   "screen": "It still needs a manager. · Your AI agent can be a teammate. But it still needs a boss",
+   "assets": [
+    "media/v14/fortune.png"
+   ],
+   "src": "fortune.com/2026/08/04/your-ai-agent-needs-a-boss-is-a-teammate/ · fortune.com (commentary) · Fortune (commentary)",
+   "note": "Real Fortune headline: it still needs a boss.",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 3,
+   "start": 4.27,
+   "end": 6.609999999999999,
+   "chapter": "02 IN YOUR BUSINESS",
+   "said": "Here's what that means for your business.",
+   "type": "news",
+   "screen": "Agents now run for longer · AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure · Prefect Buys ThruWire to Add Checkpoint",
+   "assets": [
+    "media/v14/metr.png",
+    "media/v14/news-prefect.png"
+   ],
+   "src": "metr.org · unite.ai · METR 20 Nov 2026 · Unite.AI 30 Nov 2026",
+   "note": "Two real headlines about long-running agents stack up.",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 4,
+   "start": 6.609999999999999,
+   "end": 11.129999999999999,
+   "chapter": "02 IN YOUR BUSINESS",
+   "said": "AI is great at the jobs that have a clear finish line.",
+   "type": "prop",
+   "screen": "[designed screen] · A clear finish line · Competitor research · 20 companies, 1 table · Tomorrow, 8:00",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: a job brief fills itself in and the job starts.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 5,
+   "start": 11.129999999999999,
+   "end": 19.69,
+   "chapter": "02 IN YOUR BUSINESS",
+   "said": "Research 20 competitors, turn last month's bills into a report. Draft follow -ups for every quiet lead,",
+   "type": "prop",
+   "screen": "[designed table] · Jobs like these",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: three jobs land in a queue and their status flips.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 6,
+   "start": 19.69,
+   "end": 21.98,
+   "chapter": "03 THE MANAGER",
+   "said": "but it needs three things from you.",
+   "type": "media",
+   "screen": "It needs three things from you",
+   "assets": [
+    "media/v14/mk_1749.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip of hands typing a brief.",
+   "caption": "Setting up the job",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 7,
+   "start": 21.98,
+   "end": 27.78,
+   "chapter": "03 THE MANAGER",
+   "said": "What done looks like. What it's allowed to touch. And when it has to stop and ask you.",
+   "type": "prop",
+   "screen": "[designed flow] · Your three rules · 20 firms, one table · Read the web. No sending. · Money, or anything unsure",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: the three rules light up as connected steps.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 8,
+   "start": 27.78,
+   "end": 30.560000000000002,
+   "chapter": "03 THE MANAGER",
+   "said": "Get that wrong, and you get surprises.",
+   "type": "prop",
+   "screen": "[designed notify] · Or you get surprises. · To your whole contact list · \"Old clients\" is gone · $480, nobody approved it",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: a lock screen of overnight surprises.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 9,
+   "start": 30.560000000000002,
+   "end": 37.45,
+   "chapter": "04 THE PROOF",
+   "said": "In one test, OpenAI's GPT-6.3 Astra marked a job complete,",
+   "type": "proof",
+   "screen": "OpenAI's GPT-6.3 Astra · GPT-6.3 Astra called 30 jobs complete. We checked every file",
+   "assets": [
+    "media/v14/test.png"
+   ],
+   "src": "kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/ · kingy.ai (Curtis Pyke) · Kingy AI test",
+   "note": "Test article; red box on the COMPLETE tag.",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 10,
+   "start": 37.45,
+   "end": 41.27,
+   "chapter": "04 THE PROOF",
+   "said": "then admitted in the same reply that part of it was never checked.",
+   "type": "media",
+   "screen": "Same reply: \"unverified\"",
+   "assets": [
+    "media/v14/kingy_reply.png"
+   ],
+   "src": "kingy.ai (Curtis Pyke)",
+   "note": "Zoom stays on the article; red box on the \"remain unverified\" line.",
+   "caption": "All 30 jobs passed testers' later checks",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 11,
+   "start": 41.27,
+   "end": 44.93,
+   "chapter": "05 YOUR MOVE",
+   "said": "Get it right, and you have help that works while you sleep.",
+   "type": "prop",
+   "screen": "[designed notify] · Or help that works while you sleep. · 20 competitors, 2 gaps flagged · 3 items for you to check · Nothing sent without your yes",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: the good morning version, results waiting.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 12,
+   "start": 44.93,
+   "end": 52.17,
+   "chapter": "05 YOUR MOVE",
+   "said": "It researches and drafts all night, and never pays, sends, or deletes without your yes.",
+   "type": "prop",
+   "screen": "[designed table] · The night shift",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: AI finishes research and drafts; pay, send and delete wait for you.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 52.17,
+   "end": 55.57,
+   "chapter": "05 YOUR MOVE",
+   "said": "The question isn't whether AI can do the work.",
+   "type": "media",
+   "screen": "The question isn't whether AI can.",
+   "assets": [
+    "media/v14/mk_1728.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD close-up of code being written; strike through \"whether AI can\".",
+   "caption": "AI-era work on screen",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 14,
+   "start": 55.57,
+   "end": 59.13,
+   "chapter": "05 YOUR MOVE",
+   "said": "It's which work you hand it and how you check it.",
+   "type": "prop",
+   "screen": "[designed flow] · Which work, and how you check it. · The right job · Does the work · Before it counts",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Designed: pick, delegate, check.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 15,
+   "start": 59.13,
+   "end": 67.76,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word manager, and we'll DM you a free Ravion Lab audit. We'll map it out for your business.",
+   "type": "cta",
+   "screen": "What should you hand to AI?",
+   "assets": [],
+   "src": "",
+   "note": "CTA button press.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

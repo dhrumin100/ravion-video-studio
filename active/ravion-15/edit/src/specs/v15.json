@@ -1,0 +1,550 @@
+{
+ "id": "v15",
+ "title": "Stop overpaying for AI",
+ "beats": [
+  {
+   "at": "Same job",
+   "type": "prop",
+   "prop": "table",
+   "title": "Your AI bill:\n$3 or $40?",
+   "credit": "Illustration · example prices",
+   "tag": "01 THE GAP",
+   "red": "$3 or $40?",
+   "sheet": "One job, two AIs",
+   "sheetSub": "Cost",
+   "rowH": 220,
+   "cols": [
+    {
+     "name": "Model",
+     "w": 1.6
+    },
+    {
+     "name": "Cost",
+     "w": 1.2
+    },
+    {
+     "name": "Job",
+     "w": 1.2,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "AI one",
+      "$3",
+      "Done"
+     ],
+     "at": "$3"
+    },
+    {
+     "cells": [
+      "AI two",
+      "$40",
+      "Done"
+     ],
+     "at": "$40",
+     "hot": true
+    }
+   ],
+   "note": "Designed: the same job logged twice, at $3 and $40."
+  },
+  {
+   "at": "And the expensive",
+   "type": "media",
+   "fill": true,
+   "title": "Expensive isn't\nalways better",
+   "media": "media/v15/mk_23282.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "red": "always better",
+   "mark": {
+    "type": "underline",
+    "text": "always better",
+    "at": "better"
+   },
+   "caption": "Where the models run",
+   "note": "HD data-centre clip behind the turn line."
+  },
+  {
+   "at": "In one coding",
+   "type": "proof",
+   "tag": "02 THE PROOF",
+   "title": "OpenAI's\nGPT-6.2 Sol",
+   "kind": "doc",
+   "source": "Vals AI",
+   "date": "21 Dec 2026",
+   "headline": "Vibe Code Bench v1.1.1: building web apps from scratch",
+   "url": "vals.ai/benchmarks/vibe-code",
+   "media": "media/v15/vals.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Same set of coding tasks",
+     "at": "coding test"
+    },
+    {
+     "text": "GPT-6.2 Sol: $3.23 a test, 79.48%",
+     "at": "about $3"
+    }
+   ],
+   "credit": "vals.ai/benchmarks/vibe-code",
+   "focus": {
+    "x": 0.81,
+    "y": 0.38,
+    "w": 0.16,
+    "h": 0.24,
+    "at": "about $3"
+   },
+   "note": "Real Vals leaderboard rows (ranks 7 and 11 cropped together); red box on $3.23",
+   "red": "GPT-6.2 Sol"
+  },
+  {
+   "at": "GPT-6 Astra",
+   "type": "stat",
+   "title": "GPT-6 Astra:\n12x the price.",
+   "value": "$38.51",
+   "label": "Scored 77.53%. GPT-6.2 Sol: 79.48%",
+   "source": "Vals AI, Vibe Code Bench, 21 Dec 2026",
+   "red": "12x the price.",
+   "media": "media/v15/vals.png",
+   "mediaKind": "image",
+   "credit": "vals.ai/benchmarks/vibe-code",
+   "focus": {
+    "x": 0.8,
+    "y": 0.71,
+    "w": 0.18,
+    "h": 0.26,
+    "at": "$40"
+   },
+   "note": "Big $38.51 over the same table; red box moves to the $38.51 row"
+  },
+  {
+   "at": "And free open",
+   "type": "post",
+   "network": "X",
+   "name": "Epoch AI",
+   "handle": "@EpochAIResearch",
+   "avatar": "media/v15/epoch_avatar.jpg",
+   "date": "29 May 2026",
+   "text": "We took another look at the capability gap between open-weight and proprietary models. Since the start of the year, open-weight models have lagged the state of the art by four months.",
+   "views": "354K",
+   "likes": "811",
+   "media": "media/v15/epoch_chart.jpg",
+   "mediaKind": "image",
+   "url": "https://x.com/EpochAIResearch/status/2060451576779886942",
+   "credit": "x.com/EpochAIResearch (chart CC-BY Epoch AI)",
+   "note": "Real Epoch AI post with its chart: pink open models trail teal closed ones"
+  },
+  {
+   "at": "few months",
+   "type": "proof",
+   "title": "A few months behind",
+   "kind": "article",
+   "source": "Epoch AI",
+   "date": "29 May 2026",
+   "headline": "Open models lag state-of-the-art closed models by 4 months",
+   "url": "epoch.ai/data-insights/open-closed-eci-gap",
+   "media": "media/v15/epoch_quote.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Free to download",
+     "at": "behind"
+    },
+    {
+     "text": "About 4 months behind",
+     "at": "the best"
+    }
+   ],
+   "credit": "epoch.ai/data-insights/open-closed-eci-gap",
+   "focus": {
+    "x": 0.04,
+    "y": 0.33,
+    "w": 0.5,
+    "h": 0.17,
+    "at": "behind"
+   },
+   "note": "Epoch's own sentence; red box on 'average of four months'"
+  },
+  {
+   "at": "around a 10th",
+   "type": "media",
+   "title": "A fraction of\nthe price",
+   "red": "the price",
+   "media": "media/v15/aa_cost.png",
+   "mediaKind": "image",
+   "caption": "DeepSeek: $0.43 a task",
+   "credit": "artificialanalysis.ai/agents/coding-agents",
+   "focus": {
+    "x": 0.1,
+    "y": 0.83,
+    "w": 0.13,
+    "h": 0.1,
+    "at": "10th"
+   },
+   "note": "Artificial Analysis cost-per-task chart; red box on DeepSeek's $0.43 bar"
+  },
+  {
+   "at": "Now you're probably",
+   "type": "prop",
+   "prop": "phone",
+   "title": "You might think",
+   "credit": "Illustration",
+   "tag": "03 YOUR BUSINESS",
+   "chat": "Your thoughts",
+   "chatSub": "Right now",
+   "items": [
+    {
+     "kind": "text",
+     "from": "You",
+     "out": true,
+     "text": "I just pay for ChatGPT.",
+     "at": "I just pay"
+    },
+    {
+     "kind": "text",
+     "from": "You",
+     "out": true,
+     "text": "So this isn't my problem.",
+     "at": "so this"
+    }
+   ],
+   "side": [
+    {
+     "label": "Today",
+     "text": "One flat monthly plan",
+     "at": "thinking"
+    },
+    {
+     "label": "Later",
+     "text": "A bill for every task",
+     "at": "problem",
+     "hot": true
+    }
+   ],
+   "note": "Designed: the objection typed out on a phone."
+  },
+  {
+   "at": "It will be",
+   "type": "media",
+   "fill": true,
+   "title": "It will be.",
+   "media": "media/v15/mk_918.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "red": "will be.",
+   "mark": {
+    "type": "circle",
+    "text": "will be.",
+    "at": "will be"
+   },
+   "caption": "A busy open office",
+   "note": "HD office clip; red circle on \"will be.\""
+  },
+  {
+   "at": "part of your",
+   "type": "news",
+   "title": "AI bills are news",
+   "items": [
+    {
+     "outlet": "Fortune",
+     "date": "9 Aug 2026",
+     "headline": "Why every company wants an AI model router right now",
+     "image": "media/v15/fortune.png",
+     "at": "part of"
+    },
+    {
+     "outlet": "NPR",
+     "date": "15 Jul 2026",
+     "headline": "American AI is expensive. Some startups are turning to cheap Chinese models",
+     "image": "media/v15/npr.png",
+     "at": "business"
+    }
+   ],
+   "credit": "fortune.com · npr.org",
+   "note": "Two real headlines fan in as the voice says AI runs part of your business"
+  },
+  {
+   "at": "like reading bills",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Work AI can run",
+   "credit": "Illustration",
+   "items": [
+    {
+     "label": "Money",
+     "text": "Reading bills",
+     "at": "reading bills"
+    },
+    {
+     "label": "Inbox",
+     "text": "Sorting messages",
+     "at": "sorting messages"
+    },
+    {
+     "label": "Sales",
+     "text": "Following up leads",
+     "at": "following up"
+    }
+   ],
+   "note": "Designed: three everyday jobs connect into one pipeline."
+  },
+  {
+   "at": "you pay for",
+   "type": "prop",
+   "prop": "notify",
+   "title": "You pay each time",
+   "credit": "Illustration · example prices",
+   "red": "each time",
+   "time": "9:00",
+   "items": [
+    {
+     "app": "AI usage",
+     "title": "Bill read · $0.04",
+     "text": "Charged per task",
+     "at": "you pay"
+    },
+    {
+     "app": "AI usage",
+     "title": "Message sorted · $0.01",
+     "text": "And the next one",
+     "at": "every task"
+    },
+    {
+     "app": "AI usage",
+     "title": "Lead follow-up · $0.06",
+     "text": "Again tomorrow",
+     "hot": true,
+     "at": "every day"
+    }
+   ],
+   "note": "Designed: small charges stacking up on a lock screen."
+  },
+  {
+   "at": "and most of",
+   "type": "prop",
+   "prop": "table",
+   "title": "Most tasks don't\nneed the smartest",
+   "credit": "Illustration",
+   "red": "the smartest",
+   "mark": {
+    "type": "strike",
+    "text": "the smartest",
+    "at": "smartest"
+   },
+   "sheet": "Your tasks",
+   "sheetSub": "Smartest model needed?",
+   "rowH": 150,
+   "cols": [
+    {
+     "name": "Task",
+     "w": 2.4
+    },
+    {
+     "name": "Needed?",
+     "w": 1,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Sort an email",
+      "No"
+     ],
+     "at": "most"
+    },
+    {
+     "cells": [
+      "Read an invoice",
+      "No"
+     ],
+     "at": "tasks"
+    },
+    {
+     "cells": [
+      "Tag a message",
+      "No"
+     ],
+     "at": "don't"
+    },
+    {
+     "cells": [
+      "Write a proposal",
+      "Yes"
+     ],
+     "at": "smartest"
+    }
+   ],
+   "note": "Designed: a task sheet where most rows say no."
+  },
+  {
+   "at": "Sorting an email",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Match the model",
+   "credit": "Illustration",
+   "tag": "04 THE MATCH",
+   "items": [
+    {
+     "label": "Task",
+     "text": "Sorting an email",
+     "at": "Sorting"
+    },
+    {
+     "label": "AI",
+     "text": "A small, cheap model",
+     "at": "email"
+    },
+    {
+     "label": "Answer",
+     "text": "A quick yes or no",
+     "at": "quick yes"
+    }
+   ],
+   "note": "Designed: an easy job routed to a small model."
+  },
+  {
+   "at": "Reading an invoice",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Reading an invoice",
+   "credit": "Illustration",
+   "image": "media/v15/p_invoice.png",
+   "imageLabel": "Example invoice",
+   "items": [
+    {
+     "label": "Vendor",
+     "text": "Northline",
+     "at": "invoice"
+    },
+    {
+     "label": "Total",
+     "text": "$294.00",
+     "at": "is a"
+    },
+    {
+     "label": "Due",
+     "text": "15 Jan",
+     "at": "small"
+    },
+    {
+     "label": "Model",
+     "text": "Specialised",
+     "at": "specialized",
+     "hot": true
+    }
+   ],
+   "note": "Designed: a scan reads an example invoice; fields fly out."
+  },
+  {
+   "at": "Save the expensive",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Save the big one\nfor hard work",
+   "credit": "Illustration",
+   "red": "hard work",
+   "app": "Your strongest model",
+   "badge": "Hard work",
+   "items": [
+    {
+     "label": "Task",
+     "text": "Client proposal",
+     "at": "expensive model"
+    },
+    {
+     "label": "Reads",
+     "text": "Brief, notes, past work",
+     "at": "hard work"
+    },
+    {
+     "label": "Writes",
+     "text": "A full first draft",
+     "at": "proposal"
+    }
+   ],
+   "note": "Designed: the proposal goes to the big model."
+  },
+  {
+   "at": "or analyzing",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Analyzing a\ncontract",
+   "credit": "Illustration",
+   "red": "contract",
+   "image": "media/v15/p_contract.png",
+   "imageLabel": "Example contract",
+   "items": [
+    {
+     "label": "Term",
+     "text": "Auto-renews",
+     "at": "analyzing"
+    },
+    {
+     "label": "Notice",
+     "text": "60 days",
+     "at": "a contract"
+    },
+    {
+     "label": "Risk",
+     "text": "No liability cap",
+     "at": "contract",
+     "hot": true
+    }
+   ],
+   "note": "Designed: an example contract read clause by clause."
+  },
+  {
+   "at": "So the skill",
+   "type": "media",
+   "fill": true,
+   "title": "Not the best AI",
+   "media": "media/v15/mk_46680.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "red": "the best AI",
+   "mark": {
+    "type": "strike",
+    "text": "the best AI",
+    "at": "best AI"
+   },
+   "caption": "A team deciding how to work",
+   "note": "HD meeting clip; strike through \"the best AI\"."
+  },
+  {
+   "at": "it's matching",
+   "type": "prop",
+   "prop": "price",
+   "title": "The cheapest one\nthat gets it right",
+   "credit": "Illustration · example prices",
+   "red": "gets it right",
+   "mark": {
+    "type": "circle",
+    "text": "cheapest",
+    "at": "cheapest"
+   },
+   "from": {
+    "label": "Biggest model, every time",
+    "text": "$40"
+   },
+   "to": {
+    "label": "Cheapest that gets it right",
+    "text": "$3",
+    "at": "cheapest"
+   },
+   "strikeAt": "cheapest",
+   "via": "Matched task by task",
+   "note": "Designed: the big price struck, the matched one lands."
+  },
+  {
+   "at": "Comment the word",
+   "type": "cta",
+   "tag": "05 YOUR MOVE",
+   "title": "What should you\nbe paying?",
+   "button": "Comment COST",
+   "sub": "We'll DM you a free Ravion Lab audit.",
+   "note": "CTA button press."
+  }
+ ]
+}

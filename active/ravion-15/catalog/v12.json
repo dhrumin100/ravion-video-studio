@@ -1,0 +1,295 @@
+{
+ "id": "v12",
+ "title": "Edit one price, keep the design",
+ "total": 58.8,
+ "pct": 94,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 1.6700000000000002,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your menu price changed.",
+   "type": "media",
+   "screen": "Your menu price changed.",
+   "assets": [
+    "media/v12/mk_41859.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD latte pour under the hook.",
+   "caption": "A cafe counter",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 1.6700000000000002,
+   "end": 4.1,
+   "chapter": "01 THE PROBLEM",
+   "said": "Don't pay a designer to redo it.",
+   "type": "prop",
+   "screen": "[designed flow] · Don't pay for a redo. · Flat white goes up · Email the designer · Pay for a redo",
+   "assets": [],
+   "src": "Illustration",
+   "note": "The old loop: price, designer, paid redo.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 3,
+   "start": 4.1,
+   "end": 8.61,
+   "chapter": "01 THE PROBLEM",
+   "said": "AI can now edit just that part and leave the rest alone.",
+   "type": "prop",
+   "screen": "[designed extract] · Edit the part. Leave the rest. · Change it · Leave it · Leave it · Leave it",
+   "assets": [
+    "media/v12/menu_poster.png"
+   ],
+   "src": "Illustration · cup photo from a Mixkit clip",
+   "note": "A menu poster is scanned into parts; only the price is marked to change.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 4,
+   "start": 8.61,
+   "end": 12.49,
+   "chapter": "02 THE PROOF",
+   "said": "Google's new Nano Banana 3 splits a picture into layers.",
+   "type": "post",
+   "screen": "Nano Banana 3 · Nano Banana 3 is here. 🍌  Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into l",
+   "assets": [
+    "media/v12/nb3_layers.mp4",
+    "media/v12/gdm_avatar.jpg"
+   ],
+   "src": "https://x.com/GoogleDeepMind/status/2130347348953845824 · video: @GoogleDeepMind on X, 8 Dec 2026",
+   "note": "The real launch post; its video pulls a picture apart into layers",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 5,
+   "start": 12.49,
+   "end": 16.93,
+   "chapter": "02 THE PROOF",
+   "said": "The background, each object, even the text.",
+   "type": "news",
+   "screen": "Split into layers · Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers · Google’s Nano Banana 3 Can Edit Layers Li",
+   "assets": [],
+   "src": "headlines: techspot.com, petapixel.com, tweaktown.com · TechSpot Dec 2026 · PetaPixel 9 Dec 2026 · TweakTown 9 Dec 2026",
+   "note": "Headline lands on each of background, object, text",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 6,
+   "start": 16.93,
+   "end": 19.450000000000003,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "So you can change one price on your cafe menu",
+   "type": "prop",
+   "screen": "[designed price] · Change one price. Keep the design.",
+   "assets": [],
+   "src": "Illustration · example prices, photo from a Mixkit clip",
+   "note": "Old menu price struck, new one lands.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 7,
+   "start": 19.450000000000003,
+   "end": 21.450000000000003,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "without rebuilding the whole design.",
+   "type": "proof",
+   "screen": "Edit one thing · Nano Banana 3 brings precise creative control to your images",
+   "assets": [
+    "media/v12/google_blog.png"
+   ],
+   "src": "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ · blog.google · Google",
+   "note": "Google's blog; red box on the edit-one-object sentence",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 8,
+   "start": 21.450000000000003,
+   "end": 24.55,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "You can cut out a product onto a clean background,",
+   "type": "media",
+   "screen": "Cut out your product",
+   "assets": [
+    "media/v12/nb3_objects.mp4"
+   ],
+   "src": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "note": "Google demo isolates single objects.",
+   "caption": "Google demo: pick up and change one object",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 9,
+   "start": 24.55,
+   "end": 26.71,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "ready for your online store.",
+   "type": "prop",
+   "screen": "[designed grid] · Ready for your online store",
+   "assets": [
+    "media/v12/p_cup.jpg",
+    "media/v12/p_heels.jpg",
+    "media/v12/p_redloafer.jpg",
+    "media/v12/p_loafer.jpg",
+    "media/v12/p_oxford.jpg",
+    "media/v12/p_knit.jpg"
+   ],
+   "src": "Illustration · product photos from Mixkit clips",
+   "note": "Store catalogue fills with product cards.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 10,
+   "start": 26.71,
+   "end": 29.69,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "You can match your brand's exact colors.",
+   "type": "media",
+   "screen": "Match your brand colours",
+   "assets": [
+    "media/v12/nb3_recolor.mp4"
+   ],
+   "src": "video: @GoogleDeepMind on X, 8 Dec 2026",
+   "note": "Demo recolours a sleeve with a hex code",
+   "caption": "Google demo: change colour by hex code",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 11,
+   "start": 29.69,
+   "end": 32.870000000000005,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "And from one product photo, you can get every version you need,",
+   "type": "media",
+   "screen": "One product photo. Every version.",
+   "assets": [
+    "media/v12/mk_44119.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD product shoot.",
+   "caption": "Shooting one product",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 12,
+   "start": 32.870000000000005,
+   "end": 40.11,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "a square for Instagram, a banner for your website, a clean white background shot for Amazon.",
+   "type": "prop",
+   "screen": "[designed extract] · Every size you need · Square · Banner · White background",
+   "assets": [
+    "media/v12/p_cup.jpg"
+   ],
+   "src": "Illustration · cup photo from a Mixkit clip",
+   "note": "One photo fans out into three formats.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 40.11,
+   "end": 41.85,
+   "chapter": "05 THE CATCH",
+   "said": "It's not perfect yet.",
+   "type": "media",
+   "screen": "It's not perfect yet.",
+   "assets": [
+    "media/v12/mk_50598.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD design screen.",
+   "caption": "A design file being tuned",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 14,
+   "start": 41.85,
+   "end": 45.29,
+   "chapter": "05 THE CATCH",
+   "said": "Testers found it sometimes loses shadows and reflections.",
+   "type": "proof",
+   "screen": "What a tester found · Nano Banana 3 Layers: Split, Transparent PNG and SVG, Tested · Shadows · Reflections",
+   "assets": [
+    "media/v12/overchat.png"
+   ],
+   "src": "overchat.ai/ai-hub/nano-banana-3-layers · overchat.ai/ai-hub/nano-banana-3-layers · Andrew Dyuzhov, Overchat",
+   "note": "Red box on \"shadows and reflections were lost\"",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 15,
+   "start": 45.29,
+   "end": 48.15,
+   "chapter": "05 THE CATCH",
+   "said": "So a person still checks the final image.",
+   "type": "media",
+   "screen": "A person still checks the final.",
+   "assets": [
+    "media/v12/mk_23148.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD: two people review work on a monitor.",
+   "caption": "Reviewing on screen",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 16,
+   "start": 48.15,
+   "end": 51.49,
+   "chapter": "06 YOUR MOVE",
+   "said": "But the designer's afternoon becomes a five minute job.",
+   "type": "compare",
+   "screen": "One small change",
+   "assets": [
+    "media/v12/text_edit.mp4"
+   ],
+   "src": "video: Google, blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "note": "Before and after, with the live edit playing",
+   "caption": "Google demo: live text editing",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 17,
+   "start": 51.49,
+   "end": 58.8,
+   "chapter": "06 YOUR MOVE",
+   "said": "Comment the word design, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Need a design changed?",
+   "assets": [],
+   "src": "",
+   "note": "Ending card",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

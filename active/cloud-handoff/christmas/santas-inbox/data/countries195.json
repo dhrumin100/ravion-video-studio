@@ -1,0 +1,1960 @@
+{
+ "source": "World Bank WDI, SP.POP.0014.TO (population ages 0-14), most recent value",
+ "count": 195,
+ "total_kids": 2000878355,
+ "missing": [
+  "VAT"
+ ],
+ "countries": [
+  {
+   "iso": "AFG",
+   "name": "Afghanistan",
+   "kids": 18660459,
+   "year": "2025",
+   "lon": 69.1761,
+   "lat": 34.5228,
+   "offset": 4.61,
+   "midnight": 40
+  },
+  {
+   "iso": "ALB",
+   "name": "Albania",
+   "kids": 390183,
+   "year": "2025",
+   "lon": 19.8172,
+   "lat": 41.3317,
+   "offset": 1.32,
+   "midnight": 101
+  },
+  {
+   "iso": "DZA",
+   "name": "Algeria",
+   "kids": 14195254,
+   "year": "2025",
+   "lon": 3.05097,
+   "lat": 36.7397,
+   "offset": 0.2,
+   "midnight": 136
+  },
+  {
+   "iso": "AND",
+   "name": "Andorra",
+   "kids": 9632,
+   "year": "2025",
+   "lon": 1.5218,
+   "lat": 42.5075,
+   "offset": 0.1,
+   "midnight": 140
+  },
+  {
+   "iso": "AGO",
+   "name": "Angola",
+   "kids": 17216065,
+   "year": "2025",
+   "lon": 13.242,
+   "lat": -8.81155,
+   "offset": 0.88,
+   "midnight": 117
+  },
+  {
+   "iso": "ATG",
+   "name": "Antigua & Barbuda",
+   "kids": 16458,
+   "year": "2025",
+   "lon": -61.8456,
+   "lat": 17.1175,
+   "offset": -4.12,
+   "midnight": 171
+  },
+  {
+   "iso": "ARG",
+   "name": "Argentina",
+   "kids": 9635994,
+   "year": "2025",
+   "lon": -58.4173,
+   "lat": -34.6118,
+   "offset": -3.89,
+   "midnight": 165
+  },
+  {
+   "iso": "ARM",
+   "name": "Armenia",
+   "kids": 586070,
+   "year": "2025",
+   "lon": 44.509,
+   "lat": 40.1596,
+   "offset": 2.97,
+   "midnight": 56
+  },
+  {
+   "iso": "AUS",
+   "name": "Australia",
+   "kids": 4881521,
+   "year": "2025",
+   "lon": 149.129,
+   "lat": -35.282,
+   "offset": 9.94,
+   "midnight": 11
+  },
+  {
+   "iso": "AUT",
+   "name": "Austria",
+   "kids": 1302479,
+   "year": "2025",
+   "lon": 16.3798,
+   "lat": 48.2201,
+   "offset": 1.09,
+   "midnight": 108
+  },
+  {
+   "iso": "AZE",
+   "name": "Azerbaijan",
+   "kids": 2171697,
+   "year": "2025",
+   "lon": 49.8932,
+   "lat": 40.3834,
+   "offset": 3.33,
+   "midnight": 50
+  },
+  {
+   "iso": "BHR",
+   "name": "Bahrain",
+   "kids": 295327,
+   "year": "2025",
+   "lon": 50.5354,
+   "lat": 26.1921,
+   "offset": 3.37,
+   "midnight": 49
+  },
+  {
+   "iso": "BGD",
+   "name": "Bangladesh",
+   "kids": 48569949,
+   "year": "2025",
+   "lon": 90.4113,
+   "lat": 23.7055,
+   "offset": 6.03,
+   "midnight": 30
+  },
+  {
+   "iso": "BRB",
+   "name": "Barbados",
+   "kids": 48226,
+   "year": "2025",
+   "lon": -59.6105,
+   "lat": 13.0935,
+   "offset": -3.97,
+   "midnight": 166
+  },
+  {
+   "iso": "BLR",
+   "name": "Belarus",
+   "kids": 1443133,
+   "year": "2025",
+   "lon": 27.5766,
+   "lat": 53.9678,
+   "offset": 1.84,
+   "midnight": 88
+  },
+  {
+   "iso": "BEL",
+   "name": "Belgium",
+   "kids": 1871805,
+   "year": "2025",
+   "lon": 4.36761,
+   "lat": 50.8371,
+   "offset": 0.29,
+   "midnight": 135
+  },
+  {
+   "iso": "BLZ",
+   "name": "Belize",
+   "kids": 111102,
+   "year": "2025",
+   "lon": -88.7713,
+   "lat": 17.2534,
+   "offset": -5.92,
+   "midnight": 191
+  },
+  {
+   "iso": "BEN",
+   "name": "Benin",
+   "kids": 6112378,
+   "year": "2025",
+   "lon": 2.6323,
+   "lat": 6.4779,
+   "offset": 0.18,
+   "midnight": 137
+  },
+  {
+   "iso": "BTN",
+   "name": "Bhutan",
+   "kids": 162213,
+   "year": "2025",
+   "lon": 89.6177,
+   "lat": 27.5768,
+   "offset": 5.97,
+   "midnight": 31
+  },
+  {
+   "iso": "BOL",
+   "name": "Bolivia",
+   "kids": 3704135,
+   "year": "2025",
+   "lon": -66.1936,
+   "lat": -13.9908,
+   "offset": -4.41,
+   "midnight": 174
+  },
+  {
+   "iso": "BIH",
+   "name": "Bosnia & Herzegovina",
+   "kids": 403456,
+   "year": "2025",
+   "lon": 18.4214,
+   "lat": 43.8607,
+   "offset": 1.23,
+   "midnight": 104
+  },
+  {
+   "iso": "BWA",
+   "name": "Botswana",
+   "kids": 818769,
+   "year": "2025",
+   "lon": 25.9201,
+   "lat": -24.6544,
+   "offset": 1.73,
+   "midnight": 90
+  },
+  {
+   "iso": "BRA",
+   "name": "Brazil",
+   "kids": 41257135,
+   "year": "2025",
+   "lon": -47.9292,
+   "lat": -15.7801,
+   "offset": -3.2,
+   "midnight": 160
+  },
+  {
+   "iso": "BRN",
+   "name": "Brunei",
+   "kids": 96185,
+   "year": "2025",
+   "lon": 114.946,
+   "lat": 4.94199,
+   "offset": 7.66,
+   "midnight": 20
+  },
+  {
+   "iso": "BGR",
+   "name": "Bulgaria",
+   "kids": 925943,
+   "year": "2025",
+   "lon": 23.3238,
+   "lat": 42.7105,
+   "offset": 1.55,
+   "midnight": 96
+  },
+  {
+   "iso": "BFA",
+   "name": "Burkina Faso",
+   "kids": 9911488,
+   "year": "2025",
+   "lon": -1.53395,
+   "lat": 12.3605,
+   "offset": -0.1,
+   "midnight": 144
+  },
+  {
+   "iso": "BDI",
+   "name": "Burundi",
+   "kids": 6328904,
+   "year": "2025",
+   "lon": 29.3639,
+   "lat": -3.3784,
+   "offset": 1.96,
+   "midnight": 83
+  },
+  {
+   "iso": "CPV",
+   "name": "Cabo Verde",
+   "kids": 130223,
+   "year": "2025",
+   "lon": -23.5087,
+   "lat": 14.9218,
+   "offset": -1.57,
+   "midnight": 159
+  },
+  {
+   "iso": "KHM",
+   "name": "Cambodia",
+   "kids": 5264673,
+   "year": "2025",
+   "lon": 104.874,
+   "lat": 11.5556,
+   "offset": 6.99,
+   "midnight": 24
+  },
+  {
+   "iso": "CMR",
+   "name": "Cameroon",
+   "kids": 12285606,
+   "year": "2025",
+   "lon": 11.5174,
+   "lat": 3.8721,
+   "offset": 0.77,
+   "midnight": 123
+  },
+  {
+   "iso": "CAN",
+   "name": "Canada",
+   "kids": 6239546,
+   "year": "2025",
+   "lon": -75.6919,
+   "lat": 45.4215,
+   "offset": -5.05,
+   "midnight": 180
+  },
+  {
+   "iso": "CAF",
+   "name": "Central African Rep.",
+   "kids": 2684011,
+   "year": "2025",
+   "lon": 21.6407,
+   "lat": 5.63056,
+   "offset": 1.44,
+   "midnight": 97
+  },
+  {
+   "iso": "TCD",
+   "name": "Chad",
+   "kids": 9653643,
+   "year": "2025",
+   "lon": 15.0445,
+   "lat": 12.1048,
+   "offset": 1.0,
+   "midnight": 112
+  },
+  {
+   "iso": "CHL",
+   "name": "Chile",
+   "kids": 3286221,
+   "year": "2025",
+   "lon": -70.6475,
+   "lat": -33.475,
+   "offset": -4.71,
+   "midnight": 177
+  },
+  {
+   "iso": "CHN",
+   "name": "China",
+   "kids": 216716643,
+   "year": "2025",
+   "lon": 116.286,
+   "lat": 40.0495,
+   "offset": 7.75,
+   "midnight": 19
+  },
+  {
+   "iso": "COL",
+   "name": "Colombia",
+   "kids": 10681345,
+   "year": "2025",
+   "lon": -74.082,
+   "lat": 4.60987,
+   "offset": -4.94,
+   "midnight": 179
+  },
+  {
+   "iso": "COM",
+   "name": "Comoros",
+   "kids": 325504,
+   "year": "2025",
+   "lon": 43.2418,
+   "lat": -11.6986,
+   "offset": 2.88,
+   "midnight": 59
+  },
+  {
+   "iso": "COG",
+   "name": "Congo",
+   "kids": 2590082,
+   "year": "2025",
+   "lon": 15.2662,
+   "lat": -4.2767,
+   "offset": 1.02,
+   "midnight": 110
+  },
+  {
+   "iso": "CRI",
+   "name": "Costa Rica",
+   "kids": 943432,
+   "year": "2025",
+   "lon": -84.0089,
+   "lat": 9.63701,
+   "offset": -5.6,
+   "midnight": 188
+  },
+  {
+   "iso": "HRV",
+   "name": "Croatia",
+   "kids": 530968,
+   "year": "2025",
+   "lon": 15.9614,
+   "lat": 45.8069,
+   "offset": 1.06,
+   "midnight": 109
+  },
+  {
+   "iso": "CUB",
+   "name": "Cuba",
+   "kids": 1643180,
+   "year": "2025",
+   "lon": -82.3667,
+   "lat": 23.1333,
+   "offset": -5.49,
+   "midnight": 187
+  },
+  {
+   "iso": "CYP",
+   "name": "Cyprus",
+   "kids": 220430,
+   "year": "2025",
+   "lon": 33.3736,
+   "lat": 35.1676,
+   "offset": 2.22,
+   "midnight": 72
+  },
+  {
+   "iso": "CZE",
+   "name": "Czechia",
+   "kids": 1646252,
+   "year": "2025",
+   "lon": 14.4205,
+   "lat": 50.0878,
+   "offset": 0.96,
+   "midnight": 115
+  },
+  {
+   "iso": "CIV",
+   "name": "Côte d'Ivoire",
+   "kids": 13233587,
+   "year": "2025",
+   "lon": -4.0305,
+   "lat": 5.332,
+   "offset": -0.27,
+   "midnight": 146
+  },
+  {
+   "iso": "COD",
+   "name": "DR Congo",
+   "kids": 51846285,
+   "year": "2025",
+   "lon": 15.3222,
+   "lat": -4.325,
+   "offset": 1.02,
+   "midnight": 111
+  },
+  {
+   "iso": "DNK",
+   "name": "Denmark",
+   "kids": 935146,
+   "year": "2025",
+   "lon": 12.5681,
+   "lat": 55.6763,
+   "offset": 0.84,
+   "midnight": 119
+  },
+  {
+   "iso": "DJI",
+   "name": "Djibouti",
+   "kids": 341051,
+   "year": "2025",
+   "lon": 43.1425,
+   "lat": 11.5806,
+   "offset": 2.88,
+   "midnight": 60
+  },
+  {
+   "iso": "DMA",
+   "name": "Dominica",
+   "kids": 11601,
+   "year": "2025",
+   "lon": -61.39,
+   "lat": 15.2976,
+   "offset": -4.09,
+   "midnight": 169
+  },
+  {
+   "iso": "DOM",
+   "name": "Dominican Rep.",
+   "kids": 3018263,
+   "year": "2025",
+   "lon": -69.8908,
+   "lat": 18.479,
+   "offset": -4.66,
+   "midnight": 175
+  },
+  {
+   "iso": "ECU",
+   "name": "Ecuador",
+   "kids": 4371098,
+   "year": "2025",
+   "lon": -78.5243,
+   "lat": -0.229498,
+   "offset": -5.23,
+   "midnight": 185
+  },
+  {
+   "iso": "EGY",
+   "name": "Egypt",
+   "kids": 37351883,
+   "year": "2025",
+   "lon": 31.2461,
+   "lat": 30.0982,
+   "offset": 2.08,
+   "midnight": 79
+  },
+  {
+   "iso": "SLV",
+   "name": "El Salvador",
+   "kids": 1552183,
+   "year": "2025",
+   "lon": -89.2073,
+   "lat": 13.7034,
+   "offset": -5.95,
+   "midnight": 192
+  },
+  {
+   "iso": "GNQ",
+   "name": "Equatorial Guinea",
+   "kids": 718897,
+   "year": "2025",
+   "lon": 8.7741,
+   "lat": 3.7523,
+   "offset": 0.58,
+   "midnight": 128
+  },
+  {
+   "iso": "ERI",
+   "name": "Eritrea",
+   "kids": 1355892,
+   "year": "2025",
+   "lon": 38.9183,
+   "lat": 15.3315,
+   "offset": 2.59,
+   "midnight": 61
+  },
+  {
+   "iso": "EST",
+   "name": "Estonia",
+   "kids": 208270,
+   "year": "2025",
+   "lon": 24.7586,
+   "lat": 59.4392,
+   "offset": 1.65,
+   "midnight": 93
+  },
+  {
+   "iso": "SWZ",
+   "name": "Eswatini",
+   "kids": 414486,
+   "year": "2025",
+   "lon": 31.4659,
+   "lat": -26.5225,
+   "offset": 2.1,
+   "midnight": 78
+  },
+  {
+   "iso": "ETH",
+   "name": "Ethiopia",
+   "kids": 52535692,
+   "year": "2025",
+   "lon": 38.7468,
+   "lat": 9.02274,
+   "offset": 2.58,
+   "midnight": 62
+  },
+  {
+   "iso": "FJI",
+   "name": "Fiji",
+   "kids": 250351,
+   "year": "2025",
+   "lon": 178.399,
+   "lat": -18.1149,
+   "offset": 11.89,
+   "midnight": 5
+  },
+  {
+   "iso": "FIN",
+   "name": "Finland",
+   "kids": 808853,
+   "year": "2025",
+   "lon": 24.9525,
+   "lat": 60.1608,
+   "offset": 1.66,
+   "midnight": 92
+  },
+  {
+   "iso": "FRA",
+   "name": "France",
+   "kids": 11194751,
+   "year": "2025",
+   "lon": 2.35097,
+   "lat": 48.8566,
+   "offset": 0.16,
+   "midnight": 138
+  },
+  {
+   "iso": "GAB",
+   "name": "Gabon",
+   "kids": 939824,
+   "year": "2025",
+   "lon": 9.45162,
+   "lat": 0.38832,
+   "offset": 0.63,
+   "midnight": 126
+  },
+  {
+   "iso": "GEO",
+   "name": "Georgia",
+   "kids": 806363,
+   "year": "2025",
+   "lon": 44.793,
+   "lat": 41.71,
+   "offset": 2.99,
+   "midnight": 55
+  },
+  {
+   "iso": "DEU",
+   "name": "Germany",
+   "kids": 11597801,
+   "year": "2025",
+   "lon": 13.4115,
+   "lat": 52.5235,
+   "offset": 0.89,
+   "midnight": 116
+  },
+  {
+   "iso": "GHA",
+   "name": "Ghana",
+   "kids": 12423158,
+   "year": "2025",
+   "lon": -0.20795,
+   "lat": 5.57045,
+   "offset": -0.01,
+   "midnight": 142
+  },
+  {
+   "iso": "GRC",
+   "name": "Greece",
+   "kids": 1332627,
+   "year": "2025",
+   "lon": 23.7166,
+   "lat": 37.9792,
+   "offset": 1.58,
+   "midnight": 95
+  },
+  {
+   "iso": "GRD",
+   "name": "Grenada",
+   "kids": 22300,
+   "year": "2025",
+   "lon": -61.7449,
+   "lat": 12.0653,
+   "offset": -4.12,
+   "midnight": 172
+  },
+  {
+   "iso": "GTM",
+   "name": "Guatemala",
+   "kids": 5798095,
+   "year": "2025",
+   "lon": -90.5328,
+   "lat": 14.6248,
+   "offset": -6.04,
+   "midnight": 193
+  },
+  {
+   "iso": "GIN",
+   "name": "Guinea",
+   "kids": 6122693,
+   "year": "2025",
+   "lon": -13.7,
+   "lat": 9.51667,
+   "offset": -0.91,
+   "midnight": 153
+  },
+  {
+   "iso": "GNB",
+   "name": "Guinea-Bissau",
+   "kids": 862130,
+   "year": "2025",
+   "lon": -15.1804,
+   "lat": 11.8037,
+   "offset": -1.01,
+   "midnight": 154
+  },
+  {
+   "iso": "GUY",
+   "name": "Guyana",
+   "kids": 241879,
+   "year": "2025",
+   "lon": -58.1548,
+   "lat": 6.80461,
+   "offset": -3.88,
+   "midnight": 164
+  },
+  {
+   "iso": "HTI",
+   "name": "Haiti",
+   "kids": 3665536,
+   "year": "2025",
+   "lon": -72.3288,
+   "lat": 18.5392,
+   "offset": -4.82,
+   "midnight": 178
+  },
+  {
+   "iso": "HND",
+   "name": "Honduras",
+   "kids": 3330662,
+   "year": "2025",
+   "lon": -87.4667,
+   "lat": 15.1333,
+   "offset": -5.83,
+   "midnight": 190
+  },
+  {
+   "iso": "HUN",
+   "name": "Hungary",
+   "kids": 1365487,
+   "year": "2025",
+   "lon": 19.0408,
+   "lat": 47.4984,
+   "offset": 1.27,
+   "midnight": 103
+  },
+  {
+   "iso": "ISL",
+   "name": "Iceland",
+   "kids": 68650,
+   "year": "2025",
+   "lon": -21.8952,
+   "lat": 64.1353,
+   "offset": -1.46,
+   "midnight": 158
+  },
+  {
+   "iso": "IND",
+   "name": "India",
+   "kids": 354186169,
+   "year": "2025",
+   "lon": 77.225,
+   "lat": 28.6353,
+   "offset": 5.15,
+   "midnight": 34
+  },
+  {
+   "iso": "IDN",
+   "name": "Indonesia",
+   "kids": 69279544,
+   "year": "2025",
+   "lon": 106.83,
+   "lat": -6.19752,
+   "offset": 7.12,
+   "midnight": 22
+  },
+  {
+   "iso": "IRN",
+   "name": "Iran",
+   "kids": 20351978,
+   "year": "2025",
+   "lon": 51.4447,
+   "lat": 35.6878,
+   "offset": 3.43,
+   "midnight": 47
+  },
+  {
+   "iso": "IRQ",
+   "name": "Iraq",
+   "kids": 16940174,
+   "year": "2025",
+   "lon": 44.394,
+   "lat": 33.3302,
+   "offset": 2.96,
+   "midnight": 57
+  },
+  {
+   "iso": "IRL",
+   "name": "Ireland",
+   "kids": 990828,
+   "year": "2025",
+   "lon": -6.26749,
+   "lat": 53.3441,
+   "offset": -0.42,
+   "midnight": 147
+  },
+  {
+   "iso": "ISR",
+   "name": "Israel",
+   "kids": 2749751,
+   "year": "2025",
+   "lon": 35.2035,
+   "lat": 31.7717,
+   "offset": 2.35,
+   "midnight": 69
+  },
+  {
+   "iso": "ITA",
+   "name": "Italy",
+   "kids": 6871100,
+   "year": "2025",
+   "lon": 12.4823,
+   "lat": 41.8955,
+   "offset": 0.83,
+   "midnight": 120
+  },
+  {
+   "iso": "JAM",
+   "name": "Jamaica",
+   "kids": 518759,
+   "year": "2025",
+   "lon": -76.792,
+   "lat": 17.9927,
+   "offset": -5.12,
+   "midnight": 181
+  },
+  {
+   "iso": "JPN",
+   "name": "Japan",
+   "kids": 13864445,
+   "year": "2025",
+   "lon": 139.77,
+   "lat": 35.67,
+   "offset": 9.32,
+   "midnight": 13
+  },
+  {
+   "iso": "JOR",
+   "name": "Jordan",
+   "kids": 3478809,
+   "year": "2025",
+   "lon": 35.9263,
+   "lat": 31.9497,
+   "offset": 2.4,
+   "midnight": 66
+  },
+  {
+   "iso": "KAZ",
+   "name": "Kazakhstan",
+   "kids": 6073327,
+   "year": "2025",
+   "lon": 71.4382,
+   "lat": 51.1879,
+   "offset": 4.76,
+   "midnight": 38
+  },
+  {
+   "iso": "KEN",
+   "name": "Kenya",
+   "kids": 20860012,
+   "year": "2025",
+   "lon": 36.8126,
+   "lat": -1.27975,
+   "offset": 2.45,
+   "midnight": 64
+  },
+  {
+   "iso": "KIR",
+   "name": "Kiribati",
+   "kids": 46903,
+   "year": "2025",
+   "lon": 172.979,
+   "lat": 1.32905,
+   "offset": 14,
+   "midnight": 0
+  },
+  {
+   "iso": "KWT",
+   "name": "Kuwait",
+   "kids": 874443,
+   "year": "2025",
+   "lon": 47.9824,
+   "lat": 29.3721,
+   "offset": 3.2,
+   "midnight": 51
+  },
+  {
+   "iso": "KGZ",
+   "name": "Kyrgyzstan",
+   "kids": 2343040,
+   "year": "2025",
+   "lon": 74.6057,
+   "lat": 42.8851,
+   "offset": 4.97,
+   "midnight": 35
+  },
+  {
+   "iso": "LAO",
+   "name": "Laos",
+   "kids": 2349291,
+   "year": "2025",
+   "lon": 102.177,
+   "lat": 18.5826,
+   "offset": 6.81,
+   "midnight": 26
+  },
+  {
+   "iso": "LVA",
+   "name": "Latvia",
+   "kids": 281394,
+   "year": "2025",
+   "lon": 24.1048,
+   "lat": 56.9465,
+   "offset": 1.61,
+   "midnight": 94
+  },
+  {
+   "iso": "LBN",
+   "name": "Lebanon",
+   "kids": 1496731,
+   "year": "2025",
+   "lon": 35.5134,
+   "lat": 33.8872,
+   "offset": 2.37,
+   "midnight": 68
+  },
+  {
+   "iso": "LSO",
+   "name": "Lesotho",
+   "kids": 805943,
+   "year": "2025",
+   "lon": 27.7167,
+   "lat": -29.5208,
+   "offset": 1.85,
+   "midnight": 87
+  },
+  {
+   "iso": "LBR",
+   "name": "Liberia",
+   "kids": 2239776,
+   "year": "2025",
+   "lon": -10.7957,
+   "lat": 6.30039,
+   "offset": -0.72,
+   "midnight": 151
+  },
+  {
+   "iso": "LBY",
+   "name": "Libya",
+   "kids": 2002414,
+   "year": "2025",
+   "lon": 13.1072,
+   "lat": 32.8578,
+   "offset": 0.87,
+   "midnight": 118
+  },
+  {
+   "iso": "LIE",
+   "name": "Liechtenstein",
+   "kids": 5841,
+   "year": "2025",
+   "lon": 9.52148,
+   "lat": 47.1411,
+   "offset": 0.63,
+   "midnight": 127
+  },
+  {
+   "iso": "LTU",
+   "name": "Lithuania",
+   "kids": 419074,
+   "year": "2025",
+   "lon": 25.2799,
+   "lat": 54.6896,
+   "offset": 1.69,
+   "midnight": 91
+  },
+  {
+   "iso": "LUX",
+   "name": "Luxembourg",
+   "kids": 108090,
+   "year": "2025",
+   "lon": 6.1296,
+   "lat": 49.61,
+   "offset": 0.41,
+   "midnight": 133
+  },
+  {
+   "iso": "MDG",
+   "name": "Madagascar",
+   "kids": 12748454,
+   "year": "2025",
+   "lon": 45.7167,
+   "lat": -20.4667,
+   "offset": 3.05,
+   "midnight": 53
+  },
+  {
+   "iso": "MWI",
+   "name": "Malawi",
+   "kids": 8914546,
+   "year": "2025",
+   "lon": 33.7703,
+   "lat": -13.9899,
+   "offset": 2.25,
+   "midnight": 71
+  },
+  {
+   "iso": "MYS",
+   "name": "Malaysia",
+   "kids": 7666577,
+   "year": "2025",
+   "lon": 101.684,
+   "lat": 3.12433,
+   "offset": 6.78,
+   "midnight": 27
+  },
+  {
+   "iso": "MDV",
+   "name": "Maldives",
+   "kids": 100832,
+   "year": "2025",
+   "lon": 73.5109,
+   "lat": 4.1742,
+   "offset": 4.9,
+   "midnight": 36
+  },
+  {
+   "iso": "MLI",
+   "name": "Mali",
+   "kids": 11539524,
+   "year": "2025",
+   "lon": -7.50034,
+   "lat": 13.5667,
+   "offset": -0.5,
+   "midnight": 149
+  },
+  {
+   "iso": "MLT",
+   "name": "Malta",
+   "kids": 74977,
+   "year": "2025",
+   "lon": 14.5189,
+   "lat": 35.9042,
+   "offset": 0.97,
+   "midnight": 113
+  },
+  {
+   "iso": "MHL",
+   "name": "Marshall Islands",
+   "kids": 12298,
+   "year": "2025",
+   "lon": 171.135,
+   "lat": 7.11046,
+   "offset": 11.41,
+   "midnight": 6
+  },
+  {
+   "iso": "MRT",
+   "name": "Mauritania",
+   "kids": 2252768,
+   "year": "2025",
+   "lon": -15.9824,
+   "lat": 18.2367,
+   "offset": -1.07,
+   "midnight": 155
+  },
+  {
+   "iso": "MUS",
+   "name": "Mauritius",
+   "kids": 180804,
+   "year": "2025",
+   "lon": 57.4977,
+   "lat": -20.1605,
+   "offset": 3.83,
+   "midnight": 44
+  },
+  {
+   "iso": "MEX",
+   "name": "Mexico",
+   "kids": 31787408,
+   "year": "2025",
+   "lon": -99.1276,
+   "lat": 19.427,
+   "offset": -6.61,
+   "midnight": 194
+  },
+  {
+   "iso": "FSM",
+   "name": "Micronesia",
+   "kids": 35803,
+   "year": "2025",
+   "lon": 158.185,
+   "lat": 6.91771,
+   "offset": 10.55,
+   "midnight": 10
+  },
+  {
+   "iso": "MDA",
+   "name": "Moldova",
+   "kids": 464352,
+   "year": "2025",
+   "lon": 28.8497,
+   "lat": 47.0167,
+   "offset": 1.92,
+   "midnight": 84
+  },
+  {
+   "iso": "MCO",
+   "name": "Monaco",
+   "kids": 5280,
+   "year": "2025",
+   "lon": 7.41891,
+   "lat": 43.7325,
+   "offset": 0.49,
+   "midnight": 131
+  },
+  {
+   "iso": "MNG",
+   "name": "Mongolia",
+   "kids": 1127595,
+   "year": "2025",
+   "lon": 106.937,
+   "lat": 47.9129,
+   "offset": 7.13,
+   "midnight": 21
+  },
+  {
+   "iso": "MNE",
+   "name": "Montenegro",
+   "kids": 111416,
+   "year": "2025",
+   "lon": 19.2595,
+   "lat": 42.4602,
+   "offset": 1.28,
+   "midnight": 102
+  },
+  {
+   "iso": "MAR",
+   "name": "Morocco",
+   "kids": 9684352,
+   "year": "2025",
+   "lon": -6.8704,
+   "lat": 33.9905,
+   "offset": -0.46,
+   "midnight": 148
+  },
+  {
+   "iso": "MOZ",
+   "name": "Mozambique",
+   "kids": 15737976,
+   "year": "2025",
+   "lon": 32.5713,
+   "lat": -25.9664,
+   "offset": 2.17,
+   "midnight": 73
+  },
+  {
+   "iso": "MMR",
+   "name": "Myanmar",
+   "kids": 13207288,
+   "year": "2025",
+   "lon": 95.9562,
+   "lat": 21.914,
+   "offset": 6.4,
+   "midnight": 29
+  },
+  {
+   "iso": "NAM",
+   "name": "Namibia",
+   "kids": 1133537,
+   "year": "2025",
+   "lon": 17.0931,
+   "lat": -22.5648,
+   "offset": 1.14,
+   "midnight": 106
+  },
+  {
+   "iso": "NRU",
+   "name": "Naoero",
+   "kids": 4468,
+   "year": "2025",
+   "lon": 166.920867,
+   "lat": -0.5477,
+   "offset": 11.13,
+   "midnight": 8
+  },
+  {
+   "iso": "NPL",
+   "name": "Nepal",
+   "kids": 8308466,
+   "year": "2025",
+   "lon": 85.3157,
+   "lat": 27.6939,
+   "offset": 5.69,
+   "midnight": 32
+  },
+  {
+   "iso": "NLD",
+   "name": "Netherlands",
+   "kids": 2701142,
+   "year": "2025",
+   "lon": 4.89095,
+   "lat": 52.3738,
+   "offset": 0.33,
+   "midnight": 134
+  },
+  {
+   "iso": "NZL",
+   "name": "New Zealand",
+   "kids": 951926,
+   "year": "2025",
+   "lon": 174.776,
+   "lat": -41.2865,
+   "offset": 13,
+   "midnight": 1
+  },
+  {
+   "iso": "NIC",
+   "name": "Nicaragua",
+   "kids": 1984010,
+   "year": "2025",
+   "lon": -86.2734,
+   "lat": 12.1475,
+   "offset": -5.75,
+   "midnight": 189
+  },
+  {
+   "iso": "NER",
+   "name": "Niger",
+   "kids": 12905398,
+   "year": "2025",
+   "lon": 2.1073,
+   "lat": 13.514,
+   "offset": 0.14,
+   "midnight": 139
+  },
+  {
+   "iso": "NGA",
+   "name": "Nigeria",
+   "kids": 96245600,
+   "year": "2025",
+   "lon": 7.48906,
+   "lat": 9.05804,
+   "offset": 0.5,
+   "midnight": 129
+  },
+  {
+   "iso": "PRK",
+   "name": "North Korea",
+   "kids": 5029437,
+   "year": "2025",
+   "lon": 125.754,
+   "lat": 39.0319,
+   "offset": 8.38,
+   "midnight": 16
+  },
+  {
+   "iso": "MKD",
+   "name": "North Macedonia",
+   "kids": 300926,
+   "year": "2025",
+   "lon": 21.4361,
+   "lat": 42.0024,
+   "offset": 1.43,
+   "midnight": 98
+  },
+  {
+   "iso": "NOR",
+   "name": "Norway",
+   "kids": 893470,
+   "year": "2025",
+   "lon": 10.7387,
+   "lat": 59.9138,
+   "offset": 0.72,
+   "midnight": 124
+  },
+  {
+   "iso": "OMN",
+   "name": "Oman",
+   "kids": 1336327,
+   "year": "2025",
+   "lon": 58.5874,
+   "lat": 23.6105,
+   "offset": 3.91,
+   "midnight": 42
+  },
+  {
+   "iso": "PAK",
+   "name": "Pakistan",
+   "kids": 92502034,
+   "year": "2025",
+   "lon": 72.8,
+   "lat": 30.5167,
+   "offset": 4.85,
+   "midnight": 37
+  },
+  {
+   "iso": "PLW",
+   "name": "Palau",
+   "kids": 3168,
+   "year": "2025",
+   "lon": 134.479,
+   "lat": 7.34194,
+   "offset": 8.97,
+   "midnight": 14
+  },
+  {
+   "iso": "PSE",
+   "name": "Palestine",
+   "kids": 2035019,
+   "year": "2025",
+   "lon": 35.23,
+   "lat": 31.9,
+   "offset": 2.35,
+   "midnight": 70
+  },
+  {
+   "iso": "PAN",
+   "name": "Panama",
+   "kids": 1121137,
+   "year": "2025",
+   "lon": -79.5188,
+   "lat": 8.99427,
+   "offset": -5.3,
+   "midnight": 186
+  },
+  {
+   "iso": "PNG",
+   "name": "Papua New Guinea",
+   "kids": 3567401,
+   "year": "2025",
+   "lon": 147.194,
+   "lat": -9.47357,
+   "offset": 9.81,
+   "midnight": 12
+  },
+  {
+   "iso": "PRY",
+   "name": "Paraguay",
+   "kids": 1989695,
+   "year": "2025",
+   "lon": -57.6362,
+   "lat": -25.3005,
+   "offset": -3.84,
+   "midnight": 163
+  },
+  {
+   "iso": "PER",
+   "name": "Peru",
+   "kids": 8164957,
+   "year": "2025",
+   "lon": -77.0465,
+   "lat": -12.0931,
+   "offset": -5.14,
+   "midnight": 182
+  },
+  {
+   "iso": "PHL",
+   "name": "Philippines",
+   "kids": 31694651,
+   "year": "2025",
+   "lon": 121.035,
+   "lat": 14.5515,
+   "offset": 8.07,
+   "midnight": 18
+  },
+  {
+   "iso": "POL",
+   "name": "Poland",
+   "kids": 5265768,
+   "year": "2025",
+   "lon": 21.02,
+   "lat": 52.26,
+   "offset": 1.4,
+   "midnight": 99
+  },
+  {
+   "iso": "PRT",
+   "name": "Portugal",
+   "kids": 1450110,
+   "year": "2025",
+   "lon": -9.13552,
+   "lat": 38.7072,
+   "offset": -0.61,
+   "midnight": 150
+  },
+  {
+   "iso": "QAT",
+   "name": "Qatar",
+   "kids": 431019,
+   "year": "2025",
+   "lon": 51.5082,
+   "lat": 25.2948,
+   "offset": 3.43,
+   "midnight": 48
+  },
+  {
+   "iso": "ROU",
+   "name": "Romania",
+   "kids": 2962074,
+   "year": "2025",
+   "lon": 26.0979,
+   "lat": 44.4479,
+   "offset": 1.74,
+   "midnight": 89
+  },
+  {
+   "iso": "RUS",
+   "name": "Russia",
+   "kids": 24436710,
+   "year": "2025",
+   "lon": 37.6176,
+   "lat": 55.7558,
+   "offset": 2.51,
+   "midnight": 63
+  },
+  {
+   "iso": "RWA",
+   "name": "Rwanda",
+   "kids": 5393489,
+   "year": "2025",
+   "lon": 30.0587,
+   "lat": -1.95325,
+   "offset": 2.0,
+   "midnight": 82
+  },
+  {
+   "iso": "LCA",
+   "name": "Saint Lucia",
+   "kids": 31067,
+   "year": "2025",
+   "lon": -60.9832,
+   "lat": 14.0,
+   "offset": -4.07,
+   "midnight": 167
+  },
+  {
+   "iso": "WSM",
+   "name": "Samoa",
+   "kids": 83470,
+   "year": "2025",
+   "lon": -171.752,
+   "lat": -13.8314,
+   "offset": 13,
+   "midnight": 2
+  },
+  {
+   "iso": "SMR",
+   "name": "San Marino",
+   "kids": 4042,
+   "year": "2025",
+   "lon": 12.4486,
+   "lat": 43.9322,
+   "offset": 0.83,
+   "midnight": 121
+  },
+  {
+   "iso": "SAU",
+   "name": "Saudi Arabia",
+   "kids": 8733553,
+   "year": "2025",
+   "lon": 46.6977,
+   "lat": 24.6748,
+   "offset": 3.11,
+   "midnight": 52
+  },
+  {
+   "iso": "SEN",
+   "name": "Senegal",
+   "kids": 7145455,
+   "year": "2025",
+   "lon": -17.4734,
+   "lat": 14.7247,
+   "offset": -1.16,
+   "midnight": 157
+  },
+  {
+   "iso": "SRB",
+   "name": "Serbia",
+   "kids": 933878,
+   "year": "2025",
+   "lon": 20.4656,
+   "lat": 44.8024,
+   "offset": 1.36,
+   "midnight": 100
+  },
+  {
+   "iso": "SYC",
+   "name": "Seychelles",
+   "kids": 24259,
+   "year": "2025",
+   "lon": 55.4466,
+   "lat": -4.6309,
+   "offset": 3.7,
+   "midnight": 45
+  },
+  {
+   "iso": "SLE",
+   "name": "Sierra Leone",
+   "kids": 3320716,
+   "year": "2025",
+   "lon": -13.2134,
+   "lat": 8.4821,
+   "offset": -0.88,
+   "midnight": 152
+  },
+  {
+   "iso": "SGP",
+   "name": "Singapore",
+   "kids": 714345,
+   "year": "2025",
+   "lon": 103.85,
+   "lat": 1.28941,
+   "offset": 6.92,
+   "midnight": 25
+  },
+  {
+   "iso": "SVK",
+   "name": "Slovakia",
+   "kids": 843031,
+   "year": "2025",
+   "lon": 17.1073,
+   "lat": 48.1484,
+   "offset": 1.14,
+   "midnight": 107
+  },
+  {
+   "iso": "SVN",
+   "name": "Slovenia",
+   "kids": 308904,
+   "year": "2025",
+   "lon": 14.5044,
+   "lat": 46.0546,
+   "offset": 0.97,
+   "midnight": 114
+  },
+  {
+   "iso": "SLB",
+   "name": "Solomon Islands",
+   "kids": 306588,
+   "year": "2025",
+   "lon": 159.949,
+   "lat": -9.42676,
+   "offset": 10.66,
+   "midnight": 9
+  },
+  {
+   "iso": "SOM",
+   "name": "Somalia",
+   "kids": 9150043,
+   "year": "2025",
+   "lon": 45.3254,
+   "lat": 2.07515,
+   "offset": 3.02,
+   "midnight": 54
+  },
+  {
+   "iso": "ZAF",
+   "name": "South Africa",
+   "kids": 16655202,
+   "year": "2025",
+   "lon": 28.1871,
+   "lat": -25.746,
+   "offset": 1.88,
+   "midnight": 86
+  },
+  {
+   "iso": "KOR",
+   "name": "South Korea",
+   "kids": 5274134,
+   "year": "2025",
+   "lon": 126.957,
+   "lat": 37.5323,
+   "offset": 8.46,
+   "midnight": 15
+  },
+  {
+   "iso": "SSD",
+   "name": "South Sudan",
+   "kids": 4630072,
+   "year": "2025",
+   "lon": 31.6,
+   "lat": 4.85,
+   "offset": 2.11,
+   "midnight": 77
+  },
+  {
+   "iso": "ESP",
+   "name": "Spain",
+   "kids": 6228702,
+   "year": "2025",
+   "lon": -3.70327,
+   "lat": 40.4167,
+   "offset": -0.25,
+   "midnight": 145
+  },
+  {
+   "iso": "LKA",
+   "name": "Sri Lanka",
+   "kids": 4721229,
+   "year": "2025",
+   "lon": 79.8528,
+   "lat": 6.92148,
+   "offset": 5.32,
+   "midnight": 33
+  },
+  {
+   "iso": "KNA",
+   "name": "St Kitts & Nevis",
+   "kids": 8604,
+   "year": "2025",
+   "lon": -62.7309,
+   "lat": 17.3,
+   "offset": -4.18,
+   "midnight": 173
+  },
+  {
+   "iso": "VCT",
+   "name": "St Vincent",
+   "kids": 20855,
+   "year": "2025",
+   "lon": -61.2653,
+   "lat": 13.2035,
+   "offset": -4.08,
+   "midnight": 168
+  },
+  {
+   "iso": "SDN",
+   "name": "Sudan",
+   "kids": 20775074,
+   "year": "2025",
+   "lon": 32.5363,
+   "lat": 15.5932,
+   "offset": 2.17,
+   "midnight": 74
+  },
+  {
+   "iso": "SUR",
+   "name": "Suriname",
+   "kids": 162121,
+   "year": "2025",
+   "lon": -55.1679,
+   "lat": 5.8232,
+   "offset": -3.68,
+   "midnight": 161
+  },
+  {
+   "iso": "SWE",
+   "name": "Sweden",
+   "kids": 1770323,
+   "year": "2025",
+   "lon": 18.0645,
+   "lat": 59.3327,
+   "offset": 1.2,
+   "midnight": 105
+  },
+  {
+   "iso": "CHE",
+   "name": "Switzerland",
+   "kids": 1352557,
+   "year": "2025",
+   "lon": 7.44821,
+   "lat": 46.948,
+   "offset": 0.5,
+   "midnight": 130
+  },
+  {
+   "iso": "SYR",
+   "name": "Syria",
+   "kids": 7318324,
+   "year": "2025",
+   "lon": 36.3119,
+   "lat": 33.5146,
+   "offset": 2.42,
+   "midnight": 65
+  },
+  {
+   "iso": "STP",
+   "name": "São Tomé & Príncipe",
+   "kids": 89988,
+   "year": "2025",
+   "lon": 6.6071,
+   "lat": 0.20618,
+   "offset": 0.44,
+   "midnight": 132
+  },
+  {
+   "iso": "TJK",
+   "name": "Tajikistan",
+   "kids": 3868888,
+   "year": "2025",
+   "lon": 68.7864,
+   "lat": 38.5878,
+   "offset": 4.59,
+   "midnight": 41
+  },
+  {
+   "iso": "TZA",
+   "name": "Tanzania",
+   "kids": 29869466,
+   "year": "2025",
+   "lon": 35.7382,
+   "lat": -6.17486,
+   "offset": 2.38,
+   "midnight": 67
+  },
+  {
+   "iso": "THA",
+   "name": "Thailand",
+   "kids": 10323422,
+   "year": "2025",
+   "lon": 100.521,
+   "lat": 13.7308,
+   "offset": 6.7,
+   "midnight": 28
+  },
+  {
+   "iso": "BHS",
+   "name": "The Bahamas",
+   "kids": 70726,
+   "year": "2025",
+   "lon": -77.339,
+   "lat": 25.0661,
+   "offset": -5.16,
+   "midnight": 184
+  },
+  {
+   "iso": "GMB",
+   "name": "The Gambia",
+   "kids": 1121027,
+   "year": "2025",
+   "lon": -16.5885,
+   "lat": 13.4495,
+   "offset": -1.11,
+   "midnight": 156
+  },
+  {
+   "iso": "TLS",
+   "name": "Timor-Leste",
+   "kids": 469743,
+   "year": "2025",
+   "lon": 125.567,
+   "lat": -8.56667,
+   "offset": 8.37,
+   "midnight": 17
+  },
+  {
+   "iso": "TGO",
+   "name": "Togo",
+   "kids": 3473195,
+   "year": "2025",
+   "lon": 1.2255,
+   "lat": 6.1228,
+   "offset": 0.08,
+   "midnight": 141
+  },
+  {
+   "iso": "TON",
+   "name": "Tonga",
+   "kids": 36226,
+   "year": "2025",
+   "lon": -175.216,
+   "lat": -21.136,
+   "offset": 13,
+   "midnight": 3
+  },
+  {
+   "iso": "TTO",
+   "name": "Trinidad & Tobago",
+   "kids": 239253,
+   "year": "2025",
+   "lon": -61.4789,
+   "lat": 10.6596,
+   "offset": -4.1,
+   "midnight": 170
+  },
+  {
+   "iso": "TUN",
+   "name": "Tunisia",
+   "kids": 2909431,
+   "year": "2025",
+   "lon": 10.21,
+   "lat": 36.7899,
+   "offset": 0.68,
+   "midnight": 125
+  },
+  {
+   "iso": "TKM",
+   "name": "Turkmenistan",
+   "kids": 2378492,
+   "year": "2025",
+   "lon": 58.3794,
+   "lat": 37.9509,
+   "offset": 3.89,
+   "midnight": 43
+  },
+  {
+   "iso": "TUV",
+   "name": "Tuvalu",
+   "kids": 3135,
+   "year": "2025",
+   "lon": 179.089567,
+   "lat": -8.6314877,
+   "offset": 11.94,
+   "midnight": 4
+  },
+  {
+   "iso": "TUR",
+   "name": "Türkiye",
+   "kids": 18054166,
+   "year": "2025",
+   "lon": 32.3606,
+   "lat": 39.7153,
+   "offset": 2.16,
+   "midnight": 76
+  },
+  {
+   "iso": "ARE",
+   "name": "UAE",
+   "kids": 1839502,
+   "year": "2025",
+   "lon": 54.3705,
+   "lat": 24.4764,
+   "offset": 3.62,
+   "midnight": 46
+  },
+  {
+   "iso": "UGA",
+   "name": "Uganda",
+   "kids": 22152625,
+   "year": "2025",
+   "lon": 32.5729,
+   "lat": 0.314269,
+   "offset": 2.17,
+   "midnight": 75
+  },
+  {
+   "iso": "UKR",
+   "name": "Ukraine",
+   "kids": 5338123,
+   "year": "2025",
+   "lon": 30.5038,
+   "lat": 50.4536,
+   "offset": 2.03,
+   "midnight": 81
+  },
+  {
+   "iso": "GBR",
+   "name": "United Kingdom",
+   "kids": 11790857,
+   "year": "2025",
+   "lon": -0.126236,
+   "lat": 51.5002,
+   "offset": -0.01,
+   "midnight": 143
+  },
+  {
+   "iso": "USA",
+   "name": "United States",
+   "kids": 58441935,
+   "year": "2025",
+   "lon": -77.032,
+   "lat": 38.8895,
+   "offset": -5.14,
+   "midnight": 183
+  },
+  {
+   "iso": "URY",
+   "name": "Uruguay",
+   "kids": 605759,
+   "year": "2025",
+   "lon": -56.0675,
+   "lat": -34.8941,
+   "offset": -3.74,
+   "midnight": 162
+  },
+  {
+   "iso": "UZB",
+   "name": "Uzbekistan",
+   "kids": 11594191,
+   "year": "2025",
+   "lon": 69.269,
+   "lat": 41.3052,
+   "offset": 4.62,
+   "midnight": 39
+  },
+  {
+   "iso": "VUT",
+   "name": "Vanuatu",
+   "kids": 127236,
+   "year": "2025",
+   "lon": 168.321,
+   "lat": -17.7404,
+   "offset": 11.22,
+   "midnight": 7
+  },
+  {
+   "iso": "VAT",
+   "name": "Vatican City",
+   "kids": null,
+   "year": null,
+   "lon": 12.45,
+   "lat": 41.9,
+   "offset": 0.83,
+   "midnight": 122
+  },
+  {
+   "iso": "VEN",
+   "name": "Venezuela",
+   "kids": 7105268,
+   "year": "2025",
+   "lon": -69.8371,
+   "lat": 9.08165,
+   "offset": -4.66,
+   "midnight": 176
+  },
+  {
+   "iso": "VNM",
+   "name": "Vietnam",
+   "kids": 23221377,
+   "year": "2025",
+   "lon": 105.825,
+   "lat": 21.0069,
+   "offset": 7.06,
+   "midnight": 23
+  },
+  {
+   "iso": "YEM",
+   "name": "Yemen",
+   "kids": 17135812,
+   "year": "2025",
+   "lon": 44.2075,
+   "lat": 15.352,
+   "offset": 2.95,
+   "midnight": 58
+  },
+  {
+   "iso": "ZMB",
+   "name": "Zambia",
+   "kids": 8978338,
+   "year": "2025",
+   "lon": 28.2937,
+   "lat": -15.3982,
+   "offset": 1.89,
+   "midnight": 85
+  },
+  {
+   "iso": "ZWE",
+   "name": "Zimbabwe",
+   "kids": 6828388,
+   "year": "2025",
+   "lon": 31.0672,
+   "lat": -17.8312,
+   "offset": 2.07,
+   "midnight": 80
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "v10",
+ "title": "One brief before breakfast",
+ "beats": [
+  {
+   "at": "Most owners",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Your morning starts\nin the inbox.",
+   "red": "inbox",
+   "sub": "Digging through emails.",
+   "subAt": "digging",
+   "media": "media/v10/photo_owner.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Shixart1985 / CC BY 2.0 via Wikimedia Commons",
+   "note": "Hook: owner at laptop with coffee, slow push-in"
+  },
+  {
+   "at": "trying to find",
+   "type": "cards",
+   "title": "What's on fire?",
+   "items": [
+    {
+     "label": "EMAIL",
+     "text": "Unread thread",
+     "at": "find",
+     "hot": false
+    },
+    {
+     "label": "EMAIL",
+     "text": "Late payment",
+     "at": "on fire",
+     "hot": true
+    }
+   ],
+   "media": "media/v10/photo_inbox.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Shixart1985 / CC BY 2.0 via Wikimedia Commons",
+   "note": "Cards pop over a laptop and coffee"
+  },
+  {
+   "at": "But AI can",
+   "type": "media",
+   "title": "AI digs before\nyou wake up.",
+   "media": "media/v10/duet_brief.mp4",
+   "mediaKind": "video",
+   "caption": "Official Claude Duet demo",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo: morning notification opens into the brief"
+  },
+  {
+   "at": "New assistants",
+   "type": "news",
+   "tag": "02 THE PROOF",
+   "title": "Meet Claude Duet",
+   "items": [
+    {
+     "outlet": "TechCrunch",
+     "date": "22 Oct 2026",
+     "headline": "Claude Duet app is Anthropic’s bet on agents",
+     "image": "media/v10/news_techcrunch.png",
+     "at": "New assistants"
+    },
+    {
+     "outlet": "Engadget",
+     "date": "21 Oct 2026",
+     "headline": "Claude Duet is Anthropic's answer to Meta Muse and OpenAI Dots",
+     "image": "media/v10/news_engadget.png",
+     "at": "Claude Douay"
+    }
+   ],
+   "credit": "techcrunch.com, engadget.com",
+   "note": "Two real headlines fan in on the name"
+  },
+  {
+   "at": "your email",
+   "type": "cards",
+   "title": "It watches",
+   "items": [
+    {
+     "label": "CONNECTED",
+     "text": "Email",
+     "at": "email",
+     "hot": false
+    },
+    {
+     "label": "CONNECTED",
+     "text": "Calendar",
+     "at": "calendar",
+     "hot": false
+    },
+    {
+     "label": "CONNECTED",
+     "text": "Invoices",
+     "at": "invoices",
+     "hot": true
+    }
+   ],
+   "media": "media/v10/photo_calendar.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Nesnad / CC BY 4.0 via Wikimedia Commons",
+   "note": "Three connected sources stamp in; calendar photo arrives on \"calendar\"",
+   "mediaAt": "calendar"
+  },
+  {
+   "at": "Every morning",
+   "type": "proof",
+   "title": "One short brief",
+   "kind": "article",
+   "source": "Anthropic (claude.com)",
+   "date": "21 Oct 2026",
+   "headline": "Introducing Claude Duet",
+   "quote": "Each morning, it sends you a short brief on the most important items",
+   "url": "claude.com/resources/articles/claude-duet",
+   "media": "media/v10/duet_article.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Every morning, one brief",
+     "at": "brief"
+    }
+   ],
+   "credit": "claude.com/resources/articles/claude-duet",
+   "note": "Anthropic article with the exact morning-brief quote"
+  },
+  {
+   "at": "which invoices",
+   "type": "rows",
+   "title": "Your brief (example)",
+   "items": [
+    {
+     "text": "2 invoices overdue",
+     "at": "invoices are overdue"
+    },
+    {
+     "text": "Supplier waiting on you",
+     "at": "supplier"
+    },
+    {
+     "text": "2 meetings clash today",
+     "at": "meetings"
+    }
+   ],
+   "media": "media/v10/help_brief.png",
+   "mediaKind": "image",
+   "credit": "support.claude.com",
+   "note": "Example rows land; help-page line \"Start the day with a brief\" highlighted",
+   "focus": {
+    "x": 0.01,
+    "y": 0.04,
+    "w": 0.97,
+    "h": 0.36,
+    "at": "supplier"
+   }
+  },
+  {
+   "at": "Now you're",
+   "type": "chat",
+   "tag": "03 YOUR CONTROL",
+   "title": "The worry",
+   "items": [
+    {
+     "from": "You",
+     "text": "I don't want AI sending things for me.",
+     "at": "I don't want"
+    },
+    {
+     "from": "Claude",
+     "text": "Draft ready. Send it? Waiting for your OK.",
+     "tag": "ASKS FIRST",
+     "at": "doesn't"
+    }
+   ],
+   "media": "media/v10/duet_send.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "The worry as chat bubbles; demo shows a draft with Send / Not now"
+  },
+  {
+   "at": "Good",
+   "type": "post",
+   "network": "X",
+   "name": "Claude",
+   "handle": "@claudeai",
+   "avatar": "media/v10/avatar_claude.jpg",
+   "date": "21 Oct 2026",
+   "text": "We’re opening a research preview of Claude Duet, a new app where Claude works as a proactive agent. … keeps working when you step away, and checks with you before it acts on your behalf.",
+   "views": "12.0M",
+   "likes": "56K",
+   "media": "media/v10/duet_send.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "url": "https://x.com/claudeai/status/2112984664256241837",
+   "note": "Anthropic's own post: \"checks with you before it acts\""
+  },
+  {
+   "at": "It asks before",
+   "type": "proof",
+   "title": "It asks first",
+   "kind": "doc",
+   "source": "Claude Help Center",
+   "date": "Seen 22 Dec 2026",
+   "headline": "Get started with Claude Duet",
+   "quote": "it's designed to ask before important actions, like sending an email or making a payment.",
+   "url": "support.claude.com/en/articles/17631495",
+   "media": "media/v10/help_ask.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Before it sends or pays",
+     "at": "sends"
+    },
+    {
+     "text": "Before it deletes",
+     "at": "deletes"
+    },
+    {
+     "text": "Scheduled tasks may not ask",
+     "at": "anything"
+    }
+   ],
+   "credit": "support.claude.com",
+   "focus": {
+    "x": 0.01,
+    "y": 0.455,
+    "w": 0.98,
+    "h": 0.12,
+    "at": "sends"
+   },
+   "note": "Help page; red box on \"ask before important actions\""
+  },
+  {
+   "at": "and your morning",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "And the brief\ngrows with you.",
+   "red": "grows",
+   "media": "media/v10/duet_permit.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo: it reaches out before you ask"
+  },
+  {
+   "at": "A weekly snapshot",
+   "type": "compare",
+   "title": "Weekly snapshot",
+   "left": {
+    "label": "CASH IN",
+    "items": [
+     "Payments received",
+     "Invoices due"
+    ]
+   },
+   "right": {
+    "label": "CASH OUT",
+    "items": [
+     "Supplier bills",
+     "Payroll"
+    ]
+   },
+   "leftAt": "cash in",
+   "rightAt": "cash out",
+   "media": "media/v10/duet_sources.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo: pulling from point of sale, CRM, payroll and bank under cash in / out",
+   "caption": "Official demo: connected data"
+  },
+  {
+   "at": "a list of",
+   "type": "rows",
+   "title": "Gone quiet",
+   "items": [
+    {
+     "text": "Regular customers",
+     "at": "regular customers"
+    },
+    {
+     "text": "No order in 60 days",
+     "at": "60 days"
+    }
+   ],
+   "media": "media/v10/photo_shop.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Paul Hamilton / CC BY-SA 2.0 via Wikimedia Commons",
+   "note": "Quiet-customer rows over a shop counter",
+   "caption": "Illustrative example"
+  },
+  {
+   "at": "a reminder",
+   "type": "chat",
+   "title": "A heads-up",
+   "items": [
+    {
+     "from": "Brief",
+     "text": "A staff member's contract renews next week.",
+     "tag": "REMINDER",
+     "at": "contract"
+    }
+   ],
+   "note": "Reminder bubble from the brief (illustrative)"
+  },
+  {
+   "at": "You stay",
+   "type": "headline",
+   "tag": "05 YOUR MOVE",
+   "title": "You stay\nin charge.",
+   "red": "in charge",
+   "mark": {
+    "type": "underline",
+    "text": "in charge",
+    "at": "charge"
+   },
+   "media": "media/v10/duet_send.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/claudeai (official demo)",
+   "note": "Demo \"You keep the final say\" under the headline"
+  },
+  {
+   "at": "You just stop",
+   "type": "headline",
+   "title": "Stop being the\nsearch engine.",
+   "red": "search engine",
+   "mark": {
+    "type": "strike",
+    "text": "search engine",
+    "at": "search engine"
+   },
+   "note": "Punchline: clean headline, \"search engine\" struck out"
+  },
+  {
+   "at": "What's the first",
+   "type": "headline",
+   "title": "What do you check\nfirst?",
+   "red": "first",
+   "media": "media/v10/photo_coffee.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Shixart1985 / CC BY 2.0 via Wikimedia Commons",
+   "note": "Question over a morning coffee and phone"
+  },
+  {
+   "at": "Comment it",
+   "type": "cta",
+   "title": "What's the first thing\nyou check every morning?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card with comment button"
+  }
+ ]
+}

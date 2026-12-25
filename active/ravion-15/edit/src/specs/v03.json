@@ -1,0 +1,525 @@
+{
+ "id": "v03",
+ "title": "Your CCTV can finally report",
+ "beats": [
+  {
+   "at": "Your CCTV",
+   "type": "media",
+   "title": "Your CCTV recorded\n300 hours",
+   "media": "media/v03/mk_48922.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Last month. Still recording.",
+   "note": "HD security camera turning.",
+   "tag": "01 THE PROBLEM",
+   "red": "300 hours",
+   "mark": {
+    "type": "circle",
+    "text": "300 hours",
+    "at": "300"
+   },
+   "sub": "1 camera × 10 h × 30 days (example)",
+   "subAt": "hours"
+  },
+  {
+   "at": "Nobody watched",
+   "type": "prop",
+   "prop": "table",
+   "title": "Nobody watched\none",
+   "credit": "Illustration",
+   "note": "Recording log: hours pile up, minutes watched stays zero.",
+   "red": "one",
+   "mark": {
+    "type": "circle",
+    "text": "one",
+    "at": "one"
+   },
+   "sheet": "Recordings · last month",
+   "sheetSub": "Example: one camera",
+   "cols": [
+    {
+     "name": "Days",
+     "w": 1.5
+    },
+    "Recorded",
+    "Watched"
+   ],
+   "items": [
+    {
+     "cells": [
+      "1 to 10",
+      "100 h",
+      "0 min"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "11 to 20",
+      "100 h",
+      "0 min"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "21 to 30",
+      "100 h",
+      "0 min"
+     ],
+     "at": "watched"
+    },
+    {
+     "cells": [
+      "Month",
+      "300 h",
+      "0 min"
+     ],
+     "hot": true,
+     "at": "one"
+    }
+   ]
+  },
+  {
+   "at": "That used to",
+   "type": "media",
+   "fill": true,
+   "title": "It used to\nmake sense",
+   "media": "media/v03/mk_22997.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A team watching camera feeds",
+   "note": "Control room watching a wall of feeds; chips give the old maths.",
+   "items": [
+    {
+     "text": "Pay someone to watch",
+     "at": "Paying someone"
+    },
+    {
+     "text": "Costs more than it finds",
+     "at": "costs more"
+    }
+   ]
+  },
+  {
+   "at": "But OpenAI's",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "avatar": "media/v03/openai.jpg",
+   "date": "11 Dec 2026",
+   "text": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.",
+   "views": "366K",
+   "likes": "2.3K",
+   "url": "https://x.com/OpenAI/status/2131479599213351401",
+   "media": "media/v03/astra-launch.mp4",
+   "mediaKind": "image",
+   "credit": "video: @OpenAI on X",
+   "note": "the real launch post with its own video playing",
+   "title": "GPT-6.3 Astra:\nvideo and sound",
+   "red": "GPT-6.3 Astra",
+   "mark": {
+    "type": "underline",
+    "text": "video and sound",
+    "at": "watch video"
+   }
+  },
+  {
+   "at": "and it got",
+   "type": "news",
+   "title": "And it got cheaper",
+   "items": [
+    {
+     "outlet": "Unite.AI",
+     "date": "11 Dec 2026",
+     "headline": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception",
+     "image": "media/v03/unite-top.png",
+     "at": "it got"
+    },
+    {
+     "outlet": "CineD",
+     "date": "13 Dec 2026",
+     "headline": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+     "image": "media/v03/cined.png",
+     "at": "cheap"
+    }
+   ],
+   "credit": "screenshots: unite.ai, cined.com",
+   "note": "two headlines land as a fanned stack on \"cheap\""
+  },
+  {
+   "at": "OpenAI says",
+   "type": "stat",
+   "title": "One answer about an\nhour-long video",
+   "from": "$5.11",
+   "value": "$0.26",
+   "label": "Estimated cost per answer",
+   "source": "OpenAI's LVBench figures, Dec 2026",
+   "note": "old price struck out, $0.26 counts in"
+  },
+  {
+   "at": "dropped from",
+   "type": "proof",
+   "title": "As reported",
+   "kind": "article",
+   "source": "Unite.AI",
+   "date": "11 Dec 2026",
+   "headline": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception",
+   "quote": "the estimated cost of each answer fell from $5.11 to $0.26.",
+   "url": "https://www.unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception/",
+   "note": "Proof card with the exact quoted line."
+  },
+  {
+   "at": "so your CCTV",
+   "type": "prop",
+   "prop": "flow",
+   "title": "So your CCTV\ncould tell you",
+   "credit": "Illustration",
+   "note": "Footage goes into AI, a report comes out.",
+   "tag": "03 IN YOUR BUSINESS",
+   "red": "tell you",
+   "items": [
+    {
+     "label": "CCTV",
+     "text": "A day of footage",
+     "image": "media/v03/p_cam.jpg",
+     "pre": true
+    },
+    {
+     "label": "AI",
+     "text": "Watches and listens",
+     "at": "CCTV"
+    },
+    {
+     "label": "YOU GET",
+     "text": "A short report",
+     "at": "could"
+    }
+   ]
+  },
+  {
+   "at": "the hour the",
+   "type": "prop",
+   "prop": "table",
+   "title": "When the queue\ngot too long",
+   "credit": "Illustration",
+   "note": "Hourly report: the 1 pm row flips to a long queue and walk-outs.",
+   "red": "too long",
+   "sheet": "Hourly report · checkout",
+   "sheetSub": "Example",
+   "cols": [
+    {
+     "name": "Hour",
+     "w": 1.2
+    },
+    "In queue",
+    "Walked out",
+    {
+     "name": "Status",
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "11:00",
+      "2",
+      "0",
+      "OK"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "12:00",
+      "4",
+      "0",
+      "OK"
+     ],
+     "at": "hour"
+    },
+    {
+     "cells": [
+      "13:00",
+      "4→11",
+      "0",
+      "OK→Long"
+     ],
+     "hot": true,
+     "flipAfter": 0.5,
+     "at": "queue got"
+    },
+    {
+     "cells": [
+      "13:30",
+      "9",
+      "0→3",
+      "Lost"
+     ],
+     "hot": true,
+     "flipAfter": 0.2,
+     "at": "people"
+    }
+   ]
+  },
+  {
+   "at": "The shelf everyone",
+   "type": "media",
+   "fill": true,
+   "title": "The shelf everyone\nstops at",
+   "media": "media/v03/mk_34278.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Picked up, then put back",
+   "note": "Hands pick up a shoe and put it back.",
+   "items": [
+    {
+     "text": "Everyone stops",
+     "at": "everyone stops"
+    },
+    {
+     "text": "Nobody buys",
+     "at": "nobody buys"
+    }
+   ],
+   "mark": {
+    "type": "underline",
+    "text": "stops at",
+    "at": "stops"
+   }
+  },
+  {
+   "at": "The counter where",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Staff waiting,\ncustomers waiting",
+   "credit": "Illustration",
+   "note": "Two alerts land: idle counter, waiting customers elsewhere.",
+   "red": "customers waiting",
+   "time": "1:12",
+   "date": "Tuesday, 22 December",
+   "items": [
+    {
+     "app": "Camera report",
+     "title": "Counter 1",
+     "text": "2 staff free, no one in line",
+     "at": "staff stand"
+    },
+    {
+     "app": "Camera report",
+     "title": "Fitting area",
+     "text": "3 customers waiting for help",
+     "at": "customers wait",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "and it's not",
+   "type": "media",
+   "fill": true,
+   "title": "And it's not\njust shops",
+   "media": "media/v03/mk_49845.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Any place with a camera",
+   "note": "City at night.",
+   "red": "not"
+  },
+  {
+   "at": "The production line",
+   "type": "prop",
+   "prop": "flow",
+   "title": "The step slowing\nthe whole line",
+   "credit": "Illustration",
+   "note": "Three-step line; the middle step goes dark as the bottleneck.",
+   "red": "slowing",
+   "items": [
+    {
+     "label": "STEP 1",
+     "text": "Cutting",
+     "pre": true
+    },
+    {
+     "label": "STEP 2",
+     "text": "Assembly: work piling up",
+     "at": "one step",
+     "hot": true
+    },
+    {
+     "label": "STEP 3",
+     "text": "Packing: waiting",
+     "at": "slowing everything"
+    }
+   ]
+  },
+  {
+   "at": "The loading dock",
+   "type": "media",
+   "fill": true,
+   "title": "The loading dock\nat the warehouse",
+   "media": "media/v03/mk_4705.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Warehouse check",
+   "note": "Warehouse worker with a clipboard by the racks."
+  },
+  {
+   "at": "a recording of",
+   "type": "media",
+   "fill": true,
+   "title": "Your best\nsalesperson",
+   "media": "media/v03/mk_15901.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Serving a customer",
+   "note": "Sales assistant serving a customer."
+  },
+  {
+   "at": "turned into training",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Your best seller\nbecomes training",
+   "credit": "Illustration · frame from a Mixkit clip",
+   "note": "The recorded moment is broken into coaching points.",
+   "red": "training",
+   "image": "media/v03/p_sales.jpg",
+   "imageLabel": "Sales floor · recording",
+   "items": [
+    {
+     "label": "OPENS WITH",
+     "text": "A question",
+     "at": "turned"
+    },
+    {
+     "label": "THEN SHOWS",
+     "text": "Two options",
+     "at": "training"
+    },
+    {
+     "label": "FOR THE TEAM",
+     "text": "A short lesson",
+     "at": "everyone else",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "Just tell",
+   "type": "cards",
+   "title": "Tell people\nfirst",
+   "red": "first",
+   "items": [
+    {
+     "label": "EXAMPLE SIGN",
+     "text": "CCTV in operation",
+     "at": "Just tell",
+     "hot": true
+    },
+    {
+     "label": "TELL",
+     "text": "Your staff",
+     "at": "staff"
+    },
+    {
+     "label": "TELL",
+     "text": "Your customers",
+     "at": "customers"
+    },
+    {
+     "label": "IN MANY PLACES",
+     "text": "That's the law",
+     "at": "many places"
+    }
+   ],
+   "sub": "Illustration · rules vary by place",
+   "note": "Designed notice card: tell staff and customers first."
+  },
+  {
+   "at": "The footage you",
+   "type": "media",
+   "fill": true,
+   "title": "You already paid\nto store it",
+   "media": "media/v03/mk_23280.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Recorded and stored",
+   "note": "Dome camera over server racks.",
+   "tag": "04 WHAT IT UNLOCKS",
+   "red": "already paid",
+   "mark": {
+    "type": "underline",
+    "text": "already paid",
+    "at": "paid a store"
+   }
+  },
+  {
+   "at": "could become",
+   "type": "prop",
+   "prop": "table",
+   "title": "The report you\nnever had",
+   "credit": "Illustration",
+   "note": "The day's findings collect into one report.",
+   "red": "never had",
+   "sheet": "Daily report",
+   "sheetSub": "Example",
+   "cols": [
+    {
+     "name": "Where",
+     "w": 0.8
+    },
+    {
+     "name": "What happened",
+     "w": 1.4,
+     "mono": false
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Queue",
+      "Longest at 1 pm"
+     ],
+     "hot": true,
+     "pre": true
+    },
+    {
+     "cells": [
+      "Shelf",
+      "Stops, few sales"
+     ],
+     "at": "become"
+    },
+    {
+     "cells": [
+      "Counter",
+      "Idle while others wait"
+     ],
+     "at": "the report"
+    },
+    {
+     "cells": [
+      "Line",
+      "Step 2 backed up"
+     ],
+     "at": "report you"
+    }
+   ]
+  },
+  {
+   "at": "Comment the word",
+   "type": "cta",
+   "title": "What would your\ncameras tell you?",
+   "button": "Comment CCTV",
+   "sub": "We'll DM you a free Ravion Lab audit.",
+   "note": "Call to action card with the comment keyword."
+  },
+  {
+   "at": "Ravion Lab audit",
+   "type": "brand",
+   "note": "Ravion Lab end card"
+  }
+ ]
+}

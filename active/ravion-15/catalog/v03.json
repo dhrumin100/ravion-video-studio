@@ -1,0 +1,347 @@
+{
+ "id": "v03",
+ "title": "Your CCTV can finally report",
+ "total": 70.00999999999999,
+ "pct": 81,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 4.04,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your CCTV recorded 300 hours last month.",
+   "type": "media",
+   "screen": "Your CCTV recorded 300 hours",
+   "assets": [
+    "media/v03/mk_48922.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD security camera turning.",
+   "caption": "Last month. Still recording.",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 4.04,
+   "end": 5.67,
+   "chapter": "01 THE PROBLEM",
+   "said": "Nobody watched one.",
+   "type": "prop",
+   "screen": "[designed table] · Nobody watched one",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Recording log: hours pile up, minutes watched stays zero.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 3,
+   "start": 5.67,
+   "end": 11.35,
+   "chapter": "01 THE PROBLEM",
+   "said": "That used to make sense. Paying someone to watch footage costs more than the problems they'd find.",
+   "type": "media",
+   "screen": "It used to make sense · Pay someone to watch · Costs more than it finds",
+   "assets": [
+    "media/v03/mk_22997.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Control room watching a wall of feeds; chips give the old maths.",
+   "caption": "A team watching camera feeds",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 4,
+   "start": 11.35,
+   "end": 17.55,
+   "chapter": "02 THE PROOF",
+   "said": "But OpenAI's new GPT-6.3 Astra can watch video and hear sound together.",
+   "type": "post",
+   "screen": "GPT-6.3 Astra: video and sound · GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.",
+   "assets": [
+    "media/v03/astra-launch.mp4",
+    "media/v03/openai.jpg"
+   ],
+   "src": "https://x.com/OpenAI/status/2131479599213351401 · video: @OpenAI on X",
+   "note": "the real launch post with its own video playing",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 5,
+   "start": 17.55,
+   "end": 19.43,
+   "chapter": "02 THE PROOF",
+   "said": "And it got cheap.",
+   "type": "news",
+   "screen": "And it got cheaper · OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception · OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding",
+   "assets": [
+    "media/v03/unite-top.png",
+    "media/v03/cined.png"
+   ],
+   "src": "screenshots: unite.ai, cined.com · Unite.AI 11 Dec 2026 · CineD 13 Dec 2026",
+   "note": "two headlines land as a fanned stack on \"cheap\"",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 6,
+   "start": 19.43,
+   "end": 22.01,
+   "chapter": "02 THE PROOF",
+   "said": "OpenAI says one video analysis job",
+   "type": "stat",
+   "screen": "One answer about an hour-long video · $5.11 → $0.26",
+   "assets": [],
+   "src": "OpenAI's LVBench figures, Dec 2026",
+   "note": "old price struck out, $0.26 counts in",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 7,
+   "start": 22.01,
+   "end": 24.71,
+   "chapter": "02 THE PROOF",
+   "said": "dropped from about $5 .26,",
+   "type": "proof",
+   "screen": "As reported · OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception",
+   "assets": [],
+   "src": "https://www.unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception/ · Unite.AI",
+   "note": "Proof card with the exact quoted line.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 8,
+   "start": 24.71,
+   "end": 27.71,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "so your CCTV could tell you",
+   "type": "prop",
+   "screen": "[designed flow] · So your CCTV could tell you · A day of footage · Watches and listens · A short report",
+   "assets": [
+    "media/v03/p_cam.jpg"
+   ],
+   "src": "Illustration",
+   "note": "Footage goes into AI, a report comes out.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 9,
+   "start": 27.71,
+   "end": 30.37,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "the hour the queue got too long and people walked out.",
+   "type": "prop",
+   "screen": "[designed table] · When the queue got too long",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Hourly report: the 1 pm row flips to a long queue and walk-outs.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 10,
+   "start": 30.37,
+   "end": 34.75,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "The shelf everyone stops at, but nobody buys from.",
+   "type": "media",
+   "screen": "The shelf everyone stops at · Everyone stops · Nobody buys",
+   "assets": [
+    "media/v03/mk_34278.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Hands pick up a shoe and put it back.",
+   "caption": "Picked up, then put back",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 11,
+   "start": 34.75,
+   "end": 38.93,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "The counter where staff stand waiting while customers wait somewhere else,",
+   "type": "prop",
+   "screen": "[designed notify] · Staff waiting, customers waiting · 2 staff free, no one in line · 3 customers waiting for help",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Two alerts land: idle counter, waiting customers elsewhere.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 12,
+   "start": 38.93,
+   "end": 40.43,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "and it's not just shops.",
+   "type": "media",
+   "screen": "And it's not just shops",
+   "assets": [
+    "media/v03/mk_49845.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "City at night.",
+   "caption": "Any place with a camera",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 13,
+   "start": 40.43,
+   "end": 43.99,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "The production line where one step keeps slowing everything down.",
+   "type": "prop",
+   "screen": "[designed flow] · The step slowing the whole line · Cutting · Assembly: work piling up · Packing: waiting",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Three-step line; the middle step goes dark as the bottleneck.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 14,
+   "start": 43.99,
+   "end": 45.81,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "The loading dock at the warehouse,",
+   "type": "media",
+   "screen": "The loading dock at the warehouse",
+   "assets": [
+    "media/v03/mk_4705.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Warehouse worker with a clipboard by the racks.",
+   "caption": "Warehouse check",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 15,
+   "start": 45.81,
+   "end": 47.89,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "a recording of your best salesperson,",
+   "type": "media",
+   "screen": "Your best salesperson",
+   "assets": [
+    "media/v03/mk_15901.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Sales assistant serving a customer.",
+   "caption": "Serving a customer",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 16,
+   "start": 47.89,
+   "end": 50.31,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "turned into training for everyone else.",
+   "type": "prop",
+   "screen": "[designed extract] · Your best seller becomes training · A question · Two options · A short lesson",
+   "assets": [
+    "media/v03/p_sales.jpg"
+   ],
+   "src": "Illustration · frame from a Mixkit clip",
+   "note": "The recorded moment is broken into coaching points.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 50.31,
+   "end": 54.85,
+   "chapter": "03 IN YOUR BUSINESS",
+   "said": "Just tell your staff and customers first. In many places, that's the law.",
+   "type": "cards",
+   "screen": "Tell people first · CCTV in operation · Your staff · Your customers · That's the law",
+   "assets": [],
+   "src": "",
+   "note": "Designed notice card: tell staff and customers first.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 18,
+   "start": 54.85,
+   "end": 56.65,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "The footage you already paid a store",
+   "type": "media",
+   "screen": "You already paid to store it",
+   "assets": [
+    "media/v03/mk_23280.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Dome camera over server racks.",
+   "caption": "Recorded and stored",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 19,
+   "start": 56.65,
+   "end": 60.53,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "could become the report you never had.",
+   "type": "prop",
+   "screen": "[designed table] · The report you never had",
+   "assets": [],
+   "src": "Illustration",
+   "note": "The day's findings collect into one report.",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 20,
+   "start": 60.53,
+   "end": 66.49000000000001,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "Comment the word CCTV, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "What would your cameras tell you?",
+   "assets": [],
+   "src": "",
+   "note": "Call to action card with the comment keyword.",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  },
+  {
+   "k": 21,
+   "start": 66.49000000000001,
+   "end": 70.00999999999999,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "",
+   "type": "brand",
+   "screen": "",
+   "assets": [],
+   "src": "",
+   "note": "Ravion Lab end card",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

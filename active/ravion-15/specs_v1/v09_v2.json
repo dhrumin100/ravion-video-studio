@@ -1,0 +1,346 @@
+{
+ "id": "v09",
+ "title": "Hear the calls you already made",
+ "beats": [
+  {
+   "at": "Every day",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "Customers tell you\neverything.",
+   "red": "everything",
+   "sub": "Every day, on every call.",
+   "subAt": "tell your team",
+   "note": "Hook: agent on a headset; \"everything\" in red, slow push-in"
+  },
+  {
+   "at": "why they buy",
+   "type": "rows",
+   "title": "On every call",
+   "items": [
+    {
+     "text": "Why they buy",
+     "at": "why they buy"
+    },
+    {
+     "text": "Why they hesitate",
+     "at": "why they hesitate"
+    },
+    {
+     "text": "What a competitor offered",
+     "at": "what your competitor"
+    }
+   ],
+   "note": "Rows land one by one over a call-centre desk phone",
+   "media": "media/v09/photo_phone.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Petiatil / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "at": "but then",
+   "type": "headline",
+   "title": "Then the call ends.\nAnd it's gone.",
+   "red": "gone",
+   "mark": {
+    "type": "strike",
+    "text": "gone",
+    "at": "gone"
+   },
+   "note": "Turn: clean headline, \"gone\" struck out"
+  },
+  {
+   "at": "AI can now",
+   "type": "media",
+   "tag": "02 THE PROOF",
+   "title": "Every call, as text",
+   "media": "media/v09/cohere_transcribe.mp4",
+   "mediaKind": "video",
+   "caption": "Cohere's demo: audio to text",
+   "credit": "x.com/cohere (official)",
+   "note": "Official demo: waveform turns into a typed transcript"
+  },
+  {
+   "at": "some of the",
+   "type": "post",
+   "network": "X",
+   "name": "Cohere",
+   "handle": "@cohere",
+   "avatar": "media/v09/avatar_cohere.png",
+   "date": "7 Dec 2026",
+   "text": "Introducing Transcribe 2.0. The world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size. Released under Apache 2.0",
+   "views": "985K",
+   "likes": "8.1K",
+   "media": "media/v09/cohere_transcribe.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/cohere (official)",
+   "url": "https://x.com/cohere/status/2129946885452615697",
+   "note": "The original launch post; \"best\" is Cohere's own claim, shown as their post"
+  },
+  {
+   "at": "Cohere's",
+   "type": "news",
+   "title": "It's reported",
+   "items": [
+    {
+     "outlet": "Voice AI Space",
+     "date": "7 Dec 2026",
+     "headline": "Cohere releases Transcribe 2 and Transcribe 2 Nano as open-weight ASR models",
+     "image": "media/v09/news_voiceaispace.png",
+     "at": "Cohere's"
+    },
+    {
+     "outlet": "MarkTechPost",
+     "date": "9 Dec 2026",
+     "headline": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+     "at": "open source"
+    }
+   ],
+   "credit": "voiceaispace.com, marktechpost.com",
+   "note": "Two real headlines fan in as the model is named"
+  },
+  {
+   "at": "can even run",
+   "type": "proof",
+   "title": "Runs on your server",
+   "kind": "article",
+   "source": "Cohere",
+   "date": "7 Dec 2026",
+   "headline": "Introducing Transcribe 2: the new frontier for open-weight speech recognition",
+   "quote": "two open-weight models that set a new standard for transcription accuracy and efficiency",
+   "url": "cohere.com/blog/transcribe-2",
+   "media": "media/v09/blog_crop.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Run it in your own cloud",
+     "at": "your own server"
+    }
+   ],
+   "credit": "cohere.com/blog/transcribe-2",
+   "focus": {
+    "x": 0.08,
+    "y": 0.17,
+    "w": 0.86,
+    "h": 0.14,
+    "at": "run"
+   },
+   "note": "Cohere blog; red box on \"open-weight\""
+  },
+  {
+   "at": "so your recordings",
+   "type": "proof",
+   "title": "Recordings stay in",
+   "kind": "doc",
+   "source": "Hugging Face: CohereLabs",
+   "date": "Dec 2026",
+   "headline": "cohere-transcribe-2.0 model card",
+   "quote": "an open-weight 2B-parameter speech recognition (ASR) model for 14 languages",
+   "url": "huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "media": "media/v09/hf_crop.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Self-hosted: audio stays yours",
+     "at": "never"
+    },
+    {
+     "text": "Free weights, Apache 2.0",
+     "at": "business"
+    }
+   ],
+   "credit": "huggingface.co/CohereLabs",
+   "focus": {
+    "x": 0.49,
+    "y": 0.21,
+    "w": 0.15,
+    "h": 0.065,
+    "at": "recordings"
+   },
+   "note": "Model card; red box on the Apache 2.0 licence"
+  },
+  {
+   "at": "Once your calls",
+   "type": "headline",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "Then AI does\nthe listening.",
+   "red": "listening",
+   "mark": {
+    "type": "underline",
+    "text": "listening",
+    "at": "listening"
+   },
+   "sub": "Once your calls are text.",
+   "subAt": "text",
+   "media": "media/v09/cohere_text.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/cohere (official)",
+   "note": "Demo: finished transcript on screen while \"listening\" is underlined",
+   "caption": "Call audio, now text"
+  },
+  {
+   "at": "It can find",
+   "type": "chat",
+   "title": "Find the objection",
+   "items": [
+    {
+     "from": "Customer",
+     "text": "It's more than we planned to spend.",
+     "tag": "PRICE",
+     "at": "objection"
+    },
+    {
+     "from": "AI summary",
+     "text": "Example: price comes up in half your calls.",
+     "at": "half"
+    }
+   ],
+   "media": "media/v09/photo_agent.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Panelxf / CC0 via Wikimedia Commons",
+   "note": "Example objection bubble over a calling desk",
+   "caption": "Illustrative example"
+  },
+  {
+   "at": "It can catch",
+   "type": "chat",
+   "title": "Catch the promise",
+   "items": [
+    {
+     "from": "Rep",
+     "text": "I can give you 10% off this month.",
+     "tag": "DISCOUNT",
+     "at": "discount"
+    },
+    {
+     "from": "AI summary",
+     "text": "Promised on the call. Not logged in CRM.",
+     "tag": "NOT LOGGED",
+     "at": "forgot"
+    }
+   ],
+   "media": "media/v09/photo_agent.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Panelxf / CC0 via Wikimedia Commons",
+   "note": "Example promise bubble over a rep on the phone",
+   "caption": "Illustrative example"
+  },
+  {
+   "at": "It can flag",
+   "type": "rows",
+   "title": "Flag the quiet deal",
+   "items": [
+    {
+     "text": "Price question asked",
+     "at": "deal",
+     "tag": ""
+    },
+    {
+     "text": "No reply since",
+     "at": "went quiet"
+    },
+    {
+     "text": "Follow up now",
+     "at": "price question"
+    }
+   ],
+   "note": "Three rows: question, silence, follow up"
+  },
+  {
+   "at": "and it can help",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "And your team\ngets better.",
+   "red": "better",
+   "sub": "Coaching from real calls.",
+   "subAt": "improve",
+   "note": "Clean headline, \"better\" in red"
+  },
+  {
+   "at": "It can turn",
+   "type": "cards",
+   "title": "Best calls become\ntraining",
+   "items": [
+    {
+     "label": "SOURCE",
+     "text": "Your best rep",
+     "at": "best",
+     "hot": false
+    },
+    {
+     "label": "MADE FROM",
+     "text": "Their real calls",
+     "at": "calls",
+     "hot": false
+    },
+    {
+     "label": "FOR",
+     "text": "Everyone else",
+     "at": "training",
+     "hot": true
+    }
+   ],
+   "media": "media/v09/photo_training.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Kellie Walenciak / CC BY-SA 4.0 via Wikimedia Commons",
+   "note": "Cards stack over a supervisor coaching a headset agent"
+  },
+  {
+   "at": "It can show",
+   "type": "compare",
+   "title": "Which openings work?",
+   "left": {
+    "label": "OPENING A",
+    "items": [
+     "Straight to the pitch",
+     "Short conversation"
+    ]
+   },
+   "right": {
+    "label": "OPENING B",
+    "items": [
+     "Asks a question first",
+     "Longer conversation"
+    ]
+   },
+   "leftAt": "which opening",
+   "rightAt": "longer",
+   "note": "Side-by-side openings (illustrative)"
+  },
+  {
+   "at": "Your calling team",
+   "type": "headline",
+   "tag": "05 YOUR MOVE",
+   "title": "Not more calls.",
+   "mark": {
+    "type": "strike",
+    "text": "more calls",
+    "at": "more calls"
+   },
+   "sub": "Hear the ones you already made.",
+   "subAt": "hear",
+   "note": "Punchline: clean headline, \"more calls\" struck out"
+  },
+  {
+   "at": "What do your",
+   "type": "headline",
+   "title": "What do customers\nkeep saying?",
+   "red": "keep saying",
+   "mark": {
+    "type": "circle",
+    "text": "keep saying",
+    "at": "keep saying"
+   },
+   "media": "media/v09/photo_agent2.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Panelxf / CC0 via Wikimedia Commons",
+   "note": "Question over a headset at a desk"
+  },
+  {
+   "at": "Comment it",
+   "type": "cta",
+   "title": "What do your customers\nkeep saying on calls?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card with comment button"
+  }
+ ]
+}

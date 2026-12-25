@@ -1,0 +1,572 @@
+{
+ "id": "v07",
+ "title": "Supplier photos into one catalog",
+ "beats": [
+  {
+   "at": "If you resell",
+   "type": "prop",
+   "prop": "phone",
+   "tag": "01 THE PROBLEM",
+   "title": "Hundreds of\nsupplier photos",
+   "red": "supplier photos",
+   "chat": "Supplier groups",
+   "chatSub": "3 groups · 46 members",
+   "flood": {
+    "count": 12,
+    "every": 0.34,
+    "start": 0.5,
+    "images": [
+     "media/v07/p_loafer.jpg",
+     "media/v07/p_blouse.jpg",
+     "media/v07/p_heels.jpg",
+     "media/v07/p_knit.jpg",
+     "media/v07/p_oxford.jpg",
+     "media/v07/p_dresses.jpg",
+     "media/v07/p_redloafer.jpg",
+     "media/v07/p_brownloafer.jpg"
+    ],
+    "from": [
+     "Mara · wholesale",
+     "Joe · footwear",
+     "Lots & co"
+    ]
+   },
+   "stat": {
+    "label": "Photos today",
+    "value": 312,
+    "sub": "across 3 supplier groups",
+    "at": "suppliers send",
+    "d": 3.6,
+    "groups": [
+     {
+      "name": "Mara · wholesale",
+      "n": 128
+     },
+     {
+      "name": "Joe · footwear",
+      "n": 97
+     },
+     {
+      "name": "Lots & co",
+      "n": 87
+     }
+    ]
+   },
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: a supplier chat floods with product photos while the photo counter climbs."
+  },
+  {
+   "at": "but most",
+   "type": "media",
+   "full": true,
+   "title": "Most just\nscroll past.",
+   "red": "scroll past.",
+   "mark": {
+    "type": "underline",
+    "text": "scroll past",
+    "at": "scroll past"
+   },
+   "media": "media/v07/mk_42133.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "A thumb scrolling a shop app",
+   "note": "Full-frame vertical HD clip of a thumb scrolling past products."
+  },
+  {
+   "at": "The new Kirti",
+   "type": "prop",
+   "prop": "phone",
+   "title": "The new\nkurti range",
+   "chat": "Mara · wholesale",
+   "chatSub": "Supplier group · 14 members",
+   "items": [
+    {
+     "kind": "album",
+     "from": "Mara · wholesale",
+     "images": [
+      "media/v07/p_blouse.jpg",
+      "media/v07/p_knit.jpg",
+      "media/v07/p_dresses.jpg",
+      "media/v07/p_heels.jpg"
+     ],
+     "text": "New range just in · 12 colours",
+     "time": "10:42",
+     "at": "range"
+    }
+   ],
+   "side": [
+    {
+     "label": "New range",
+     "text": "12 colours, unsaved",
+     "at": "range"
+    }
+   ],
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the new range arrives as a photo album in the supplier chat."
+  },
+  {
+   "at": "the shoe sizes",
+   "type": "prop",
+   "prop": "phone",
+   "keep": true,
+   "title": "Shoe sizes\nback in stock",
+   "chat": "Mara · wholesale",
+   "chatSub": "Supplier group · 14 members",
+   "items": [
+    {
+     "kind": "album",
+     "from": "Mara · wholesale",
+     "images": [
+      "media/v07/p_blouse.jpg",
+      "media/v07/p_knit.jpg",
+      "media/v07/p_dresses.jpg",
+      "media/v07/p_heels.jpg"
+     ],
+     "text": "New range just in · 12 colours",
+     "time": "10:42",
+     "pre": true
+    },
+    {
+     "kind": "photo",
+     "from": "Joe · footwear",
+     "image": "media/v07/p_redloafer.jpg",
+     "text": "Sizes 38–42 back in stock",
+     "time": "10:51",
+     "at": "shoe"
+    }
+   ],
+   "side": [
+    {
+     "label": "New range",
+     "text": "12 colours, unsaved",
+     "pre": true
+    },
+    {
+     "label": "Restock",
+     "text": "Sizes 38–42",
+     "at": "shoe"
+    }
+   ],
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Same phone: a restock photo lands and pushes the album up."
+  },
+  {
+   "at": "the price change",
+   "type": "prop",
+   "prop": "phone",
+   "keep": true,
+   "title": "A price change,\nin a voice note",
+   "chat": "Mara · wholesale",
+   "chatSub": "Supplier group · 14 members",
+   "items": [
+    {
+     "kind": "album",
+     "from": "Mara · wholesale",
+     "images": [
+      "media/v07/p_blouse.jpg",
+      "media/v07/p_knit.jpg",
+      "media/v07/p_dresses.jpg",
+      "media/v07/p_heels.jpg"
+     ],
+     "text": "New range just in · 12 colours",
+     "time": "10:42",
+     "pre": true
+    },
+    {
+     "kind": "photo",
+     "from": "Joe · footwear",
+     "image": "media/v07/p_redloafer.jpg",
+     "text": "Sizes 38–42 back in stock",
+     "time": "10:51",
+     "pre": true
+    },
+    {
+     "kind": "voice",
+     "from": "Mara · wholesale",
+     "len": "0:47",
+     "mark": "New prices inside",
+     "time": "10:58",
+     "at": "price change",
+     "hot": true
+    }
+   ],
+   "side": [
+    {
+     "label": "New range",
+     "text": "12 colours, unsaved",
+     "pre": true
+    },
+    {
+     "label": "Restock",
+     "text": "Sizes 38–42",
+     "pre": true
+    },
+    {
+     "label": "Price change",
+     "text": "Buried in a voice note",
+     "at": "voice note",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Same phone: a 0:47 voice note arrives; 'New prices inside' gets a hand-drawn circle."
+  },
+  {
+   "at": "Someone has to",
+   "type": "media",
+   "fill": true,
+   "title": "Someone has to\ndo this",
+   "media": "media/v07/mk_42652.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Typing it all in by hand",
+   "items": [
+    {
+     "text": "Go through every group",
+     "at": "go through"
+    },
+    {
+     "text": "Save the photos",
+     "at": "save the photos"
+    },
+    {
+     "text": "Type it into a catalog",
+     "at": "type the details"
+    }
+   ],
+   "note": "Big HD clip of someone typing; the three manual steps land as chips on the picture."
+  },
+  {
+   "at": "Or more likely",
+   "type": "prop",
+   "prop": "inbox",
+   "title": "Or more likely,\nnobody does.",
+   "red": "nobody does.",
+   "mark": {
+    "type": "circle",
+    "text": "nobody",
+    "at": "nobody"
+   },
+   "chat": "Chats",
+   "items": [
+    {
+     "name": "Mara · wholesale",
+     "last": "Photo · New range just in",
+     "unread": 214,
+     "time": "10:42",
+     "image": "media/v07/p_blouse.jpg"
+    },
+    {
+     "name": "Joe · footwear",
+     "last": "Photo · Sizes 38–42 back",
+     "unread": 96,
+     "time": "10:51",
+     "image": "media/v07/p_redloafer.jpg"
+    },
+    {
+     "name": "Bags & belts",
+     "last": "Voice note · 0:47",
+     "unread": 57,
+     "time": "10:58"
+    },
+    {
+     "name": "Clearance lots",
+     "last": "Photo · 40 units, today only",
+     "unread": 431,
+     "time": "11:03",
+     "image": "media/v07/p_dresses.jpg"
+    }
+   ],
+   "totalSub": "unread, and counting",
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the chat list, unread counts climbing until the rows turn red."
+  },
+  {
+   "at": "AI can now",
+   "type": "proof",
+   "tag": "02 THE PROOF",
+   "title": "AI can read images",
+   "kind": "doc",
+   "source": "Google AI for Developers",
+   "date": "Read 22 Dec 2026",
+   "headline": "Image understanding",
+   "quote": "image captioning, classification, and visual question answering",
+   "url": "ai.google.dev/gemini-api/docs/image-understanding",
+   "media": "media/v07/gemini_docs.png",
+   "mediaKind": "image",
+   "credit": "source: ai.google.dev",
+   "focus": {
+    "x": 0.09,
+    "y": 0.37,
+    "w": 0.82,
+    "h": 0.065,
+    "at": "each photo"
+   },
+   "note": "Google's own docs page; red box on the 'image captioning, classification' line."
+  },
+  {
+   "at": "and pull out",
+   "type": "prop",
+   "prop": "extract",
+   "title": "Read from\none photo",
+   "image": "media/v07/p_loafer.jpg",
+   "imageLabel": "Supplier photo · 10:51",
+   "items": [
+    {
+     "label": "Product",
+     "text": "Suede loafer",
+     "at": "product"
+    },
+    {
+     "label": "Price",
+     "text": "$24.00",
+     "at": "price"
+    },
+    {
+     "label": "Sizes",
+     "text": "38–42",
+     "at": "sizes"
+    },
+    {
+     "label": "Colour",
+     "text": "Fuchsia",
+     "at": "colors",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: a scan line reads the photo; product, price, sizes and colour fly out on each spoken word."
+  },
+  {
+   "at": "Then it adds",
+   "type": "prop",
+   "prop": "grid",
+   "title": "One clean\ncatalog.",
+   "chat": "Your catalog",
+   "chatSub": "New arrivals",
+   "base": 42,
+   "cols": 3,
+   "items": [
+    {
+     "name": "Suede loafer",
+     "price": "$24",
+     "sizes": "38–42",
+     "image": "media/v07/p_loafer.jpg"
+    },
+    {
+     "name": "Bow heels",
+     "price": "$32",
+     "sizes": "36–40",
+     "image": "media/v07/p_heels.jpg"
+    },
+    {
+     "name": "Strap oxford",
+     "price": "$45",
+     "sizes": "40–45",
+     "image": "media/v07/p_oxford.jpg"
+    },
+    {
+     "name": "Blush blouse",
+     "price": "$19",
+     "sizes": "S–L",
+     "image": "media/v07/p_blouse.jpg"
+    },
+    {
+     "name": "Camel knit",
+     "price": "$22",
+     "sizes": "S–XL",
+     "image": "media/v07/p_knit.jpg"
+    },
+    {
+     "name": "Penny loafer",
+     "price": "$29",
+     "sizes": "40–44",
+     "image": "media/v07/p_brownloafer.jpg"
+    }
+   ],
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the catalog fills card by card, item count ticking up.",
+   "step": 0.26
+  },
+  {
+   "at": "automatically",
+   "type": "news",
+   "title": "WhatsApp has\nAI too",
+   "items": [
+    {
+     "outlet": "Meta Newsroom",
+     "date": "3 Jun 2026",
+     "headline": "Be There for Every Customer With Meta Business Agent",
+     "image": "media/v07/meta_agent_card.png",
+     "at": "automatically"
+    },
+    {
+     "outlet": "TechCrunch",
+     "date": "3 Jun 2026",
+     "headline": "Meta's AI agent for WhatsApp Business is now available globally",
+     "image": "media/v07/tc_global_hero.png",
+     "at": "go further"
+    }
+   ],
+   "credit": "about.fb.com · techcrunch.com",
+   "note": "Two real global headlines (3 Jun 2026) land as a stack."
+  },
+  {
+   "at": "It can remove",
+   "type": "prop",
+   "prop": "merge",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "3 suppliers,\nsame item",
+   "red": "same item",
+   "image": "media/v07/p_heels.jpg",
+   "items": [
+    {
+     "from": "Supplier A",
+     "time": "10:02",
+     "name": "Bow heels",
+     "price": "$30",
+     "at": "duplicates"
+    },
+    {
+     "from": "Supplier B",
+     "time": "10:14",
+     "name": "Black bow heels",
+     "price": "$32",
+     "at": "three suppliers"
+    },
+    {
+     "from": "Supplier C",
+     "time": "11:40",
+     "name": "Bow heel, black",
+     "price": "$31",
+     "at": "suppliers"
+    }
+   ],
+   "mergeOn": "post",
+   "result": "1 listing · 3 sources",
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: three posts of the same heels slide together into one listing; the copies get struck out."
+  },
+  {
+   "at": "It can mark",
+   "type": "prop",
+   "prop": "soldout",
+   "title": "Sold out?\nMarked.",
+   "product": {
+    "name": "Blush blouse",
+    "price": "$19",
+    "sizes": "S–L",
+    "image": "media/v07/p_blouse.jpg"
+   },
+   "message": {
+    "from": "Mara · wholesale",
+    "text": "Blush blouse is sold out",
+    "time": "11:02",
+    "at": "sold out"
+   },
+   "flipAt": "supplier says so",
+   "done": "Catalog updated",
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: the supplier's message arrives and the listing gets a SOLD OUT stamp."
+  },
+  {
+   "at": "And it can post",
+   "type": "prop",
+   "prop": "phone",
+   "title": "Posted to your\ncustomer group",
+   "chat": "Your customers",
+   "chatSub": "1,240 members",
+   "chatColor": "#0B0C10",
+   "items": [
+    {
+     "kind": "post",
+     "out": true,
+     "from": "You",
+     "images": [
+      "media/v07/p_loafer.jpg",
+      "media/v07/p_blouse.jpg",
+      "media/v07/p_heels.jpg"
+     ],
+     "lines": [
+      "Suede loafer|$29",
+      "Blush blouse|$25",
+      "Bow heels|$39"
+     ],
+     "time": "11:05",
+     "at": "new arrivals"
+    },
+    {
+     "kind": "text",
+     "from": "Customer",
+     "text": "Loafer in a 39?",
+     "time": "11:06",
+     "at": "customers group"
+    }
+   ],
+   "side": [
+    {
+     "label": "Posted for you",
+     "text": "3 new arrivals",
+     "at": "new arrivals"
+    },
+    {
+     "label": "Prices",
+     "text": "Yours, not the supplier's",
+     "at": "customers group",
+     "hot": true
+    }
+   ],
+   "credit": "Illustration · product photos from Mixkit clips",
+   "note": "Designed: an outgoing New Arrivals post in your customer group, with your prices; a customer replies."
+  },
+  {
+   "at": "with your prices",
+   "type": "prop",
+   "prop": "price",
+   "title": "Your prices,\nnot theirs",
+   "red": "Your prices,",
+   "from": {
+    "label": "Supplier price",
+    "text": "$24",
+    "image": "media/v07/p_loafer.jpg"
+   },
+   "to": {
+    "label": "Your price",
+    "text": "$29",
+    "image": "media/v07/p_loafer.jpg",
+    "at": "prices"
+   },
+   "strikeAt": "not theirs",
+   "via": "Posted to your customers",
+   "credit": "Illustration · example prices",
+   "note": "Designed: their price gets struck through, yours lands big.",
+   "foot": "The markup stays yours."
+  },
+  {
+   "at": "You stop",
+   "type": "media",
+   "full": true,
+   "tag": "04 YOUR MOVE",
+   "title": "Stop scrolling.\nStart selling.",
+   "red": "Start selling.",
+   "mark": {
+    "type": "strike",
+    "text": "scrolling",
+    "at": "scrolling"
+   },
+   "media": "media/v07/mk_42137.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Packing an order",
+   "note": "Full-frame vertical HD clip: an order being taped up and shipped."
+  },
+  {
+   "at": "What do your",
+   "type": "cta",
+   "title": "What do suppliers\nsend that nobody\norganizes?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending CTA, unchanged."
+  }
+ ]
+}

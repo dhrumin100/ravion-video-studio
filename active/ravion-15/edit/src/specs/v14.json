@@ -1,0 +1,439 @@
+{
+ "id": "v14",
+ "title": "AI still needs a manager",
+ "beats": [
+  {
+   "at": "You can",
+   "type": "proof",
+   "kind": "article",
+   "tag": "01 THE SHIFT",
+   "title": "Leave AI working\novernight.",
+   "source": "Anthropic",
+   "date": "21 Dec 2026",
+   "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "quote": "It also kept its momentum for 24 hours from a single prompt on high-end creative work.",
+   "url": "anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "items": [],
+   "media": "media/v14/anthropic.mp4",
+   "mediaKind": "video",
+   "credit": "anthropic.com (official announcement video)",
+   "note": "Anthropic announcement card with its official video and the 24-hour tester quote.",
+   "red": "overnight.",
+   "mark": {
+    "type": "underline",
+    "text": "overnight.",
+    "at": "overnight"
+   }
+  },
+  {
+   "at": "But it still",
+   "type": "proof",
+   "kind": "article",
+   "source": "Fortune (commentary)",
+   "date": "4 Aug 2026",
+   "headline": "Your AI agent can be a teammate. But it still needs a boss",
+   "quote": "the human role becomes more managerial, not less important.",
+   "url": "fortune.com/2026/08/04/your-ai-agent-needs-a-boss-is-a-teammate/",
+   "media": "media/v14/fortune.png",
+   "mediaKind": "image",
+   "credit": "fortune.com (commentary)",
+   "note": "Real Fortune headline: it still needs a boss.",
+   "title": "It still needs\na manager.",
+   "red": "a manager.",
+   "mark": {
+    "type": "circle",
+    "text": "manager",
+    "at": "manager"
+   }
+  },
+  {
+   "at": "Here's what that",
+   "type": "news",
+   "tag": "02 IN YOUR BUSINESS",
+   "title": "Agents now run\nfor longer",
+   "items": [
+    {
+     "outlet": "METR",
+     "date": "20 Nov 2026",
+     "headline": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+     "image": "media/v14/metr.png",
+     "at": "Here's"
+    },
+    {
+     "outlet": "Unite.AI",
+     "date": "30 Nov 2026",
+     "headline": "Prefect Buys ThruWire to Add Checkpoints for Long-Running AI Agents",
+     "image": "media/v14/news-prefect.png",
+     "at": "business"
+    }
+   ],
+   "credit": "metr.org · unite.ai",
+   "note": "Two real headlines about long-running agents stack up."
+  },
+  {
+   "at": "AI is great",
+   "type": "prop",
+   "prop": "screen",
+   "title": "A clear\nfinish line",
+   "credit": "Illustration",
+   "red": "finish line",
+   "app": "New job for your AI",
+   "badge": "Brief",
+   "items": [
+    {
+     "label": "Job",
+     "text": "Competitor research",
+     "at": "great"
+    },
+    {
+     "label": "Finish line",
+     "text": "20 companies, 1 table",
+     "at": "jobs"
+    },
+    {
+     "label": "Due",
+     "text": "Tomorrow, 8:00",
+     "at": "finish line"
+    }
+   ],
+   "button": "Start job",
+   "buttonAt": "line",
+   "done": "Running",
+   "note": "Designed: a job brief fills itself in and the job starts."
+  },
+  {
+   "at": "Research 20 competitors",
+   "type": "prop",
+   "prop": "table",
+   "title": "Jobs like these",
+   "credit": "Illustration",
+   "sheet": "Job queue",
+   "sheetSub": "Overnight",
+   "rowH": 190,
+   "cols": [
+    {
+     "name": "Job",
+     "w": 2.3
+    },
+    {
+     "name": "Finish line",
+     "w": 1.5,
+     "mono": false
+    },
+    {
+     "name": "Status",
+     "w": 1.2,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Competitor research",
+      "20 firms",
+      "Running→Done"
+     ],
+     "at": "Research",
+     "flipAfter": 1.4
+    },
+    {
+     "cells": [
+      "Bills report",
+      "1 report",
+      "Queued→Done"
+     ],
+     "at": "turn last",
+     "flipAfter": 1.6
+    },
+    {
+     "cells": [
+      "Lead follow-ups",
+      "14 drafts",
+      "Queued→Drafted"
+     ],
+     "at": "Draft",
+     "flipAfter": 1.2
+    }
+   ],
+   "note": "Designed: three jobs land in a queue and their status flips."
+  },
+  {
+   "at": "but it needs",
+   "type": "media",
+   "fill": true,
+   "tag": "03 THE MANAGER",
+   "title": "It needs three\nthings from you",
+   "red": "three",
+   "media": "media/v14/mk_1749.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Setting up the job",
+   "note": "HD clip of hands typing a brief."
+  },
+  {
+   "at": "What done",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Your three\nrules",
+   "credit": "Illustration",
+   "red": "three",
+   "items": [
+    {
+     "label": "What done looks like",
+     "text": "20 firms, one table",
+     "at": "done"
+    },
+    {
+     "label": "What it may touch",
+     "text": "Read the web. No sending.",
+     "at": "allowed"
+    },
+    {
+     "label": "When to stop and ask",
+     "text": "Money, or anything unsure",
+     "at": "stop and ask"
+    }
+   ],
+   "note": "Designed: the three rules light up as connected steps."
+  },
+  {
+   "at": "get that wrong",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Or you get\nsurprises.",
+   "credit": "Illustration",
+   "red": "surprises.",
+   "time": "7:02",
+   "items": [
+    {
+     "app": "Outreach agent",
+     "title": "212 emails sent",
+     "text": "To your whole contact list",
+     "when": "3:14",
+     "hot": true,
+     "at": "get that"
+    },
+    {
+     "app": "Files",
+     "title": "Folder deleted",
+     "text": "\"Old clients\" is gone",
+     "when": "4:02",
+     "at": "wrong"
+    },
+    {
+     "app": "Billing",
+     "title": "Payment made",
+     "text": "$480, nobody approved it",
+     "when": "5:30",
+     "hot": true,
+     "at": "surprises"
+    }
+   ],
+   "note": "Designed: a lock screen of overnight surprises."
+  },
+  {
+   "at": "in one test",
+   "type": "proof",
+   "kind": "article",
+   "tag": "04 THE PROOF",
+   "source": "Kingy AI test",
+   "date": "12 Dec 2026",
+   "headline": "GPT-6.3 Astra called 30 jobs complete. We checked every file",
+   "quote": "Browser approval failed, so Enter behavior and visual layout at 320px remain unverified.",
+   "url": "kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/",
+   "media": "media/v14/test.png",
+   "mediaKind": "image",
+   "items": [],
+   "credit": "kingy.ai (Curtis Pyke)",
+   "focus": {
+    "x": 0.42,
+    "y": 0.74,
+    "w": 0.15,
+    "h": 0.13,
+    "at": "complete"
+   },
+   "note": "Test article; red box on the COMPLETE tag.",
+   "title": "OpenAI's\nGPT-6.3 Astra",
+   "red": "GPT-6.3 Astra"
+  },
+  {
+   "at": "then admitted",
+   "type": "media",
+   "title": "Same reply:\n\"unverified\"",
+   "media": "media/v14/kingy_reply.png",
+   "mediaKind": "image",
+   "credit": "kingy.ai (Curtis Pyke)",
+   "focus": {
+    "x": 0.02,
+    "y": 0.27,
+    "w": 0.93,
+    "h": 0.68,
+    "at": "admitted"
+   },
+   "caption": "All 30 jobs passed testers' later checks",
+   "note": "Zoom stays on the article; red box on the \"remain unverified\" line."
+  },
+  {
+   "at": "Get it right",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Or help that works\nwhile you sleep.",
+   "credit": "Illustration",
+   "tag": "05 YOUR MOVE",
+   "red": "while you sleep.",
+   "time": "7:02",
+   "items": [
+    {
+     "app": "Research",
+     "title": "Your table is ready",
+     "text": "20 competitors, 2 gaps flagged",
+     "when": "6:10",
+     "at": "Get it"
+    },
+    {
+     "app": "Reports",
+     "title": "Bills report done",
+     "text": "3 items for you to check",
+     "when": "6:25",
+     "at": "help"
+    },
+    {
+     "app": "Follow-ups",
+     "title": "14 drafts waiting",
+     "text": "Nothing sent without your yes",
+     "when": "6:48",
+     "hot": true,
+     "at": "sleep"
+    }
+   ],
+   "note": "Designed: the good morning version, results waiting."
+  },
+  {
+   "at": "It researches and",
+   "type": "prop",
+   "prop": "table",
+   "title": "The night shift",
+   "credit": "Illustration",
+   "sheet": "Permissions",
+   "sheetSub": "Tonight",
+   "rowH": 128,
+   "cols": [
+    {
+     "name": "Action",
+     "w": 2
+    },
+    {
+     "name": "Who",
+     "w": 1.2,
+     "mono": false
+    },
+    {
+     "name": "Status",
+     "w": 1.6,
+     "chip": true
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Research",
+      "AI",
+      "Done"
+     ],
+     "at": "researches"
+    },
+    {
+     "cells": [
+      "Draft",
+      "AI",
+      "Done"
+     ],
+     "at": "drafts"
+    },
+    {
+     "cells": [
+      "Pay",
+      "You",
+      "Waiting→Your OK"
+     ],
+     "at": "pays",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Send",
+      "You",
+      "Waiting→Your OK"
+     ],
+     "at": "sends",
+     "hot": true
+    },
+    {
+     "cells": [
+      "Delete",
+      "You",
+      "Waiting→Your OK"
+     ],
+     "at": "deletes",
+     "hot": true
+    }
+   ],
+   "note": "Designed: AI finishes research and drafts; pay, send and delete wait for you."
+  },
+  {
+   "at": "The question isn't",
+   "type": "media",
+   "fill": true,
+   "title": "The question isn't\nwhether AI can.",
+   "media": "media/v14/mk_1728.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "mark": {
+    "type": "strike",
+    "text": "whether AI can",
+    "at": "whether"
+   },
+   "caption": "AI-era work on screen",
+   "note": "HD close-up of code being written; strike through \"whether AI can\"."
+  },
+  {
+   "at": "It's which work",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Which work, and\nhow you check it.",
+   "credit": "Illustration",
+   "red": "you check it.",
+   "mark": {
+    "type": "underline",
+    "text": "you check it",
+    "at": "check"
+   },
+   "items": [
+    {
+     "label": "You pick",
+     "text": "The right job",
+     "at": "which work"
+    },
+    {
+     "label": "AI",
+     "text": "Does the work",
+     "at": "hand"
+    },
+    {
+     "label": "You check",
+     "text": "Before it counts",
+     "at": "how you"
+    }
+   ],
+   "note": "Designed: pick, delegate, check."
+  },
+  {
+   "at": "Comment the word",
+   "type": "cta",
+   "title": "What should you\nhand to AI?",
+   "button": "Comment MANAGER",
+   "sub": "We'll DM you a free Ravion Lab audit.",
+   "note": "CTA button press."
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "id": "v04",
+ "title": "Just tell your computer",
+ "beats": [
+  {
+   "at": "Every business has",
+   "type": "prop",
+   "prop": "table",
+   "title": "That one piece\nof software",
+   "credit": "Illustration",
+   "note": "The ageing system every business has: rows of records.",
+   "tag": "01 THE PROBLEM",
+   "red": "one piece",
+   "sheet": "Stock system · v2.1",
+   "sheetSub": "Since 2016",
+   "cols": [
+    {
+     "name": "Item",
+     "w": 1.4
+    },
+    "Code",
+    "Qty"
+   ],
+   "items": [
+    {
+     "cells": [
+      "Blue mug",
+      "A-104",
+      "24"
+     ],
+     "pre": true
+    },
+    {
+     "cells": [
+      "Desk lamp",
+      "B-220",
+      "8"
+     ],
+     "at": "business"
+    },
+    {
+     "cells": [
+      "Notebook",
+      "C-031",
+      "140"
+     ],
+     "at": "one piece"
+    },
+    {
+     "cells": [
+      "Cable 2 m",
+      "D-515",
+      "62"
+     ],
+     "at": "software"
+    }
+   ]
+  },
+  {
+   "at": "10 years old",
+   "type": "media",
+   "fill": true,
+   "title": "You know\nthe one",
+   "media": "media/v04/mk_42652.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Every single morning",
+   "note": "Someone typing at a laptop; chips land on each complaint.",
+   "items": [
+    {
+     "text": "10 years old",
+     "at": "10 years"
+    },
+    {
+     "text": "No export button",
+     "at": "export button"
+    },
+    {
+     "text": "Clicked every morning",
+     "at": "clicks through"
+    }
+   ]
+  },
+  {
+   "at": "but you don't",
+   "type": "prop",
+   "prop": "flow",
+   "title": "You don't have\nto replace it",
+   "credit": "Illustration",
+   "note": "Keep the old software, add AI on top.",
+   "red": "replace it",
+   "mark": {
+    "type": "strike",
+    "text": "replace it",
+    "at": "replace it"
+   },
+   "items": [
+    {
+     "label": "KEEP",
+     "text": "The old software",
+     "pre": true
+    },
+    {
+     "label": "AI",
+     "text": "Uses it for you",
+     "at": "replace"
+    },
+    {
+     "label": "RESULT",
+     "text": "Nothing to rebuild",
+     "at": "anymore"
+    }
+   ]
+  },
+  {
+   "at": "You can just",
+   "type": "prop",
+   "prop": "wave",
+   "title": "Just tell your\ncomputer what to do",
+   "credit": "Illustration",
+   "note": "A voice command in plain words.",
+   "red": "tell",
+   "source": "Your voice",
+   "idle": "Listening",
+   "items": [
+    {
+     "who": "YOU SAY",
+     "text": "“Update today’s stock.”",
+     "at": "tell your"
+    }
+   ]
+  },
+  {
+   "at": "OpenAI's new skydive",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "avatar": "media/v04/openai.jpg",
+   "date": "14 Dec 2026",
+   "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.",
+   "views": "39.5M",
+   "likes": "126K",
+   "url": "https://x.com/OpenAI/status/2132557293476823050",
+   "media": "media/v04/skydive-calendar.mp4",
+   "mediaKind": "video",
+   "credit": "video: @OpenAI on X (14 Dec 2026)",
+   "note": "the real launch post, official demo playing",
+   "caption": "Official demo"
+  },
+  {
+   "at": "then clicks",
+   "type": "media",
+   "title": "It clicks and types\nwhile you talk",
+   "media": "media/v04/skydive-inbox.mp4",
+   "mediaKind": "video",
+   "credit": "video: @OpenAI on X (14 Dec 2026)",
+   "note": "full-size official demo: the cursor working by itself",
+   "caption": "OpenAI demo"
+  },
+  {
+   "at": "It's on Mac",
+   "type": "post",
+   "network": "X",
+   "name": "ChatGPT",
+   "handle": "@ChatGPT",
+   "avatar": "media/v04/chatgpt.jpg",
+   "date": "18 Dec 2026",
+   "text": "Skydive into the ChatGPT desktop app for Windows.",
+   "views": "2.6M",
+   "likes": "12K",
+   "url": "https://x.com/ChatGPT/status/2134029835479499198",
+   "media": "media/v04/windows.mp4",
+   "mediaKind": "video",
+   "credit": "video: @ChatGPT on X (18 Dec 2026)",
+   "note": "correction on screen: the Windows post, newer than the voice line",
+   "caption": "Update: now on Windows too"
+  },
+  {
+   "at": "and OpenAI says",
+   "type": "news",
+   "title": "Over 10x faster,\nOpenAI says",
+   "items": [
+    {
+     "outlet": "TestingCatalog",
+     "date": "14 Dec 2026",
+     "headline": "OpenAI launches Skydive for real-time computer use on Mac",
+     "image": "media/v04/testingcatalog.png",
+     "at": "OpenAI says"
+    },
+    {
+     "outlet": "Tech Startups",
+     "date": "14 Dec 2026",
+     "headline": "OpenAI launches Skydive, letting users control their computers with voice commands via ChatGPT",
+     "image": "media/v04/techstartups.png",
+     "at": "faster than"
+    }
+   ],
+   "credit": "screenshots: testingcatalog.com, techstartups.com",
+   "note": "real coverage stacks; TestingCatalog subhead shows the 10x claim"
+  },
+  {
+   "at": "so picture this",
+   "type": "media",
+   "fill": true,
+   "title": "Picture this\nmorning",
+   "media": "media/v04/mk_1749.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "Coffee, then the clicking",
+   "note": "Hands typing beside a morning coffee.",
+   "tag": "03 IN YOUR BUSINESS",
+   "red": "morning"
+  },
+  {
+   "at": "Open the supplier",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Fetch today's\norders",
+   "credit": "Illustration",
+   "note": "Cursor visits each step and types it.",
+   "app": "Supplier portal",
+   "badge": "Example",
+   "items": [
+    {
+     "label": "OPEN",
+     "text": "Supplier portal",
+     "at": "Open the supplier"
+    },
+    {
+     "label": "DATE",
+     "text": "Today",
+     "at": "supplier portal"
+    },
+    {
+     "label": "DOWNLOAD",
+     "text": "Today's orders",
+     "at": "download today's"
+    },
+    {
+     "label": "PUT IN",
+     "text": "Orders sheet",
+     "at": "put them"
+    }
+   ],
+   "button": "Run",
+   "buttonAt": "sheet",
+   "done": "Done"
+  },
+  {
+   "at": "Take every invoice",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Invoices into\nbilling",
+   "credit": "Illustration",
+   "note": "An invoice is entered field by field.",
+   "app": "Billing software",
+   "badge": "Example",
+   "items": [
+    {
+     "label": "FROM INBOX",
+     "text": "Invoice INV-1042",
+     "at": "every invoice"
+    },
+    {
+     "label": "SUPPLIER",
+     "text": "Northwind Supply",
+     "at": "this inbox"
+    },
+    {
+     "label": "AMOUNT",
+     "text": "$480.00",
+     "at": "enter it"
+    },
+    {
+     "label": "STATUS",
+     "text": "Ready to file",
+     "at": "into the"
+    }
+   ],
+   "button": "Save invoice",
+   "buttonAt": "billing software",
+   "done": "Entered"
+  },
+  {
+   "at": "Update the stock",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Update the\nstock count",
+   "credit": "Illustration",
+   "note": "The old system gets the new count.",
+   "app": "Stock system · v2.1",
+   "badge": "Old system",
+   "items": [
+    {
+     "label": "ITEM",
+     "text": "Blue mug",
+     "at": "Update"
+    },
+    {
+     "label": "LOCATION",
+     "text": "Main store",
+     "at": "the stock"
+    },
+    {
+     "label": "COUNT",
+     "text": "36",
+     "at": "stock count"
+    },
+    {
+     "label": "NOTE",
+     "text": "Daily count",
+     "at": "the old"
+    }
+   ],
+   "button": "Save",
+   "buttonAt": "old system",
+   "done": "Saved"
+  },
+  {
+   "at": "Each of those",
+   "type": "prop",
+   "prop": "table",
+   "title": "Someone's morning,\nnow one sentence",
+   "credit": "Illustration",
+   "note": "Each job flips from by-hand to one sentence.",
+   "tag": "04 WHAT IT UNLOCKS",
+   "red": "one sentence",
+   "sheet": "The same jobs",
+   "sheetSub": "Example",
+   "cols": [
+    {
+     "name": "Job",
+     "w": 1.3
+    },
+    {
+     "name": "How",
+     "w": 1.2,
+     "mono": false
+    },
+    {
+     "name": "",
+     "chip": true,
+     "w": 0.7
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Orders",
+      "By hand→One sentence",
+      "New→Done"
+     ],
+     "flipAfter": 2.6,
+     "pre": true
+    },
+    {
+     "cells": [
+      "Invoices",
+      "By hand→One sentence",
+      "New→Done"
+     ],
+     "flipAfter": 2.4,
+     "at": "those"
+    },
+    {
+     "cells": [
+      "Stock",
+      "By hand→One sentence",
+      "New→Done"
+     ],
+     "flipAfter": 2.2,
+     "at": "used"
+    }
+   ]
+  },
+  {
+   "at": "And your new",
+   "type": "prop",
+   "prop": "phone",
+   "title": "Your new hire\njust asks",
+   "credit": "Illustration",
+   "note": "A new hire asks where things are; the computer answers.",
+   "chat": "My computer",
+   "chatSub": "New hire · day one",
+   "items": [
+    {
+     "kind": "text",
+     "out": true,
+     "from": "New hire",
+     "text": "Where are last month’s invoices?",
+     "at": "they can"
+    },
+    {
+     "kind": "text",
+     "from": "Computer",
+     "text": "Here. Let me show you.",
+     "at": "things are",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "at": "and the computer",
+   "type": "media",
+   "title": "And it shows them",
+   "media": "media/v04/skydive-calendar.mp4",
+   "mediaKind": "video",
+   "credit": "video: @OpenAI on X (14 Dec 2026)",
+   "note": "official demo: the computer doing it on screen",
+   "caption": "Not an onboarding test"
+  },
+  {
+   "at": "Nobody had to",
+   "type": "media",
+   "fill": true,
+   "title": "Nobody rebuilt\nthe old software",
+   "media": "media/v04/mk_1728.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "caption": "No rewrite needed",
+   "note": "Code on screen; the point is nobody had to write it.",
+   "red": "old software",
+   "mark": {
+    "type": "underline",
+    "text": "old software",
+    "at": "old software"
+   }
+  },
+  {
+   "at": "Something new just",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Something new\nlearned to use it",
+   "credit": "Illustration",
+   "note": "Same software, new operator.",
+   "red": "learned",
+   "mark": {
+    "type": "circle",
+    "text": "learned",
+    "at": "learned"
+   },
+   "items": [
+    {
+     "label": "AI",
+     "text": "Something new",
+     "pre": true
+    },
+    {
+     "label": "SAME AS BEFORE",
+     "text": "Your old software",
+     "at": "learned"
+    }
+   ]
+  },
+  {
+   "at": "use it",
+   "type": "brand",
+   "note": "Ravion Lab end card"
+  }
+ ]
+}

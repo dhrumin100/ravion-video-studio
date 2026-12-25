@@ -1,0 +1,37 @@
+{
+  "id": "v06",
+  "title": "AI sorts your inbox",
+  "beats": [
+    {"at":"Every message","type":"headline","tag":"01 THE PROBLEM","title":"Every message\nneeds someone\nto sort it","red":"sort it","mark":{"type":"underline","text":"sort it","at":"decide"},"sub":"Just to decide where it goes","subAt":"just to decide"},
+    {"at":"but AI can","type":"headline","title":"AI can sort\nbefore anyone\nopens it","red":"before anyone","mark":{"type":"circle","text":"before anyone","at":"before"}},
+    {"at":"A refund request","type":"chat","tag":"02 THE SORTING","title":"Sorted on arrival","items":[
+      {"from":"Customer","text":"I'd like a refund for my order","tag":"ACCOUNTS","at":"refund"},
+      {"from":"New lead","text":"Can you send me a price?","tag":"SALES","at":"new lead"}]},
+    {"at":"an angry customer","type":"chat","title":"Urgent goes first","items":[
+      {"from":"Customer","text":"This is the third time. I'm done.","tag":"TOP OF PILE","at":"angry"},
+      {"from":"Manager","text":"I've got this one.","at":"manager"}]},
+    {"at":"Right now a","type":"rows","title":"Today: one queue","items":[
+      {"text":"Spam","at":"person"},
+      {"text":"Newsletter","at":"every single"},
+      {"text":"Urgent complaint","at":"urgent"},
+      {"text":"More spam","at":"spam"}]},
+    {"at":"Now you're probably","type":"headline","tag":"03 THE CHECK","title":"What if it gets\none wrong?","red":"wrong","mark":{"type":"circle","text":"wrong","at":"wrong"}},
+    {"at":"It tells you","type":"proof","title":"It says how sure\nit is","kind":"doc","source":"Zendesk Help","date":"3 Dec 2026","headline":"Viewing intelligent triage classifications in tickets","quote":"Confidence is either High, Medium, or Low.","url":"support.zendesk.com/hc/en-us/articles/4685355428250","media":"media/v06/zendesk_card.png","mediaKind":"image","items":[
+      {"text":"Topic, language, sentiment","at":"how sure"}]},
+    {"at":"If it's sure","type":"rows","title":"Two paths","items":[
+      {"text":"Sure: it moves itself","tag":"AUTOMATE","at":"sure","tagAt":"moves"},
+      {"text":"Not sure: person checks","tag":"WORKS","at":"not","tagAt":"checks"}]},
+    {"at":"and sorting is","type":"headline","tag":"04 WHAT IT UNLOCKS","title":"Sorting is just\nthe start","red":"just\nthe start"},
+    {"at":"It can draft","type":"chat","title":"Replies drafted","items":[
+      {"from":"Customer","text":"Where is my order?","at":"draft"},
+      {"from":"AI draft","text":"It ships tomorrow. Tracking is below.","tag":"DRAFT","at":"reply"},
+      {"from":"You","text":"Approved","at":"approve"}]},
+    {"at":"It can add","type":"cards","title":"Leads land in\nyour CRM","items":[
+      {"label":"NAME","text":"Filled in","at":"new lead"},
+      {"label":"COMPANY","text":"Filled in","at":"CRM"},
+      {"label":"DETAILS","text":"Ready for sales","at":"details","hot":true}]},
+    {"at":"It can spot","type":"stat","title":"Spot the pattern","value":"10x","label":"same complaint this week (example)","source":"Illustration"},
+    {"at":"Your inbox stops","type":"compare","title":"Your inbox","left":{"label":"BEFORE","items":["A pile","Read everything"]},"right":{"label":"AFTER","items":["A queue","Urgent first"]},"leftAt":"pile","rightAt":"queue"},
+    {"at":"Where do your","type":"cta","tag":"05 YOUR MOVE","title":"Where do your\nmessages\npile up?","button":"Comment it","sub":"We'll DM you a link."}
+  ]
+}

@@ -1,0 +1,287 @@
+{
+ "id": "v02",
+ "title": "AI can hear a breakdown coming",
+ "beats": [
+  {
+   "at": "Your machine makes",
+   "type": "headline",
+   "tag": "01 THE PROBLEM",
+   "title": "A strange noise,\nfor weeks",
+   "red": "for weeks",
+   "mark": {
+    "type": "underline",
+    "text": "for weeks",
+    "at": "weeks"
+   },
+   "sub": "Then it breaks.",
+   "subAt": "breaks",
+   "note": "Clean hook headline; underline on \"for weeks\"."
+  },
+  {
+   "at": "but nobody's",
+   "type": "headline",
+   "title": "Nobody is really\nlistening",
+   "red": "listening",
+   "mark": {
+    "type": "circle",
+    "text": "listening",
+    "at": "listening"
+   },
+   "media": "media/v02/motor.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Mika Baumeister / Unsplash License",
+   "caption": "A working motor, unattended",
+   "note": "Slow push-in on the motor while \"listening\" is circled."
+  },
+  {
+   "at": "AI can now",
+   "type": "news",
+   "title": "AI can now hear\nthe difference",
+   "items": [
+    {
+     "outlet": "CarExpert",
+     "date": "14 Dec 2026",
+     "headline": "Mechanics \"not safe from AI\" as ChatGPT correctly identifies car faults",
+     "at": "AI"
+    },
+    {
+     "outlet": "Clash Report",
+     "date": "14 Dec 2026",
+     "headline": "Researcher Says OpenAI’s Astra Diagnosed 5 of 6 Broken Cars by Sound",
+     "image": "media/v02/news_clash.png",
+     "at": "hear"
+    }
+   ],
+   "note": "CarExpert headline lands, then the Clash Report screenshot on top on \"hear\"."
+  },
+  {
+   "at": "Someone gave",
+   "type": "post",
+   "tag": "02 THE PROOF",
+   "network": "X",
+   "name": "atareh",
+   "handle": "@atareh",
+   "avatar": "media/v02/avatar.jpg",
+   "date": "13 Dec 2026",
+   "text": "… I gave Astra 6.3 audio from a car and asked it to diagnose what was wrong with just the audio … I did this with 5 others, and it diagnosed 4/5 correctly …",
+   "views": "5.8M",
+   "likes": "18K",
+   "url": "x.com/atareh/status/2132229301802295714",
+   "media": "media/v02/listen.mp4",
+   "mediaKind": "video",
+   "credit": "source: x.com/atareh",
+   "caption": "",
+   "note": "The original post rebuilt, demo clip playing."
+  },
+  {
+   "at": "with the sound",
+   "type": "cards",
+   "title": "What it was given",
+   "items": [
+    {
+     "label": "GIVEN",
+     "text": "Sound only",
+     "at": "sound only",
+     "hot": true
+    },
+    {
+     "label": "NOT GIVEN",
+     "text": "No picture",
+     "at": "no picture"
+    }
+   ],
+   "media": "media/v02/engine.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Kate Ibragimova / Unsplash License",
+   "caption": "Illustration: a car engine",
+   "note": "\"Sound only\" and \"No picture\" cards land over an engine bay."
+  },
+  {
+   "at": "and it named",
+   "type": "proof",
+   "title": "5 of 6 faults named",
+   "kind": "video",
+   "source": "@atareh on X",
+   "date": "13 Dec 2026",
+   "headline": "Blind test: what it heard vs the actual fault",
+   "quote": "it diagnosed 4/5 correctly",
+   "url": "x.com/atareh/status/2132229301802295714",
+   "media": "media/v02/score.mp4",
+   "mediaKind": "video",
+   "items": [
+    {
+     "text": "1 first test + 4 of 5 more",
+     "at": "five of them"
+    }
+   ],
+   "note": "Score table from the test plays: what it heard vs the actual fault."
+  },
+  {
+   "at": "Now think about",
+   "type": "headline",
+   "tag": "03 IN YOUR BUSINESS",
+   "title": "Now think about\nyour business",
+   "red": "your business",
+   "note": "Turn: clean headline."
+  },
+  {
+   "at": "a small microphone",
+   "type": "rows",
+   "title": "One small\nmicrophone",
+   "items": [
+    {
+     "text": "Mic next to compressor",
+     "at": "microphone"
+    },
+    {
+     "text": "Learns its normal sound",
+     "tag": "AI",
+     "at": "compressor"
+    },
+    {
+     "text": "Alert when rhythm changes",
+     "tag": "AUTOMATE",
+     "at": "alert"
+    }
+   ],
+   "media": "media/v02/compressor.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Rodrigo Kambara / Unsplash License",
+   "caption": "An industrial air compressor",
+   "note": "Rows stamp in beside a real compressor."
+  },
+  {
+   "at": "its rhythm changes",
+   "type": "proof",
+   "title": "Already studied",
+   "kind": "article",
+   "source": "Fraunhofer IKTS",
+   "date": "CompWatch project",
+   "headline": "CompWatch – Automatic monitoring of compressors for highly efficient maintenance",
+   "quote": "The aim is the early detection of possible failures",
+   "url": "ikts.fraunhofer.de (CompWatch)",
+   "media": "media/v02/ikts_crop.png",
+   "mediaKind": "image",
+   "focus": {
+    "x": 0.52,
+    "y": 0.91,
+    "w": 0.47,
+    "h": 0.08,
+    "at": "rhythm"
+   },
+   "note": "Fraunhofer page with acoustic sensors; scroll to the \"early detection\" line."
+  },
+  {
+   "at": "A note to",
+   "type": "chat",
+   "title": "Before the line\nstops",
+   "items": [
+    {
+     "from": "Machine monitor (example)",
+     "text": "Compressor sounds different today. Please check it.",
+     "tag": "ALERT",
+     "at": "technician"
+    }
+   ],
+   "media": "media/v02/technician.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Rafael Juárez / Unsplash License",
+   "caption": "",
+   "note": "Example alert bubble arrives over a technician at a machine."
+  },
+  {
+   "at": "and it's not",
+   "type": "headline",
+   "title": "Not just\nfactories",
+   "red": "factories",
+   "mark": {
+    "type": "strike",
+    "text": "factories",
+    "at": "factories"
+   },
+   "media": "media/v02/factory.jpg",
+   "mediaKind": "image",
+   "credit": "photo: MGR P / Unsplash License",
+   "caption": "A factory floor",
+   "note": "Factory photo while \"factories\" is struck through."
+  },
+  {
+   "at": "The cold room",
+   "type": "media",
+   "title": "The cold room\nin a restaurant",
+   "media": "media/v02/coldroom.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Ceba Solutions / Unsplash License",
+   "caption": "A commercial kitchen and its fridges",
+   "note": "Push-in on the fridge units."
+  },
+  {
+   "at": "the delivery van",
+   "type": "media",
+   "title": "The van making\nthat noise again",
+   "media": "media/v02/van.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Matthew LeJune / Unsplash License",
+   "caption": "A delivery van mid-round",
+   "note": "Cut to the van as it is named."
+  },
+  {
+   "at": "The coffee machine",
+   "type": "headline",
+   "title": "The coffee machine\nyour cafe runs on",
+   "red": "coffee machine",
+   "mark": {
+    "type": "circle",
+    "text": "coffee machine",
+    "at": "coffee machine"
+   },
+   "media": "media/v02/espresso.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Daryan Shamkhali / Unsplash License",
+   "caption": "The machine a cafe depends on",
+   "note": "Espresso machine under the circled words."
+  },
+  {
+   "at": "It won't replace",
+   "type": "headline",
+   "tag": "04 WHAT IT UNLOCKS",
+   "title": "It won't replace\nyour technician",
+   "red": "technician",
+   "media": "media/v02/repair.jpg",
+   "mediaKind": "image",
+   "credit": "photo: Azhar Munir Din / Unsplash License",
+   "caption": "",
+   "note": "Hands-on repair photo: the technician stays."
+  },
+  {
+   "at": "It just tells",
+   "type": "headline",
+   "title": "It tells them\nwhere to look\nearlier",
+   "red": "earlier",
+   "mark": {
+    "type": "underline",
+    "text": "earlier",
+    "at": "earlier"
+   },
+   "media": "media/v02/ikts_sensors.png",
+   "mediaKind": "image",
+   "credit": "source: ikts.fraunhofer.de (© Fraunhofer IKTS)",
+   "caption": "Sensor positions on a compressor",
+   "note": "Labelled sensors show \"where to look\"."
+  },
+  {
+   "at": "Most breakdowns",
+   "type": "headline",
+   "tag": "05 YOUR MOVE",
+   "title": "Breakdowns often\nmake a noise first",
+   "red": "noise first",
+   "note": "Punchline: clean headline."
+  },
+  {
+   "at": "Now something can",
+   "type": "brand",
+   "sub": "Now something can hear it.",
+   "note": "Ravion Lab end card."
+  }
+ ]
+}

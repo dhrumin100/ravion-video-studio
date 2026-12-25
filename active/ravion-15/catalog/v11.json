@@ -1,0 +1,334 @@
+{
+ "id": "v11",
+ "title": "AI can find your next clients",
+ "total": 57.35,
+ "pct": 95,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 2.33,
+   "chapter": "01 THE PROBLEM",
+   "said": "Finding clients is a full-time job.",
+   "type": "media",
+   "screen": "Finding clients is a full-time job.",
+   "assets": [
+    "media/v11/mk_308.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip: working a spreadsheet by a window",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 2,
+   "start": 2.33,
+   "end": 3.69,
+   "chapter": "01 THE PROBLEM",
+   "said": "Nobody on your team has it.",
+   "type": "media",
+   "screen": "[full frame] · Nobody on your team has it.",
+   "assets": [
+    "media/v11/mk_43270.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame: an owner handling it from a phone",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 3,
+   "start": 3.69,
+   "end": 8.969999999999999,
+   "chapter": "01 THE PROBLEM",
+   "said": "Here's what it usually looks like. You search for businesses that might need you. You read their websites.",
+   "type": "prop",
+   "screen": "[designed screen] · What it looks like · cafés that need catering · harborstreetcafe.example · lakeviewstudio.example · northsidegym.example",
+   "assets": [],
+   "src": "Illustration",
+   "note": "The cursor does the two manual chores one by one",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 4,
+   "start": 8.969999999999999,
+   "end": 11.93,
+   "chapter": "01 THE PROBLEM",
+   "said": "You write the same email 50 times.",
+   "type": "media",
+   "screen": "[full frame] · The same email. 50 times.",
+   "assets": [
+    "media/v11/mk_41183.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame hands typing an email",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 5,
+   "start": 11.93,
+   "end": 14.45,
+   "chapter": "01 THE PROBLEM",
+   "said": "Then you forget who you emailed.",
+   "type": "prop",
+   "screen": "[designed phone] · Then you forget who you emailed. · Hi, we help businesses like yours… · Hi, we help businesses like yours… · Hi, we help businesses like your",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Identical sent emails stack up",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 6,
+   "start": 14.45,
+   "end": 16.35,
+   "chapter": "02 THE PROOF",
+   "said": "AI can now do most of that. It can find",
+   "type": "news",
+   "screen": "AI sales agents are here · HubSpot puts Growth Context to work with new HubSpot AEO, Smart Deal Progression, AI agents, and 100+ updates · Apollo Named Flagship",
+   "assets": [
+    "media/v11/news_hubspot.png",
+    "media/v11/news_apollo.png",
+    "media/v11/news_salesforce.png"
+   ],
+   "src": "headlines: hubspot.com, apollo.io, destinationcrm.com · HubSpot 14 Apr 2026 · Apollo 15 Sep 2026 · DestinationCRM 16 Oct 2026",
+   "note": "Three real headlines fan in as a stack",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 7,
+   "start": 16.35,
+   "end": 19.03,
+   "chapter": "02 THE PROOF",
+   "said": "businesses that match your ideal customer.",
+   "type": "prop",
+   "screen": "[designed table] · It finds matching businesses",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Prospect list fills with fit scores",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 8,
+   "start": 19.03,
+   "end": 22.19,
+   "chapter": "03 HOW IT WORKS",
+   "said": "It can research each one from their website,",
+   "type": "prop",
+   "screen": "[designed extract] · It researches each one · Street café · Catering · 2nd location",
+   "assets": [
+    "media/v11/p_site.png"
+   ],
+   "src": "Illustration · example website, coffee photo from a Mixkit clip",
+   "note": "Website scanned into three facts",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 9,
+   "start": 22.19,
+   "end": 24.35,
+   "chapter": "03 HOW IT WORKS",
+   "said": "their reviews, and their recent news.",
+   "type": "media",
+   "screen": "Reviews and recent news",
+   "assets": [
+    "media/v11/hs_research_crop.mp4"
+   ],
+   "src": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Real product footage of recent company news",
+   "caption": "HubSpot demo: agent research panel",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 10,
+   "start": 24.35,
+   "end": 26.43,
+   "chapter": "03 HOW IT WORKS",
+   "said": "Then it writes a first message that",
+   "type": "proof",
+   "screen": "Then it writes the first message · Prospecting Agent",
+   "assets": [
+    "media/v11/hubspot.png"
+   ],
+   "src": "hubspot.com/products/sales/ai-prospecting-agent · hubspot.com product page · HubSpot",
+   "note": "Official product page: drafts personalized outreach",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 11,
+   "start": 26.43,
+   "end": 28.71,
+   "chapter": "03 HOW IT WORKS",
+   "said": "mentions something real about them,",
+   "type": "media",
+   "screen": "With a real detail",
+   "assets": [
+    "media/v11/hs_email_crop.mp4"
+   ],
+   "src": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Demo draft that opens on a funding round",
+   "caption": "Drafted outreach email (HubSpot demo)",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 12,
+   "start": 28.71,
+   "end": 30.51,
+   "chapter": "03 HOW IT WORKS",
+   "said": "not a generic template.",
+   "type": "prop",
+   "screen": "[designed phone] · Not a generic template · Dear Sir/Madam, we offer services… · Saw your second location just opened. Congrats!",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Template against a personal draft",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 13,
+   "start": 30.51,
+   "end": 32.33,
+   "chapter": "03 HOW IT WORKS",
+   "said": "You read it, and you hit send,",
+   "type": "media",
+   "screen": "You read it. You hit send.",
+   "assets": [
+    "media/v11/hs_review_crop.mp4"
+   ],
+   "src": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Draft email open for review",
+   "caption": "Review the draft before it goes",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 14,
+   "start": 32.33,
+   "end": 33.97,
+   "chapter": "04 AFTER YOU SEND",
+   "said": "and it keeps going after that. It can track",
+   "type": "media",
+   "screen": "It keeps going",
+   "assets": [
+    "media/v11/hs_accounts_crop.mp4"
+   ],
+   "src": "video: HubSpot, youtu.be/23tcRibultA",
+   "note": "Product footage of the agent dashboard and account list",
+   "caption": "HubSpot Prospecting Agent: agent home and accounts",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 15,
+   "start": 33.97,
+   "end": 37.35,
+   "chapter": "04 AFTER YOU SEND",
+   "said": "who replied and who didn't. It can draft the follow -up.",
+   "type": "prop",
+   "screen": "[designed table] · Tracks replies, drafts follow-ups",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Reply status lands, then follow-ups flip to Drafted",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 37.35,
+   "end": 39.85,
+   "chapter": "04 AFTER YOU SEND",
+   "said": "It can book the call straight into your calendar.",
+   "type": "prop",
+   "screen": "[designed screen] · Book the call into your calendar · Intro call · Harbor Café · Tuesday, 10:00 · owner@harborstreetcafe.example",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Booking form fills and confirms",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 39.85,
+   "end": 41.050000000000004,
+   "chapter": "05 YOUR MOVE",
+   "said": "This isn't spam.",
+   "type": "media",
+   "screen": "[full frame] · This isn't spam.",
+   "assets": [
+    "media/v11/mk_41174.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "Full-frame: someone smiling at a message; \"spam\" struck out",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 18,
+   "start": 41.050000000000004,
+   "end": 44.49,
+   "chapter": "05 YOUR MOVE",
+   "said": "It's a research message to the right person sent by you.",
+   "type": "proof",
+   "screen": "Relevance gets replies · State of Email Outreach 2026 Report · The right person · Sent by you",
+   "assets": [
+    "media/v11/hunter_56.png"
+   ],
+   "src": "hunter.io/the-state-of-cold-email · hunter.io/the-state-of-cold-email · Hunter.io (email-finder company)",
+   "note": "Red box on \"+56% higher reply rate\" (personalised vs non-personalised)",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 19,
+   "start": 44.49,
+   "end": 50.2,
+   "chapter": "05 YOUR MOVE",
+   "said": "Just follow the email rules: an easy opt-out, and a few a day, not hundreds.",
+   "type": "prop",
+   "screen": "[designed phone] · Follow the email rules. · Saw your second location just opened. Congrats! · Not for you? Unsubscribe here.",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Draft gets an unsubscribe line; a small daily send limit",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 20,
+   "start": 50.2,
+   "end": 57.35,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word clients, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Want more clients?",
+   "assets": [],
+   "src": "",
+   "note": "Ending card",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

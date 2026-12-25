@@ -1,0 +1,313 @@
+{
+ "id": "v10",
+ "title": "One brief before breakfast",
+ "total": 63.75,
+ "pct": 95,
+ "rows": [
+  {
+   "k": 1,
+   "start": 0,
+   "end": 2.5500000000000003,
+   "chapter": "01 THE PROBLEM",
+   "said": "Your inbox has three fires in it.",
+   "type": "prop",
+   "screen": "[designed notify] · Three fires in your inbox. · Second reminder from a supplier · A customer wants an answer today · Two bookings for 11:00",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Three urgent emails land on a lock screen",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 2,
+   "start": 2.5500000000000003,
+   "end": 4.529999999999999,
+   "chapter": "01 THE PROBLEM",
+   "said": "Which one first?",
+   "type": "prop",
+   "screen": "[designed notify] · Which one first? · Second reminder from a supplier · A customer wants an answer today · Two bookings for 11:00",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Same three alerts, now the question",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 3,
+   "start": 4.529999999999999,
+   "end": 7.79,
+   "chapter": "01 THE PROBLEM",
+   "said": "Most owners start their day digging through emails,",
+   "type": "prop",
+   "screen": "[designed inbox] · Your morning starts in the inbox.",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Email folders pile up with unread counts while the total climbs",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 4,
+   "start": 7.79,
+   "end": 9.95,
+   "chapter": "01 THE PROBLEM",
+   "said": "trying to find what's on fire.",
+   "type": "media",
+   "screen": "What's on fire? · Unread thread · Late payment",
+   "assets": [
+    "media/v10/mk_1787.mp4"
+   ],
+   "src": "video: Mixkit (free licence)",
+   "note": "HD clip of email on a phone; two problem chips land",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 5,
+   "start": 9.95,
+   "end": 13.85,
+   "chapter": "01 THE PROBLEM",
+   "said": "But AI can now do that digging before you wake up.",
+   "type": "media",
+   "screen": "AI digs before you wake up.",
+   "assets": [
+    "media/v10/duet_brief.mp4"
+   ],
+   "src": "x.com/claudeai (official demo)",
+   "note": "Demo: morning notification opens into the brief",
+   "caption": "Official Claude Duet demo",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 6,
+   "start": 13.85,
+   "end": 16.09,
+   "chapter": "02 THE PROOF",
+   "said": "New assistants like Claude Douay watch",
+   "type": "news",
+   "screen": "Meet Claude Duet · Claude Duet app is Anthropic’s bet on agents · Claude Duet is Anthropic's answer to Meta Muse and OpenAI Dots",
+   "assets": [
+    "media/v10/news_techcrunch.png",
+    "media/v10/news_engadget.png"
+   ],
+   "src": "techcrunch.com, engadget.com · TechCrunch 22 Oct 2026 · Engadget 21 Oct 2026",
+   "note": "Two real headlines fan in on the name",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 7,
+   "start": 16.09,
+   "end": 19.650000000000002,
+   "chapter": "02 THE PROOF",
+   "said": "your email, calendar, and invoices.",
+   "type": "prop",
+   "screen": "[designed flow] · It watches · Email · Calendar · Invoices · Reads all three",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Three sources connect into the AI step",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 8,
+   "start": 19.650000000000002,
+   "end": 22.35,
+   "chapter": "02 THE PROOF",
+   "said": "Every morning you get one short brief,",
+   "type": "proof",
+   "screen": "One short brief · Introducing Claude Duet · Every morning, one brief",
+   "assets": [
+    "media/v10/duet_article.png"
+   ],
+   "src": "claude.com/resources/articles/claude-duet · claude.com/resources/articles/claude-duet · Anthropic (claude.com)",
+   "note": "Anthropic article with the exact morning-brief quote",
+   "caption": "",
+   "focus": false,
+   "kind": "image"
+  },
+  {
+   "k": 9,
+   "start": 22.35,
+   "end": 28.57,
+   "chapter": "02 THE PROOF",
+   "said": "which invoices are overdue, which supplier is waiting on you, and which meetings clash today.",
+   "type": "prop",
+   "screen": "[designed notify] · Your brief (example) · $1,240 waiting to be paid · Northside Supply needs your reply · Both booked for 11:00 today",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Lock screen at 7:02; the three brief items land on cue",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 10,
+   "start": 28.57,
+   "end": 32.370000000000005,
+   "chapter": "03 YOUR CONTROL",
+   "said": "Now you're probably thinking, I don't want AI sending things for me.",
+   "type": "prop",
+   "screen": "[designed phone] · The worry: AI sending things? · Draft to Northside Supply is ready. · I don't want AI sending things for me.",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Brief as a chat; the draft stays unsent",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 11,
+   "start": 32.370000000000005,
+   "end": 34.730000000000004,
+   "chapter": "03 YOUR CONTROL",
+   "said": "Good, it doesn't.",
+   "type": "post",
+   "screen": "We’re opening a research preview of Claude Duet, a new app where Claude works as a proactive agent. … keeps working when you step away, and checks with you befo",
+   "assets": [
+    "media/v10/duet_send.mp4",
+    "media/v10/avatar_claude.jpg"
+   ],
+   "src": "https://x.com/claudeai/status/2112984664256241837 · x.com/claudeai (official demo)",
+   "note": "Anthropic's own post: \"checks with you before it acts\"",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 12,
+   "start": 34.730000000000004,
+   "end": 39.15,
+   "chapter": "03 YOUR CONTROL",
+   "said": "It asks before it sends, pays or deletes anything.",
+   "type": "proof",
+   "screen": "It asks first · Get started with Claude Duet · Before it sends or pays · Before it deletes · Scheduled tasks may not ask",
+   "assets": [
+    "media/v10/help_ask.png"
+   ],
+   "src": "support.claude.com/en/articles/17631495 · support.claude.com · Claude Help Center",
+   "note": "Help page; red box on \"ask before important actions\"",
+   "caption": "",
+   "focus": true,
+   "kind": "image"
+  },
+  {
+   "k": 13,
+   "start": 39.15,
+   "end": 40.800000000000004,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "And your morning brief can grow with you.",
+   "type": "headline",
+   "screen": "And the brief grows with you.",
+   "assets": [
+    "media/v10/duet_sources.mp4"
+   ],
+   "src": "x.com/claudeai (official demo)",
+   "note": "Demo: it offers a sales dashboard from connected data",
+   "caption": "Official demo: connected business data",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 14,
+   "start": 40.800000000000004,
+   "end": 44.800000000000004,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "A weekly snapshot of cash in and cash out,",
+   "type": "prop",
+   "screen": "[designed table] · Weekly snapshot: cash in, cash out",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Cash sheet fills: money in, then money out",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 15,
+   "start": 44.800000000000004,
+   "end": 48.9,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "a list of regular customers who haven't ordered in 60 days,",
+   "type": "prop",
+   "screen": "[designed table] · Regulars who went quiet",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Quiet regulars list with follow-up chips",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 16,
+   "start": 48.9,
+   "end": 53.06,
+   "chapter": "04 WHAT IT UNLOCKS",
+   "said": "a reminder that a staff member's contract renews next week.",
+   "type": "prop",
+   "screen": "[designed screen] · A contract renews next week · Sam R. · Renews next week · Review the terms",
+   "assets": [],
+   "src": "Illustration",
+   "note": "Reminder card types itself in",
+   "caption": "",
+   "focus": false,
+   "kind": "prop"
+  },
+  {
+   "k": 17,
+   "start": 53.06,
+   "end": 54.36,
+   "chapter": "05 YOUR MOVE",
+   "said": "You stay in charge.",
+   "type": "headline",
+   "screen": "You stay in charge.",
+   "assets": [
+    "media/v10/duet_send.mp4"
+   ],
+   "src": "x.com/claudeai (official demo)",
+   "note": "Demo \"You keep the final say\" under the headline",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 18,
+   "start": 54.36,
+   "end": 56.25,
+   "chapter": "05 YOUR MOVE",
+   "said": "You just stop being the search engine.",
+   "type": "headline",
+   "screen": "Stop being the search engine.",
+   "assets": [
+    "media/v10/duet_permit.mp4"
+   ],
+   "src": "x.com/claudeai (official demo)",
+   "note": "Demo: it raises a task before you go looking; \"search engine\" struck out",
+   "caption": "",
+   "focus": false,
+   "kind": "video"
+  },
+  {
+   "k": 19,
+   "start": 56.25,
+   "end": 63.75,
+   "chapter": "05 YOUR MOVE",
+   "said": "Comment the word brief, and we'll DM you a free Ravion Lab audit.",
+   "type": "cta",
+   "screen": "Want a morning brief like this?",
+   "assets": [],
+   "src": "",
+   "note": "Ending card",
+   "caption": "",
+   "focus": false,
+   "kind": ""
+  }
+ ]
+}

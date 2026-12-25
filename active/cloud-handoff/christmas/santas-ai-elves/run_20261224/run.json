@@ -1,0 +1,35 @@
+{
+  "project": "seraphic-gate-512917-m5",
+  "photo": "bakery_before_214626.png",
+  "elves": {
+    "scout": {
+      "model": "gemini-3.1-pro-preview",
+      "seconds": 10.7,
+      "tokens": {
+        "in": 1217,
+        "out": 119
+      }
+    },
+    "writer": {
+      "model": "gemini-3.1-pro-preview",
+      "seconds": 13.4,
+      "tokens": {
+        "in": 341,
+        "out": 1055
+      }
+    },
+    "artist": {
+      "model": "gemini-3-pro-image",
+      "seconds": 20.3,
+      "images": 1
+    },
+    "director": {
+      "model": "veo-3.1-generate-001",
+      "seconds": 124.7,
+      "video_seconds": 8
+    }
+  },
+  "started": "2026-12-24T21:46:44.704246",
+  "total_seconds": 169.0,
+  "est_cost_usd": 3.35
+}

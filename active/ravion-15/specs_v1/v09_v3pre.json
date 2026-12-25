@@ -1,0 +1,460 @@
+{
+ "id": "v09",
+ "title": "Hear the calls you already made",
+ "beats": [
+  {
+   "at": "Every day",
+   "type": "media",
+   "fill": true,
+   "title": "Customers tell you\neverything.",
+   "media": "media/v09/mk_4658.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Two agents on headsets taking calls.",
+   "tag": "01 THE PROBLEM",
+   "red": "everything",
+   "caption": "Every day, on every call"
+  },
+  {
+   "at": "why they buy",
+   "type": "prop",
+   "prop": "wave",
+   "title": "On every call",
+   "credit": "Illustration",
+   "note": "A call plays; what the customer says lands as transcript lines.",
+   "source": "Sales call · example",
+   "idle": "Listening",
+   "alert": "Competitor named",
+   "items": [
+    {
+     "who": "Why they buy",
+     "text": "“We need it before spring.”",
+     "at": "why they buy"
+    },
+    {
+     "who": "Why they hesitate",
+     "text": "“The price feels high.”",
+     "at": "why they hesitate"
+    },
+    {
+     "who": "What a competitor offered",
+     "text": "“They offered free setup.”",
+     "at": "competitor",
+     "hot": true,
+     "mark": "Competitor"
+    }
+   ]
+  },
+  {
+   "at": "but then",
+   "type": "media",
+   "title": "Then the call ends.\nAnd it's gone.",
+   "media": "media/v09/mk_39815.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Full-frame: earbud call ends, she moves on.",
+   "red": "gone",
+   "mark": {
+    "type": "strike",
+    "text": "gone",
+    "at": "gone"
+   },
+   "caption": "Call over",
+   "full": true
+  },
+  {
+   "at": "AI can now",
+   "type": "media",
+   "tag": "02 THE PROOF",
+   "title": "Every call, as text",
+   "media": "media/v09/cohere_transcribe.mp4",
+   "mediaKind": "video",
+   "caption": "Cohere's demo: audio to text",
+   "credit": "x.com/cohere (official)",
+   "note": "Official demo: waveform turns into a typed transcript"
+  },
+  {
+   "at": "some of the",
+   "type": "post",
+   "network": "X",
+   "name": "Cohere",
+   "handle": "@cohere",
+   "avatar": "media/v09/avatar_cohere.png",
+   "date": "7 Dec 2026",
+   "text": "Introducing Transcribe 2.0. The world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size. Released under Apache 2.0",
+   "views": "985K",
+   "likes": "8.1K",
+   "media": "media/v09/cohere_transcribe.mp4",
+   "mediaKind": "video",
+   "credit": "x.com/cohere (official)",
+   "url": "https://x.com/cohere/status/2129946885452615697",
+   "note": "The original launch post; \"best\" is Cohere's own claim, shown as their post"
+  },
+  {
+   "at": "Cohere's",
+   "type": "news",
+   "title": "It's reported",
+   "items": [
+    {
+     "outlet": "MarkTechPost",
+     "date": "9 Dec 2026",
+     "headline": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+     "at": "Cohere's"
+    },
+    {
+     "outlet": "Voice AI Space",
+     "date": "7 Dec 2026",
+     "headline": "Cohere releases Transcribe 2 and Transcribe 2 Nano as open-weight ASR models",
+     "image": "media/v09/news_voiceaispace.png",
+     "at": "open source"
+    }
+   ],
+   "credit": "voiceaispace.com, marktechpost.com",
+   "note": "Two real headlines fan in as the model is named"
+  },
+  {
+   "at": "can even run",
+   "type": "proof",
+   "title": "Runs on your server",
+   "kind": "article",
+   "source": "Cohere",
+   "date": "7 Dec 2026",
+   "headline": "Introducing Transcribe 2: the new frontier for open-weight speech recognition",
+   "quote": "two open-weight models that set a new standard for transcription accuracy and efficiency",
+   "url": "cohere.com/blog/transcribe-2",
+   "media": "media/v09/blog_crop.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Run it in your own cloud",
+     "at": "your own server"
+    }
+   ],
+   "credit": "cohere.com/blog/transcribe-2",
+   "focus": {
+    "x": 0.08,
+    "y": 0.17,
+    "w": 0.86,
+    "h": 0.14,
+    "at": "run"
+   },
+   "note": "Cohere blog; red box on \"open-weight\""
+  },
+  {
+   "at": "so your recordings",
+   "type": "proof",
+   "title": "Your audio\nstays yours",
+   "kind": "doc",
+   "source": "Hugging Face: CohereLabs",
+   "date": "Dec 2026",
+   "headline": "cohere-transcribe-2.0 model card",
+   "quote": "an open-weight 2B-parameter speech recognition (ASR) model for 14 languages",
+   "url": "huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "media": "media/v09/hf_crop.png",
+   "mediaKind": "image",
+   "items": [
+    {
+     "text": "Self-hosted: audio stays yours",
+     "at": "never"
+    },
+    {
+     "text": "Free weights, Apache 2.0",
+     "at": "business"
+    }
+   ],
+   "credit": "huggingface.co/CohereLabs",
+   "focus": {
+    "x": 0.49,
+    "y": 0.21,
+    "w": 0.15,
+    "h": 0.065,
+    "at": "recordings"
+   },
+   "note": "Model card; red box on the Apache 2.0 licence"
+  },
+  {
+   "at": "Once your calls",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Then AI does\nthe listening.",
+   "credit": "Illustration",
+   "note": "Call, text, AI: three steps light up.",
+   "tag": "03 IN YOUR BUSINESS",
+   "red": "listening",
+   "mark": {
+    "type": "underline",
+    "text": "listening",
+    "at": "listening"
+   },
+   "items": [
+    {
+     "label": "Call",
+     "text": "Sales call audio",
+     "at": "calls"
+    },
+    {
+     "label": "Text",
+     "text": "Full transcript",
+     "at": "text"
+    },
+    {
+     "label": "AI",
+     "text": "Reads every line",
+     "at": "AI can"
+    }
+   ]
+  },
+  {
+   "at": "It can find",
+   "type": "prop",
+   "prop": "table",
+   "title": "Find the objection",
+   "credit": "Illustration",
+   "note": "Themes counted across calls; price reaches half.",
+   "sheet": "Objections · 20 calls",
+   "sheetSub": "Example",
+   "rowH": 150,
+   "cols": [
+    {
+     "name": "Objection",
+     "w": 1.5
+    },
+    {
+     "name": "In calls",
+     "w": 1
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Price",
+      "4→10 of 20"
+     ],
+     "at": "objection",
+     "hot": true,
+     "flipAfter": 1.3
+    },
+    {
+     "cells": [
+      "Timing",
+      "4 of 20"
+     ],
+     "at": "that comes"
+    },
+    {
+     "cells": [
+      "Setup effort",
+      "3 of 20"
+     ],
+     "at": "comes up"
+    },
+    {
+     "cells": [
+      "Contract length",
+      "2 of 20"
+     ],
+     "at": "up in"
+    }
+   ]
+  },
+  {
+   "at": "It can catch",
+   "type": "prop",
+   "prop": "screen",
+   "title": "Catch the promise",
+   "credit": "Illustration",
+   "note": "CRM window: the spoken discount is filled in, then logged.",
+   "app": "CRM · open deal",
+   "badge": "Heard on call",
+   "items": [
+    {
+     "label": "Customer",
+     "text": "Jordan Lee",
+     "at": "catch"
+    },
+    {
+     "label": "Promised",
+     "text": "10% off this month",
+     "at": "discount"
+    },
+    {
+     "label": "Said by",
+     "text": "Sales rep, on the call",
+     "at": "rep"
+    },
+    {
+     "label": "Next step",
+     "text": "Send the offer by Friday",
+     "at": "forgot"
+    }
+   ],
+   "button": "Add to CRM",
+   "buttonAt": "log",
+   "done": "Added to CRM"
+  },
+  {
+   "at": "It can flag",
+   "type": "prop",
+   "prop": "notify",
+   "title": "Flag the quiet deal",
+   "credit": "Illustration",
+   "note": "Alert: a deal went silent right after the price question.",
+   "time": "9:00",
+   "date": "Thursday",
+   "items": [
+    {
+     "app": "Call AI",
+     "title": "Deal B · call ended",
+     "text": "Customer asked about price",
+     "when": "Mon",
+     "at": "flag"
+    },
+    {
+     "app": "Call AI",
+     "title": "Deal B went quiet",
+     "text": "No reply since the price question",
+     "at": "went quiet",
+     "hot": true
+    },
+    {
+     "app": "Call AI",
+     "title": "Next step",
+     "text": "Follow up with pricing today",
+     "at": "price question"
+    }
+   ]
+  },
+  {
+   "at": "and it can help",
+   "type": "media",
+   "fill": true,
+   "title": "And your team\ngets better.",
+   "media": "media/v09/mk_4809.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Team reviewing around a table.",
+   "tag": "04 WHAT IT UNLOCKS",
+   "red": "better",
+   "mark": {
+    "type": "underline",
+    "text": "better",
+    "at": "improve"
+   },
+   "caption": "Coaching from real calls"
+  },
+  {
+   "at": "It can turn",
+   "type": "prop",
+   "prop": "flow",
+   "title": "Best calls become\ntraining",
+   "credit": "Illustration",
+   "note": "Best calls, pulled moments, training for the team.",
+   "items": [
+    {
+     "label": "Source",
+     "text": "Your best rep's calls",
+     "at": "best"
+    },
+    {
+     "label": "AI",
+     "text": "Pulls the moments",
+     "at": "calls"
+    },
+    {
+     "label": "Training",
+     "text": "For everyone else",
+     "at": "training"
+    }
+   ]
+  },
+  {
+   "at": "It can show",
+   "type": "prop",
+   "prop": "table",
+   "title": "Which openings\nwork?",
+   "credit": "Illustration",
+   "note": "Openings compared by conversation length; example values.",
+   "sheet": "Opening lines",
+   "sheetSub": "Example",
+   "rowH": 170,
+   "cols": [
+    {
+     "name": "Opening",
+     "w": 2.2
+    },
+    {
+     "name": "Avg. call",
+     "w": 1
+    }
+   ],
+   "items": [
+    {
+     "cells": [
+      "Straight to the pitch",
+      "2:10"
+     ],
+     "at": "show"
+    },
+    {
+     "cells": [
+      "Company intro first",
+      "2:45"
+     ],
+     "at": "which opening"
+    },
+    {
+     "cells": [
+      "A question first",
+      "2:10→5:40"
+     ],
+     "at": "lines",
+     "hot": true,
+     "flipAfter": 0.8
+    }
+   ]
+  },
+  {
+   "at": "Your calling team",
+   "type": "media",
+   "fill": true,
+   "title": "Not more calls.\nHear these ones.",
+   "media": "media/v09/mk_23064.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "A calling team at work; \"more calls\" struck out.",
+   "tag": "05 YOUR MOVE",
+   "red": "Hear these ones.",
+   "mark": {
+    "type": "strike",
+    "text": "more calls",
+    "at": "more calls"
+   },
+   "caption": "The calls you already made"
+  },
+  {
+   "at": "What do your",
+   "type": "media",
+   "fill": true,
+   "title": "What do customers\nkeep saying?",
+   "media": "media/v09/mk_21401.mp4",
+   "mediaKind": "video",
+   "credit": "video: Mixkit (free licence)",
+   "note": "Agent with a headset.",
+   "red": "keep saying",
+   "mark": {
+    "type": "circle",
+    "text": "keep saying",
+    "at": "keep saying"
+   },
+   "caption": "It is already on your calls"
+  },
+  {
+   "at": "Comment it",
+   "type": "cta",
+   "title": "What do your customers\nkeep saying on calls?",
+   "button": "Comment it",
+   "sub": "We'll DM you a link.",
+   "note": "Ending card with comment button"
+  }
+ ]
+}
